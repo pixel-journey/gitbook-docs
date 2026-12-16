@@ -1,40 +1,15 @@
-# 🎮 PxTD — Tower Defense Mini-Game
+# PxTD — tower defense
 
-> **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxTD is currently in active early-to-mid development. Core gameplay loops, tower mechanics, enemy waves, and integration with the Pixel Journey economy are being prototyped and iterated on. Many systems are still evolving.  
-> **We are sharing the current vision** to build excitement and gather early feedback. Join our Discord for development updates, closed playtests, and to help shape the final experience.
+> **Status.** Early to mid prototype. Core loops, towers, waves, and any link to the economy are still being tried. This page is the vision, not a shipped game.
 
-**PxTD** (Pixel Tower Defense) is an upcoming strategic tower defense mini-game that brings engaging, replayable gameplay to the Pixel Journey ecosystem while staying deeply connected to the broader economy and progression systems.
+**PxTD** is a planned tower-defense mini-game tied, where the product later says so, to Pixel Journey assets and rewards.
 
-## 🎯 Core Vision & Gameplay
+Rewards, NFT bonuses, and staking effects exist only in the transaction that performs them. Do not quote a yield from this page.
 
-- Classic tower defense mechanics with Pixel Journey theming, Pixal assets, and visual style.
-- Strategic depth through tower placement, upgrades, and resource management.
-- Multiple difficulty modes and wave-based challenges.
-- Integration with $PXJ economy for earnings, upgrades, and rewards.
-- Potential synergies with Pixal NFTs (special towers, skins, or bonuses).
-- Offline-friendly elements for progression and strategy planning.
+## For builders
 
-## 🔗 Pixel Journey Integration
+Game-loop and resource patterns are in the [PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/). A large set of these labs is already public at https://github.com/pixel-journey. The design system and some labs are still private.
 
-PxTD is designed to be a fun but meaningful part of the larger ecosystem:
+Feedback on difficulty and how tightly the game should touch the economy is welcome on Discord.
 
-- Rewards and performance feed into the main $PXJ / $KING economy and can influence PxStaking multipliers or crafting opportunities.
-- Potential connections to PxHot for combined events or shared progression.
-- Accessible from PxLanding as part of the growing suite of experiences.
-- Contributes to overall engagement, retention, and seasonal activities.
-
-This mini-game adds strategic variety while reinforcing the core Pixel Journey loops of collection, progression, and economic participation.
-
-## 🔧 Current Development Focus
-
-- Refining core tower defense systems and balance.
-- Designing economic integration models (rewards, upgrades, NFT synergies).
-- Exploring thematic elements and visual direction.
-- Planning progression systems that tie back to the main ecosystem.
-
-**For Builders & Developers**: PxTD will involve production patterns available in the **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** (inside PxLabs). The vault contains 170+ educational code quests covering game mechanics, strategy systems, resource management, and the exact standards we follow. It’s the ideal hands-on resource if you want to understand or build similar game experiences. Most repos are in private preview — request access on GitHub or via Discord.
-
-**We highly value early feedback** on gameplay feel, difficulty curves, and how strongly it should connect to the main economy. Join the Discord to participate in testing and discussions.
-
-*Early-to-mid stage vision. Mechanics and integration details are still being refined. DYOR. Not financial advice.*
+*Design note. Mechanics are not final.*
