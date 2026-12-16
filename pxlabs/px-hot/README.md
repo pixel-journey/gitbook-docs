@@ -1,16 +1,21 @@
-# PxHot
+# PxHot — Pixal arena
 
-> **Status.** Core battle and voting flows exist in current builds. Contract finalization and cross-portal state are not finished. A queued vote is not an on-chain vote until the user signs a transaction built against the match that is still open.
+> **Status (June 2026 note, corrected December 2026).** Core battle logic and voting exist in current builds. Contract finalization and cross-portal sync are not finished. A vote queued in the browser is not on-chain until someone signs a transaction for a match that is still open.
 
-**PxHot** is the prediction arena. You vote on Pixal matchups. Rewards, leaderboards, and any link to staking yields are product behavior. They are not guaranteed by this page, and they are not a lab you can import.
+**PxHot** is the prediction and battle arena. Vote on Pixal matchups, climb a leaderboard, and — where the product actually wires it — connect that activity to staking. This page describes the product. It is not a smart contract, and it does not by itself pay anyone.
 
-## What the page used to overclaim
+## Core experience
 
-- Votes do not "sync and resolve automatically" when you reconnect. Draft the vote offline if you want. On reconnect, rebuild it. If the match has closed or the pool has moved, discard the draft.
-- "Verifiable resolution" for a social pairing can use a transaction id plus a finalized block header. That seed is recomputable, and the sender can retry before inclusion. A paid pool needs `orng.wax` on WAX, or the chain's published oracle. A transaction id is not that oracle.
+- **Live and scheduled matchups.** Timed Pixal vs Pixal rounds.
+- **Prediction voting.** Back a side. What you stake, and in which token, is whatever the signed action says. Read that action.
+- **Rewards.** A paid pool is value-bearing. On WAX the randomness for that pool is `orng.wax`, not the transaction id. A social pairing may use a transaction id plus a finalized block header. The sender can still retry before inclusion. Do not call that unmanipulable.
+- **Leaderboards.** Accuracy and streaks, once the product records them.
+- **Offline.** You may draft a vote with no connection. On reconnect, rebuild it against the current match. Do not auto-broadcast a queued vote.
 
 ## For builders
 
-The [PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/) indexes the labs. A large set of them is already public at [github.com/pixel-journey](https://github.com/pixel-journey). The design system and some labs are still private. If a public README still says private preview, that line is stale.
+Labs that show the patterns live in the [PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/). A large set of those repositories is already public at [github.com/pixel-journey](https://github.com/pixel-journey). The design system and some labs are still private. If a public README still says private preview, that line is stale.
 
-Read the lab's non-claim before you wire it to a wallet.
+Read the lab's non-claim before you connect it to a wallet.
+
+*Product description. Yields, airdrops, and multipliers on this page are design intent until a transaction you can read performs them.*
