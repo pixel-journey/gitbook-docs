@@ -1,40 +1,13 @@
-# 🌐 PxLanding — The Central Pixel Journey Hub
+# PxLanding — the hub
 
-> **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxLanding is in advanced / near-production state. The core hub experience, PWA features, and integration points are stable. Final polish on onboarding flows, cross-portal deep linking, and seasonal campaign modules is ongoing.  
-> **Early access and feedback rounds are active on Discord** — we especially want input on first-time user experience and mobile flow.
+> **Status.** The hub, the installable PWA shell, and the links into the other portals are the stable part. Onboarding polish and live status widgets are not a promise of live chain data.
 
-**PxLanding** is the official front door and central command center for the entire Pixel Journey ecosystem. It serves as your personalized gateway to every Px dApp, your current progress, news, and quick actions across staking, battling, trading, and learning.
+**PxLanding** is the front door: where you are, which portal to open next, and the announcements the team has actually published.
 
-## ✨ Core Experience
+A number on the hub (a balance, an APY, a match) is a read from somewhere. Label the time you fetched it. Cached HTML is not a fresh account.
 
-- **Unified Dashboard**: See your key stats (balances, staking positions, Arena Power, recent activity) at a glance.
-- **Smart Onboarding**: Guided paths that adapt based on whether you're new to Web3, new to WAX, or already deep in the ecosystem.
-- **Quick Actions**: One-click access to the most common tasks (stake, swap, vote, claim, bridge).
-- **News & Campaigns**: Live ecosystem announcements, seasonal events, and important updates.
-- **PWA + Offline Support**: Fully installable with graceful offline behavior.
-- **Deep Integration**: Seamless handoff into PxWallet, PxStaking, PxHot, PxMarket, and PxLearn.
+## For builders
 
-## 🔗 How It Connects to Everything Else
+The [PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/) is the companion for how the pieces are built. A large set of these labs is already public at https://github.com/pixel-journey. The design system and some labs are still private.
 
-PxLanding is the **orchestrator** of your Pixel Journey:
-
-- From here you launch or deep-link into every other Px platform.
-- It surfaces personalized recommendations based on your activity in PxStaking, PxHot, or PxLearn.
-- Future PxPortals integration will let you manage cross-chain positions directly from the hub.
-- Your on-chain achievements and certifications from PxLearn are displayed prominently.
-
-**This is where most new users should start** — it gives context and easy access to everything else in the ecosystem.
-
-## 🚀 What’s Coming Next
-
-- Personalized “Today in Pixel Journey” feed
-- One-click seasonal campaign entry points
-- Enhanced mobile-first navigation and gesture support
-- Live status widgets for all connected dApps (staking APY, arena matches, market volume, etc.)
-
-**For Builders & Developers**: PxLanding is also the natural entry point for anyone exploring how the ecosystem is built. The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** (inside PxLabs) contains 170+ educational code quests that showcase the exact patterns, standards, and modularity principles powering our platforms. It’s the perfect hands-on companion if you want to understand or contribute to the technical foundation. Most repos are in private preview — request access on GitHub or via Discord.
-
-**Join the Discord** to get early access to the latest builds and help us refine the onboarding experience before wider release.
-
-*Educational overview. All features subject to final iteration. DYOR. Not financial advice.*
+*Product description. Widgets that are not wired yet should not be drawn as live.*
