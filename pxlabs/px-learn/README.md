@@ -4,37 +4,23 @@
 > PxLearn is in a mature, production-ready state. The core learning engine, quiz system, glossary, and voice synthesis features are stable. Ongoing work focuses on expanding the adaptive path engine, new seasonal content, and deeper on-chain achievement integration.  
 > **We welcome feedback** on lesson clarity, quiz difficulty, and which topics new users need most. Join Discord for early access to new modules.
 
-**PxLearn** is the official interactive academy for the Pixel Journey ecosystem. It teaches everything from WAX fundamentals to advanced DeFi mechanics, smart contract concepts, and Pixel Journey-specific strategies — with quizzes, certifications, voice narration, and adaptive learning paths.
+**PxLearn** is the interactive academy for the Pixel Journey ecosystem. It teaches WAX fundamentals, resource management, NFT mechanics, and Pixel Journey-specific flows, with quizzes and a glossary.
 
-## 🎓 Core Experience
+A quiz certificate is a product record. It is not a credential from a school, and Pixel Journey is not affiliated with one.
 
-- **Structured Curriculums**: Progressive paths covering blockchain basics, WAX resource management, DeFi & staking, NFT mechanics, and Pixel Journey tokenomics.
-- **On-Chain Quizzes & Certifications**: Test your knowledge and earn verifiable achievements/NFT certificates.
-- **AI Voice Synthesis**: Listen to lessons hands-free with high-quality narration.
-- **Adaptive Learning Paths**: The system recommends what to learn next based on your activity across PxStaking, PxHot, PxMarket, etc.
-- **Full Glossary**: Comprehensive, searchable reference for every term in the ecosystem.
-- **Offline Support**: Previously accessed lessons and the glossary remain fully readable offline.
+## Core experience
 
-## 🔗 Pixel Journey Integration
+- **Structured paths.** Blockchain basics, WAX resources, NFTs, and the token flows this ecosystem actually uses.
+- **Quizzes.** Score them against the lesson. Do not call a quiz an audit.
+- **Glossary.** Searchable terms. If a term is a protocol claim, the lesson should link the contract or the spec.
+- **Offline.** Lessons you already opened can stay readable. A cached page is not a fresh chain read.
 
-PxLearn is the **educational backbone**:
+## For builders and teachers
 
-- Completing modules increases your knowledge multipliers in staking scenarios.
-- Certifications can unlock special roles, airdrops, or access in future seasons.
-- Lessons are contextually linked from PxWallet, PxStaking, and PxHot when you encounter new mechanics.
-- Your learning progress is visible in PxLanding.
+The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** is the hands-on companion. A large set of these labs is already public at https://github.com/pixel-journey. The design system and some labs are still private.
 
-**New users should spend time here early** — understanding the “why” behind every feature dramatically improves long-term success in the ecosystem.
+How to use a lab in a workshop or a course you already teach: [FOR-UNIVERSITY-INSTRUCTORS.md](https://github.com/pixel-journey/pixel-journey-standards/blob/main/standards/educational-blueprints/FOR-UNIVERSITY-INSTRUCTORS.md).
 
-## 🚀 What’s Coming Next
+**Feedback is welcome** on which topics are missing or unclear.
 
-- More advanced modules (smart contract engineering, cross-chain strategies, governance)
-- Community-contributed lessons and creator tools
-- Deeper integration with on-chain progress tracking
-- Expanded voice options and interactive simulators
-
-**For Builders & Advanced Learners**: The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** (inside PxLabs) contains 170+ production-grade educational code quests that complement PxLearn perfectly. It’s the hands-on companion for anyone wanting to move from learning concepts to building real experiences using the exact patterns, standards, and modularity principles behind our ecosystem. Most repos are in private preview — request access on GitHub or via Discord.
-
-**Feedback is highly valued** — especially on which topics feel missing or unclear. Join the Discord to help shape the academy.
-
-*Educational content only. DYOR. Not financial advice.*
+*Educational content. A multiplier, an airdrop, or a role unlock on this page is design intent until a transaction you can read performs it.*
