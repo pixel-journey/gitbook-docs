@@ -1,13 +1,20 @@
-# PxLanding — the hub
+# 🌐 PxLanding — The Central Pixel Journey Hub
 
-> **Status.** The hub, the installable PWA shell, and the links into the other portals are the stable part. Onboarding polish and live status widgets are not a promise of live chain data.
+> **⚠️ DEVELOPMENT STATUS (June 2026)**  
+> The hub, the installable shell, and the links into the other portals are the stable part. Onboarding polish and live widgets are still being finished. A number on the hub is only as fresh as the read that produced it.
 
-**PxLanding** is the front door: where you are, which portal to open next, and the announcements the team has actually published.
+**PxLanding** is the front door: progress, announcements, and a way into staking, battling, trading, and learning.
 
-A number on the hub (a balance, an APY, a match) is a read from somewhere. Label the time you fetched it. Cached HTML is not a fresh account.
+## Core experience
+
+- **Dashboard.** Balances, staking positions, arena stats, and recent activity, each labeled with when it was fetched.
+- **Onboarding.** Different paths for someone new to WAX and someone who already has an account.
+- **Quick actions.** Stake, swap, vote, claim, or bridge only when the button builds a transaction you can read. A button that is not wired yet should not look live.
+- **News.** Announcements the team has published.
+- **Installable.** The shell can open offline. Cached HTML is not a fresh account. See the offline note in Px Packages.
 
 ## For builders
 
-The [PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/) is the companion for how the pieces are built. A large set of these labs is already public at https://github.com/pixel-journey. The design system and some labs are still private.
+The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** is how the pieces are built. A large set of these labs is already public at https://github.com/pixel-journey. The design system and some labs are still private.
 
-*Product description. Widgets that are not wired yet should not be drawn as live.*
+*Product description. Do not draw an unwired widget as live chain data.*
