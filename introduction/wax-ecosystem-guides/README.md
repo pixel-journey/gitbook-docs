@@ -33,7 +33,7 @@ PFPWizard, Uncut, F12Key, WAX On Edge, and Wombat how-tos stay out of the live n
 
 Ahoy there, fellow Pixel Pioneers and Web3 Explorers! 🚀
 
-Our epic Pixel Journey kicked off on the **WAX Blockchain back in 2023**, with our legendary **Pixal PFPs minted in Spring 2024**. Fast forward to today — we've been pixeling strong for **over 1050 days** in this wild Web3 frontier!
+Our epic Pixel Journey kicked off on the **WAX Blockchain back in 2023**, with our legendary **Pixal PFPs minted in Spring 2024**. Fast forward to today — we've been pixeling strong for since the WAX launch in 2023 in this wild Web3 frontier!
 
 ## 📍 Recommended: Use the New Standardized Guides
 
@@ -51,6 +51,6 @@ For the best organized and up-to-date experience, please use the new sections:
 
 Illustrated how-tos also live under [WAX ecosystem guides](README.md). Check [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before using an older tool.
 
-**1050+ days strong and still going pixelicious!** 🔥🚀
+**building since the WAX launch in 2023 and still going pixelicious!** 🔥🚀
 
 *Pixel Journey — Understanding the Universe, one pixel at a time.*

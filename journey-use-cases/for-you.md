@@ -12,7 +12,7 @@ Your voice, ideas, feedback, and participation matter deeply. This isn't just a 
 
 ### Why Your Participation Matters
 
-Every suggestion, every question, every piece of feedback helps shape a better, more educational, and more welcoming experience. The **1050+ days** of this journey have been enriched by community input. As we move into planned **PxPackages** work and the **PxLearn** portal, both in development, your involvement will help make this the best Web3 educational resource possible.
+Every suggestion, every question, every piece of feedback helps shape a better, more educational, and more welcoming experience. The years since the WAX launch in 2023 have been enriched by community input. As we move into planned **PxPackages** work and the **PxLearn** portal, both in development, your involvement will help make this the best Web3 educational resource possible.
 
 ### How to Get Involved and Share Feedback
 - **Discord Suggestion Channels** — Share ideas, report issues, or propose features.
@@ -29,7 +29,7 @@ We read and consider everything. No idea is too small.
 - **Community** — A warm space to connect, collaborate, and make friends.
 - **Opportunities** — Airdrops, staking, crafting, governance, and future PxPackages experiences.
 - **Ownership** — Real skin in the game through Pixals, ingredients, and influence.
-- **Long-term Value** — Sustainable mechanics: flexible milestone-driven Seasons + yearly New Year’s Eve PXJ mints (~10% remaining supply to dao.pxj / team.pxj / dev.pxj / defi.pxj / craft.pxj pools).
+- **Long-term Value** — Sustainable mechanics: flexible milestone-driven Seasons + yearly New Year’s Eve PXJ mints (~10% remaining supply to defi.pxj / collect.pxj / dev.pxj / team.pxj / dao.pxj pools).
 
 **Why It Matters**: In a space full of short-lived projects, we focus on timeless skills and joyful, lasting participation.
 
@@ -39,6 +39,6 @@ We read and consider everything. No idea is too small.
 - Track the bigger picture via the [Roadmap](../introduction/roadmap-summary.md).
 - Experiment safely with crafting, staking, and governance.
 
-This is **your** journey too. Over 1050 days strong, and the best chapters are still ahead. Welcome home. 🛸🧩✨
+This is **your** journey too. Building since the WAX launch in 2023, and the best chapters are still ahead. Welcome home. 🛸🧩✨
 
 *Part of our mission to make every section Px Perfect, meaningful, and maximally helpful.*

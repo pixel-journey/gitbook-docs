@@ -11,7 +11,7 @@ description: >-
 
 Polygon is a fast, low-cost EVM-compatible chain that brings Ethereum power with excellent accessibility. It offers a great balance of performance and familiarity, making it one of the most popular choices for NFT collectors and gamers coming from chains like WAX.
 
-As part of our multi-chain journey (WAX roots in 2023, 1050+ days strong), Polygon fits perfectly. With **PxPackages** enabling modular cross-chain tools, Polygon provides an affordable, high-speed environment for future experiences and community features leading toward the **PxLearn Portal**.
+As part of our multi-chain journey (WAX roots in 2023, building since the WAX launch in 2023), Polygon fits perfectly. With **PxPackages** enabling modular cross-chain tools, Polygon provides an affordable, high-speed environment for future experiences and community features leading toward the **PxLearn Portal**.
 
 ## What Makes Polygon Special
 

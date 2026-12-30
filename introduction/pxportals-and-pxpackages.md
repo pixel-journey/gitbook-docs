@@ -1,4 +1,4 @@
-# 🌌 Our Pixel Journey Ecosystem — PxPortals & PxPackages
+# 🌌 The Pixel Journey Ecosystem — PxPortals & PxPackages
 
 **State-of-the-Art Mini-Apps & Tools Built for Pixel Pioneers**
 

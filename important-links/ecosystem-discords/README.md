@@ -2,14 +2,14 @@
 
 Welcome, fellow Pixel Explorers! 🌟
 
-Our Pixel Journey thrives in vibrant communities across the WAX ecosystem and beyond. Joining these Discords is one of the best ways to stay updated, ask questions, learn from OGs, and connect with fellow crafters and holders.
+The Pixel Journey thrives in vibrant communities across the WAX ecosystem and beyond. Joining these Discords is one of the best ways to stay updated, ask questions, learn from OGs, and connect with fellow crafters and holders.
 
 ## Why Join Ecosystem Discords?
 
 - Real-time support for wallets, trades, and crafting
 - Announcements on drops, airdrops, and PXJ distributions (including yearly New Year’s mints to our core pools)
 - Collaborative learning that aligns with these docs. The planned PxLearn portal is in development.
-- Networking opportunities that have powered our 1050+ day journey
+- Networking opportunities that have powered the journey since 2023
 
 ## Key Discords to Join:
 

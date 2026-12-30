@@ -12,7 +12,7 @@ Last reviewed: Dec 2026
 
 ## Getting Started
 1. Go to [nfthive.io](https://nfthive.io/)
-2. Connect your Cloud Wallet or Anchor.
+2. Connect Anchor, or My Cloud Wallet.
 3. Explore markets, collections, or your account.
 
 ## Key Features

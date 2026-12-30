@@ -10,7 +10,7 @@ This is the starting hub for a WAX account used with Pixel Journey. If you are n
 
 ## Current recommendations
 
-- **Wallets you can use today:** [Anchor](creating-a-wallet/anchor-wallet-101.md) and [My Cloud Wallet](creating-a-wallet/cloudwallet-101.md). My Cloud Wallet docs describe Google or Apple sign-in, email and password, a passkey, and a 12-word recovery phrase.
+- **Wallets you can use today:** [Anchor](creating-a-wallet/anchor-wallet-101.md) first, then [My Cloud Wallet](creating-a-wallet/cloudwallet-101.md). My Cloud Wallet docs describe Google or Apple sign-in, email and password, a passkey, and a 12-word recovery phrase.
 - **Marketplace:** [AtomicHub](../../introduction/wax-ecosystem-guides/atomichub/README.md) is active. FACINGS INC. operates the site. See the status page.
 - **Wombat:** front ends did not serve the wallet. See [Wombat Wallet 101](creating-a-wallet/wombat-wallet-101.md).
 - **NeftyBlocks:** front end down; contracts still active. Historical guides only.

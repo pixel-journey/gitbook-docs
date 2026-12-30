@@ -49,6 +49,6 @@ In our partners we hope to find:
 
 Please don't hesitate to create a ticket on our Discord or send a mail to support@pixeljourney.xyz to get in direct contact with our team for any more information or any other inquiries.
 
-We're always excited to meet partners who want to join this 1050+ day pixelish adventure and help create the most educational and pixel-perfect Web3 journey possible. Let's build something meaningful together! 🛸🤝🧩
+We're always excited to meet partners who want to join this adventure, running since 2023, and help create the most educational and pixel-perfect Web3 journey possible. Let's build something meaningful together! 🛸🤝🧩
 
 *Part of our mission to make every individual section Px Perfect, meaningful, and maximally helpful.*

@@ -7,7 +7,7 @@ description: >-
 
 **Welcome to Ethereum on the Pixel Journey!** 🚀
 
-Ethereum is the grandparent of smart contract blockchains — the original platform that made programmable money and NFTs possible at scale. Our journey started on WAX in 2023 (Pixals Spring 2024, 1050+ days strong), and as we expand through flexible Seasons and build **PxPackages** (our modular multi-chain framework), Ethereum and its L2 ecosystem represent both the roots of Web3 and a powerful frontier for deeper exploration and learning.
+Ethereum is the grandparent of smart contract blockchains — the original platform that made programmable money and NFTs possible at scale. Our journey started on WAX in 2023 (Pixals Spring 2024, building since the WAX launch in 2023), and as we expand through flexible Seasons and build **PxPackages** (our modular multi-chain framework), Ethereum and its L2 ecosystem represent both the roots of Web3 and a powerful frontier for deeper exploration and learning.
 
 This guide is part of our growing multi-chain education series, helping you move confidently across ecosystems while staying connected to the joyful, educational heart of Pixel Journey — leading toward the **PxLearn Portal**.
 

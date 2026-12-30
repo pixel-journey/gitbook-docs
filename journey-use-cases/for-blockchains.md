@@ -35,6 +35,6 @@ Understanding blockchains is foundational to everything we do. By exploring diff
 
 **Get in touch:** Create a ticket in our Discord or email support@pixeljourney.xyz if you'd like to collaborate or be featured.
 
-Blockchains are the foundation we all build upon. By exploring them together through the Pixel Journey, we're not just traveling — we're learning, connecting, and helping shape a more educated Web3 future. Over 1050 days strong and growing! ⛓️🛸🧩
+Blockchains are the foundation we all build upon. By exploring them together through the Pixel Journey, we're not just traveling — we're learning, connecting, and helping shape a more educated Web3 future. Building since the WAX launch in 2023 and growing! ⛓️🛸🧩
 
 *Part of our mission to make every individual section Px Perfect, meaningful, and maximally helpful.*

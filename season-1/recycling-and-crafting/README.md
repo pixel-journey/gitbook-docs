@@ -40,28 +40,11 @@ Pixel Ingredient Packs are the next step toward Pixel Collectibles. They bind th
 
 Each pack contains 10 Primary colored Pixel Ingredients (randomly red, blue, or yellow). These can later be combined/blended with $PXJ into secondary colors (green, purple, orange). Specific combinations of colored ingredients will be required for future crafts, upgrades, and special blends.
 
-Initially, Pixel Ingredient Packs are obtained exclusively via Pixal PFP recycling. After every ~2,000 recycled Pixals, we will add more packs to TacoSwap NFT Rewards and run special giveaway events. Eventually, up to 20,000 packs will be available through $PXJ in future phases.
+Initially, Pixel Ingredient Packs are obtained exclusively via Pixal PFP recycling. Older notes say more packs are added after a recycle milestone, but the docs say about 2,000 recycled and another source says about 1,000. Confirm the current cadence before relying on either number. Eventually, up to 20,000 packs will be available through $PXJ in future phases.
 
-### PXJ Recycling Costs (Increase per 500 Pixals)
+### PXJ recycling cost
 
-The recycling fee starts at 2,000 PXJ per recycle and increases by 2,000 PXJ for every 500 Pixals recycled:
-
-- 0–499: 2,000 PXJ
-- 500–999: 4,000 PXJ
-- 1,000–1,499: 6,000 PXJ
-- 1,500–1,999: 8,000 PXJ
-- 2,000–2,499: 10,000 PXJ
-- 2,500–2,999: 12,000 PXJ
-- 3,000–3,499: 14,000 PXJ
-- 3,500–3,999: 16,000 PXJ
-- 4,000–4,499: 18,000 PXJ
-- 4,500–4,999: 20,000 PXJ
-- 5,000–5,499: 22,000 PXJ
-- 5,500–5,999: 24,000 PXJ
-- 6,000–6,499: 26,000 PXJ
-- 6,500–6,999: 28,000 PXJ
-- 7,000–7,499: 30,000 PXJ
-- 7,500–8,000: 32,000 PXJ
+On 30 Dec 2026, on-chain blend `37700` costs **12,000 PXJ**. Its description announces a 50% rise to **18,000 PXJ** as the next step. The older linear schedule that added 2,000 PXJ every 500 recycles is outdated and is not the current cost.
 
 {% hint style="danger" %}
 **Warning: Recycling is a permanent burn and cannot be undone!**
@@ -75,18 +58,18 @@ Our community member Banoshi created a **Pixal Cemetery** on Discord where you c
 
 ### Unpacking Packs
 
-{% embed url="https://pixelpack.pixeljourney.xyz/" %}
-[https://pixelpack.pixeljourney.xyz/](https://pixelpack.pixeljourney.xyz)
-{% endembed %}
+`pixelpack.pixeljourney.xyz` redirected to a NeftyBlocks packs URL on 30 Dec 2026. Do not treat that host as a live unpacker. Check the pack contract before you sign.
 
-**Unpack your Pixel Ingredient Packs!**
+**Unpack your Pixel Ingredient Packs on chain.**
 
 Each pack contains 10 random Pixel Ingredients with the following probabilities:
 
 - 33.2667% Blue
 - 33.2667% Yellow
 - 33.2667% Red
-- 0.2% Black (rare)
+- 0.2% Black per slot, so about a 1.98% chance of at least one Black in a 10-slot pack
+
+Checked on chain for pack 2349 on 30 Dec 2026.
 
 ### Pixel Journey Tips for Smart Recycling & Crafting
 

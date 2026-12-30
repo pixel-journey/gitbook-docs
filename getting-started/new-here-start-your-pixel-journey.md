@@ -15,9 +15,9 @@ Read the longer story on [What is Pixel Journey?](../introduction/the-pixel-jour
 
 ## What you need
 
-1. **A WAX wallet.** Two usual starting points:
-   - **[My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md)** runs in the browser. Current docs describe a passkey to unlock and approve, plus a 12-word recovery phrase. Sign-in can use email, Google, or Apple. Write the recovery words down offline. Illustrated notes: [My Cloud Wallet guides](../introduction/wax-ecosystem-guides/cloud-wallet/README.md).
+1. **A WAX wallet.** Anchor is the primary starting wallet. My Cloud Wallet is the secondary browser wallet.
    - **[Anchor](../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md)** keeps keys with you. Official site: [anchorwallet.io](https://anchorwallet.io). Back up the keys or recovery material the wallet gives you.
+   - **[My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md)** runs in the browser. Current docs describe a passkey to unlock and approve, plus a 12-word recovery phrase. Sign-in can use email, Google, or Apple. Write the recovery words down offline. Illustrated notes: [My Cloud Wallet guides](../introduction/wax-ecosystem-guides/cloud-wallet/README.md).
 2. **A little WAX** for CPU, NET, and RAM. WAX does not use an Ethereum-style gas fee. You still need those resources. PowerUp rents CPU and NET. It does not buy RAM. Details: [WAX 101](../education/getting-set-up-on-wax/wax-101.md). How to acquire WAX: [How to get WAX](../education/getting-set-up-on-wax/how-to-get-wax.md).
 3. **A private place to store the backup.** Paper, offline. Not a chat, not a screenshot in a cloud album, not a DM.
 

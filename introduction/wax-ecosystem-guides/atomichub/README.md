@@ -10,7 +10,7 @@ Last reviewed: Dec 2026
 
 ## Getting Started
 1. Visit [atomichub.io](https://atomichub.io/)
-2. Connect Cloud Wallet (passkey) or Anchor.
+2. Connect Anchor, or My Cloud Wallet with a passkey.
 
 Full tutorials in sub-files.
 

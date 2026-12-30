@@ -8,7 +8,7 @@ description: >-
 
 **Welcome to Solana on the Pixel Journey!** 🚀
 
-As we expand our multi-chain adventure beyond our WAX roots (launched 2023, Pixals minted Spring 2024, 1050+ days strong), Solana represents one of the most exciting high-performance ecosystems for collectors, creators, and learners. With blazing speed and near-zero fees, it's a natural next step in our journey — and perfectly aligned with the modular power of **PxPackages** and the upcoming standalone **PxLearn Portal**.
+As we expand our multi-chain adventure beyond our WAX roots (launched 2023, Pixals minted Spring 2024, building since the WAX launch in 2023), Solana represents one of the most exciting high-performance ecosystems for collectors, creators, and learners. With blazing speed and near-zero fees, it's a natural next step in our journey — and perfectly aligned with the modular power of **PxPackages** and the upcoming standalone **PxLearn Portal**.
 
 ## What Makes Solana Different
 

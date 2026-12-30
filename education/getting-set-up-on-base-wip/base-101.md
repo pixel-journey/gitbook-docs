@@ -11,7 +11,7 @@ description: >-
 
 Base is a high-performance Ethereum Layer 2 incubated by Coinbase. It brings Ethereum's security and ecosystem with much lower fees and faster speeds — making it one of the best environments for onboarding new collectors and for casual-to-serious NFT collecting.
 
-As part of our multi-chain journey (WAX roots in 2023, 1050+ days strong), Base is a natural extension. With **PxPackages** enabling modular cross-chain experiences, Base offers an excellent low-friction environment for future features and community growth, leading toward the **PxLearn Portal**.
+As part of our multi-chain journey (WAX roots in 2023, building since the WAX launch in 2023), Base is a natural extension. With **PxPackages** enabling modular cross-chain experiences, Base offers an excellent low-friction environment for future features and community growth, leading toward the **PxLearn Portal**.
 
 ## What Makes Base Special
 

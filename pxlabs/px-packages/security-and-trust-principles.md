@@ -1,14 +1,14 @@
 # 🛡️ Security & Trust Principles
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> The security and trust principles for Px Packages and Px Portals are in active definition. Core security architecture, key management strategies, audit approaches, and user trust mechanisms are being established. Many low-level security details remain intentionally private until systems are more mature.  
+> The security and trust principles for PxPackages and PxPortals are in active definition. Core security architecture, key management strategies, audit approaches, and user trust mechanisms are being established. Many low-level security details remain intentionally private until systems are more mature.  
 > **We welcome high-level feedback** on security priorities and transparency expectations. Join our Discord to share your thoughts.
 
-Security is not an add-on in **Px Packages** — it is a foundational design principle that influences every layer of the architecture. The goal is to build a system that users can genuinely trust with their assets, data, identity, and automation rules over the long term.
+Security is not an add-on in **PxPackages** — it is a foundational design principle that influences every layer of the architecture. The goal is to build a system that users can genuinely trust with their assets, data, identity, and automation rules over the long term.
 
 ## 🎯 Core Security Philosophy
 
-Px Packages follows several guiding principles:
+PxPackages follows several guiding principles:
 
 - **User Sovereignty First** — Users remain in control of their keys, data, and automation rules at all times.
 - **Defense in Depth** — Multiple layers of protection are applied rather than relying on any single control.
@@ -35,7 +35,7 @@ Px Packages follows several guiding principles:
 
 ### Infrastructure & Package Security
 - Shared packages undergo rigorous review and testing.
-- Consistent security patterns are enforced across all experiences built on Px Packages.
+- Consistent security patterns are enforced across all experiences built on PxPackages.
 - Ongoing monitoring and response processes for the shared infrastructure.
 
 ## 🔗 Connection to Ownership & Progression
@@ -44,12 +44,12 @@ Many advanced security-sensitive features (particularly automation) are intentio
 
 ## 🚀 Long-Term Vision
 
-Security in Px Packages is expected to evolve toward:
+Security in PxPackages is expected to evolve toward:
 
 - Even stronger user-controlled key management and recovery options.
 - More sophisticated but still transparent automation guardrails.
 - Potential for community auditing and transparency mechanisms around shared packages.
-- Robust multi-chain security models as Px Portals expand beyond WAX/Antelope.
+- Robust multi-chain security models as PxPortals expand beyond WAX/Antelope.
 
 Trust is earned over time through consistent, thoughtful security design — not through marketing claims.
 

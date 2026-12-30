@@ -22,7 +22,7 @@ PxWallet is the **secure foundation** that powers everything else:
 - Your staking positions and yields from PxStaking are visible and manageable here.
 - Assets bought or sold in PxMarket flow directly into your portfolio view.
 - Rewards from PxHot and other activities appear in real time.
-- Future Px Portals will extend portfolio visibility and control across chains.
+- Future PxPortals will extend portfolio visibility and control across chains.
 - Learning achievements from PxLearn can unlock enhanced security features or display in your profile.
 
 **PxWallet is not available yet.** Until it ships, monitor the account in Anchor, My Cloud Wallet, or a WAX explorer.
@@ -41,7 +41,7 @@ Security is not an afterthought — it is a core design principle:
 - Enhanced multisig policy builder and approval workflows
 - Deeper analytics and historical performance views
 - Improved mobile-first experience and gesture support
-- Tighter integration with Px Portals for future cross-chain portfolio management
+- Tighter integration with PxPortals for future cross-chain portfolio management
 - More intelligent alerts and opportunity notifications
 
 **We are actively collecting feedback** on security flows, portfolio visualization, and which features matter most to different types of users. Join the Discord to participate in testing.

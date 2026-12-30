@@ -1,33 +1,33 @@
-# 📦 Px Packages & Px Portals — The Strategic Infrastructure Layer
+# 📦 PxPackages & PxPortals — The Strategic Infrastructure Layer
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> Px Packages and the Px Portals framework are in active foundational development. The core architectural principles, modularity goals, and high-level cross-chain vision are well-defined. Some implementation details are still being refined and certain components are in early integration or testing phases.  
+> PxPackages and the PxPortals framework are in active foundational development. The core architectural principles, modularity goals, and high-level cross-chain vision are well-defined. Some implementation details are still being refined and certain components are in early integration or testing phases.  
 > **We are actively seeking thoughtful feedback** on the overall direction, naming, and high-level concepts. Join our Discord to participate in early discussions and shape this critical layer of the ecosystem.
 
-**Px Packages** represent the next evolution in how we build, maintain, and scale the Pixel Journey ecosystem. They are designed as **modular, reusable, and future-proof building blocks** that power individual dApps while enabling seamless expansion across chains.
+**PxPackages** represent the next evolution in how we build, maintain, and scale the Pixel Journey ecosystem. They are designed as **modular, reusable, and future-proof building blocks** that power individual dApps while enabling seamless expansion across chains.
 
-At the heart of this vision sits **Px Portals** — the connectivity and orchestration layer that will allow smooth multi-chain and cross-dApp experiences.
+At the heart of this vision sits **PxPortals** — the connectivity and orchestration layer that will allow smooth multi-chain and cross-dApp experiences.
 
-## What Are Px Portals?
+## What Are PxPortals?
 
-Px Portals is the planned connectivity layer for Pixel Journey experiences. PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, and PxHot are in development. They are not platforms you can use today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
+PxPortals is the planned connectivity layer for Pixel Journey experiences. PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, and PxHot are in development. They are not platforms you can use today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 
-Instead of each dApp operating in isolation, Px Portals enables them to **share context, state, identity, and assets** in a secure, user-friendly way. It is the foundation that turns a collection of great tools into one cohesive, living ecosystem.
+Instead of each dApp operating in isolation, PxPortals enables them to **share context, state, identity, and assets** in a secure, user-friendly way. It is the foundation that turns a collection of great tools into one cohesive, living ecosystem.
 
 ## 🎯 Core Vision
 
-Px Packages + Px Portals are built around a clear, long-term philosophy:
+PxPackages + PxPortals are built around a clear, long-term philosophy:
 
 - **Modularity First** — Complex functionality is broken into clean, independently maintainable packages.
 - **Long-term Maintainability** — Making updates, audits, and improvements safer and more efficient over many years.
 - **Reusability Across Platforms** — Shared logic for wallets, staking, trading, notifications, and more — so every improvement benefits the entire suite.
 - **Cross-Chain Readiness** — Designed from the ground up to support multi-chain and cross-chain journeys (starting with WAX/Antelope and expanding outward).
 
-Px Portals acts as the **intelligent glue** — handling state synchronization, asset movement, unified identity, and seamless context sharing between different experiences.
+PxPortals acts as the **intelligent glue** — handling state synchronization, asset movement, unified identity, and seamless context sharing between different experiences.
 
 ## ✨ Key High-Level Capabilities
 
-While many technical details remain under active development, here are the core capabilities Px Portals aims to deliver:
+While many technical details remain under active development, here are the core capabilities PxPortals aims to deliver:
 
 - **Unified User Experience** — Move smoothly between platforms with consistent identity, preferences, and session state.
 - **Shared State & Context** — Your progress, balances, achievements, and settings are intelligently shared across relevant platforms.
@@ -41,7 +41,7 @@ These capabilities are being designed to feel natural and powerful to users whil
 
 ## 🌟 Benefits for Users
 
-Px Portals will deliver meaningful improvements to your daily experience:
+PxPortals will deliver meaningful improvements to your daily experience:
 
 - Less friction when moving between PxLanding, PxStaking, PxHot, PxMarket, etc.
 - More powerful combined experiences (e.g., your learning progress and battle performance both influencing your staking yields).
@@ -81,7 +81,7 @@ Current high-level priorities include:
 
 - Defining clean package boundaries and shared interfaces.
 - Establishing patterns for secure, user-friendly cross-dApp communication.
-- Building the initial Px Portals architecture for state sharing and orchestration.
+- Building the initial PxPortals architecture for state sharing and orchestration.
 - Ensuring offline resilience remains a core principle across all platforms.
 - Creating clear documentation and contribution pathways for long-term community involvement.
 
@@ -89,7 +89,7 @@ We are intentionally keeping many low-level and security-critical details privat
 
 ## 🚀 The Exciting Road Ahead
 
-Px Packages + Px Portals represent one of the most bullish and strategic parts of Pixel Journey’s long-term vision:
+PxPackages + PxPortals represent one of the most bullish and strategic parts of Pixel Journey’s long-term vision:
 
 - The ability to deliver consistent, high-quality, interconnected experiences across a growing suite of dApps.
 - A foundation that makes scaling to new chains and new types of experiences dramatically more efficient.
@@ -102,7 +102,7 @@ This is the infrastructure that will let Pixel Journey evolve from a collection 
 We are at an exciting stage where high-level direction and architectural decisions are still being shaped. Your perspective is extremely valuable.
 
 **Join our Discord** to:
-- Participate in early discussions about Px Packages and Px Portals
+- Participate in early discussions about PxPackages and PxPortals
 - Share ideas on what would make the ecosystem more powerful and sustainable
 - Get early visibility as these systems mature
 - Explore the PxDev Examples Vault and standards/templates repos if you’re interested in contributing code or patterns

@@ -35,7 +35,7 @@ PxStaking sits at the center of the Pixel Journey economy:
 - **DeFi Participation**: Connects seamlessly with liquidity provision on WAX DEXes, supporting the broader $PXJ ecosystem.
 - **PxWallet**: All staking positions and rewards are visible and manageable from your secure PxWallet.
 - **PxMarket**: Crafted items and ingredients can flow into or out of the marketplace.
-- **Future Px Portals**: Will eventually extend staking and yield opportunities across multiple chains.
+- **Future PxPortals**: Will eventually extend staking and yield opportunities across multiple chains.
 
 **This is where the majority of ongoing economic activity and yield generation happens for most Pixel Journey participants.**
 

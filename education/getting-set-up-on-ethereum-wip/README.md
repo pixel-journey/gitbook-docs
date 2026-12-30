@@ -6,7 +6,7 @@
 Ethereum is the original smart contract platform and the foundation of much of Web3. It offers the deepest liquidity, most mature ecosystem, and the strongest network effects — making it an essential chain for serious multi-chain explorers.
 {% endhint %}
 
-As part of our long-term adventure that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**, and now over **1,050 days strong**, we’re building bridges to Polygon, BASE, Ethereum, and beyond. Ethereum represents the "OG" layer where many of the most important protocols and communities live. While fees can be higher, the opportunities and depth are unmatched.
+As part of our long-term adventure that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**, and now over **building since the 2023 WAX launch**, we’re building bridges to Polygon, BASE, Ethereum, and beyond. Ethereum represents the "OG" layer where many of the most important protocols and communities live. While fees can be higher, the opportunities and depth are unmatched.
 
 This section will help you get comfortable on Ethereum safely and confidently.
 
@@ -56,4 +56,4 @@ Everything you learn here builds on the skills from WAX, Polygon, and Base — t
 Ethereum is where many of the biggest ideas in Web3 were born. By reaching this point in your journey, you’ve come a long way from your first wallet on WAX. The pixels are evolving — and so are you! 🚀🟦
 {% endhint %}
 
-*Pixel Journey — WAX 2023 • Pixals Spring 2024 • 1,050+ days of on-chain building • Expanding to Ethereum and beyond*
+*Pixel Journey — WAX 2023 • Pixals Spring 2024 • on-chain building since the WAX launch in 2023 • Expanding to Ethereum and beyond*

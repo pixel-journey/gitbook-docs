@@ -6,7 +6,7 @@
 Base is Coinbase’s fast, low-cost EVM chain built on Optimism. It offers excellent accessibility, strong developer tools, and growing NFT/gaming adoption — making it another natural expansion point for Pixel Journey explorers.
 {% endhint %}
 
-As part of our long-term adventure that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**, and now over **1,050 days strong**, we’re building bridges to Polygon, BASE, Ethereum, and beyond. Base combines speed, affordability, and the backing of Coinbase, giving you a smooth on-ramp into deeper EVM experiences.
+As part of our long-term adventure that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**, and now over **building since the 2023 WAX launch**, we’re building bridges to Polygon, BASE, Ethereum, and beyond. Base combines speed, affordability, and the backing of Coinbase, giving you a smooth on-ramp into deeper EVM experiences.
 
 This section will help you get comfortable on Base safely and confidently.
 
@@ -58,4 +58,4 @@ Every new chain you master makes you stronger in Web3. Base is an exciting place
 The pixels are spreading — and so is your knowledge! 🚀🟦
 {% endhint %}
 
-*Pixel Journey — WAX 2023 • Pixals Spring 2024 • 1,050+ days of on-chain building • Expanding to Base and beyond*
+*Pixel Journey — WAX 2023 • Pixals Spring 2024 • on-chain building since the WAX launch in 2023 • Expanding to Base and beyond*
