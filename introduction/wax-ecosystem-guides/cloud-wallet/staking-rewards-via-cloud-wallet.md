@@ -2,7 +2,7 @@
 description: Stake WAX, vote, and review rewards in My Cloud Wallet.
 ---
 
-# Staking and voting in My Cloud Wallet
+# 🗳️ Staking and voting in My Cloud Wallet
 
 Last reviewed: Dec 2026
 

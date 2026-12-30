@@ -1,4 +1,4 @@
-# WAX DAO token farms (historical)
+# 🪙 WAX DAO token farms (historical)
 
 Last reviewed: Dec 2026
 

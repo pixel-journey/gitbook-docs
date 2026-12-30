@@ -1,4 +1,4 @@
-# XPR Security Tips — Stay Safe in the Feeless Antelope Ecosystem
+# 🛡️ XPR Security Tips — Stay Safe in the Feeless Antelope Ecosystem
 
 **Security on XPR Network** follows Antelope best practices with some unique considerations due to its feeless design and growing ecosystem. As with WAX and other chains, the biggest risks are social engineering, phishing, and approving malicious contracts — not the blockchain itself.
 

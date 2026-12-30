@@ -1,4 +1,4 @@
-# Creating a WAX DAO NFT farm (historical)
+# 🆕 Creating a WAX DAO NFT farm (historical)
 
 Last reviewed: Dec 2026
 

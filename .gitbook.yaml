@@ -79,3 +79,33 @@ redirects:
   education/solana/ecosystem-guides/explorers-and-analytics: education/solana-ecosystem-guides/explorers-and-analytics/README.md
   education/solana/ecosystem-guides/nft-marketplaces: education/solana-ecosystem-guides/nft-marketplaces/README.md
   education/solana/ecosystem-guides/security-tips: education/solana-ecosystem-guides/security-tips/README.md
+  education/antelope-ecosystem-guides/wax/getting-started: education/getting-set-up-on-wax/README.md
+  education/antelope-ecosystem-guides/wax/getting-started/README: education/getting-set-up-on-wax/README.md
+  education/antelope-ecosystem-guides/wax/getting-started/README.md: education/getting-set-up-on-wax/README.md
+  education/wax-ecosystem-guides/README: introduction/wax-ecosystem-guides/README.md
+  education/wax-ecosystem-guides/README.md: introduction/wax-ecosystem-guides/README.md
+  education/wax-ecosystem-guides: introduction/wax-ecosystem-guides/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/alcor: introduction/wax-ecosystem-guides/alcor-exchange-dex/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/alcor.md: introduction/wax-ecosystem-guides/alcor-exchange-dex/README.md
+  education/antelope-ecosystem-guides/wax/nft-marketplaces/atomichub.md: introduction/wax-ecosystem-guides/atomichub/README.md
+  education/antelope-ecosystem-guides/wax/nft-marketplaces/atomichub: introduction/wax-ecosystem-guides/atomichub/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/tacoswap.md: introduction/wax-ecosystem-guides/tacoswap-dex/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/tacoswap: introduction/wax-ecosystem-guides/tacoswap-dex/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/adex.md: introduction/wax-ecosystem-guides/a-dex/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/adex: introduction/wax-ecosystem-guides/a-dex/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/waxfun: introduction/wax-ecosystem-guides/wax.fun/README.md
+  education/antelope-ecosystem-guides/wax/dexes-and-swapping/waxfun.md: introduction/wax-ecosystem-guides/wax.fun/README.md
+  education/antelope-ecosystem-guides/wax/creator-tools/nfthive.md: introduction/wax-ecosystem-guides/nfthive/README.md
+  education/antelope-ecosystem-guides/wax/creator-tools/nfthive: introduction/wax-ecosystem-guides/nfthive/README.md
+  education/antelope-ecosystem-guides/wax/creator-tools/waxdao: introduction/wax-ecosystem-guides/waxdao/README.md
+  education/antelope-ecosystem-guides/wax/creator-tools/waxdao.md: introduction/wax-ecosystem-guides/waxdao/README.md
+  education/antelope-ecosystem-guides/wax/defi-and-yield/alcor-farms.md: introduction/wax-ecosystem-guides/alcor-exchange-dex/alcor-farms.md
+  education/antelope-ecosystem-guides/wax/defi-and-yield/alcor-farms: introduction/wax-ecosystem-guides/alcor-exchange-dex/alcor-farms.md
+  education/antelope-ecosystem-guides/wax/explorers-and-analytics/waxitems: introduction/wax-ecosystem-guides/waxitems.com-explorer.md
+  education/antelope-ecosystem-guides/wax/explorers-and-analytics/waxitems.md: introduction/wax-ecosystem-guides/waxitems.com-explorer.md
+  education/antelope-ecosystem-guides/wax/explorers-and-analytics/eosauthority.md: introduction/wax-ecosystem-guides/eosauthority.com-explorer.md
+  education/antelope-ecosystem-guides/wax/explorers-and-analytics/eosauthority: introduction/wax-ecosystem-guides/eosauthority.com-explorer.md
+  education/antelope-ecosystem-guides/wax/wallets/anchor.md: introduction/wax-ecosystem-guides/anchor-wallet/README.md
+  education/antelope-ecosystem-guides/wax/wallets/anchor: introduction/wax-ecosystem-guides/anchor-wallet/README.md
+  education/antelope-ecosystem-guides/wax/wallets/cloud-wallet: introduction/wax-ecosystem-guides/cloud-wallet/README.md
+  education/antelope-ecosystem-guides/wax/wallets/cloud-wallet.md: introduction/wax-ecosystem-guides/cloud-wallet/README.md

@@ -1,4 +1,4 @@
-# Swapping on TacoSwap
+# 🔁 Swapping on TacoSwap
 
 Last reviewed: Dec 2026
 

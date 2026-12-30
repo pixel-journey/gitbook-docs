@@ -2,7 +2,7 @@
 description: Enable a collection on the WAX Cloud Wallet Bridge.
 ---
 
-# NFT Collection Bridge Setup
+# 🗂️ NFT Collection Bridge Setup
 
 Last reviewed: Dec 2026
 

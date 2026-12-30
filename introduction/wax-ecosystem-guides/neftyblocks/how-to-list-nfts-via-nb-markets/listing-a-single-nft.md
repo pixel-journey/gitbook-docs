@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Listing a single NFT
+# 1️⃣ Listing a single NFT
 
 To list a single NFT on Neftyblocks:
 

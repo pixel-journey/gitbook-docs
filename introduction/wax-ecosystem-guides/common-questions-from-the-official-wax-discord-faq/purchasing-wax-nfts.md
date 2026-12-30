@@ -2,7 +2,7 @@
 description: 'Q: Where can I buy WAX NFTs?'
 ---
 
-# Purchasing WAX NFTs
+# 🖼️ Purchasing WAX NFTs
 
 Last reviewed: Dec 2026
 

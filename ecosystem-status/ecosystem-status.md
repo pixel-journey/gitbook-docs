@@ -1,4 +1,4 @@
-# Ecosystem status
+# 📋 Ecosystem status
 
 This page is a dated snapshot of WAX projects that these docs cover, or that readers commonly meet. It is not a ranking and not financial advice. Front ends, owners, and contracts can change after the check date.
 

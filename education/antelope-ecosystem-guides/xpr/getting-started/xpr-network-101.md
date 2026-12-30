@@ -1,4 +1,4 @@
-# XPR Network 101 — Feeless Antelope Basics for Pixel Journey Explorers
+# 📘 XPR Network 101 — Feeless Antelope Basics for Pixel Journey Explorers
 
 **XPR Network** (formerly ProtonChain) is a high-performance, feeless Layer 1 blockchain built on the Antelope (EOSIO) framework — the same tech family as WAX. This makes it immediately familiar if you've used WAX accounts, resources, or NFTs.
 

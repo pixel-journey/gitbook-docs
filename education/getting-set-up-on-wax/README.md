@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before using a wallet, marketplace, or older WAX tool.
 {% endhint %}
 
-# Getting set up on WAX
+# 🛠️ Getting set up on WAX
 
 Last reviewed: Dec 2026
 
@@ -31,3 +31,24 @@ PxMarket and PxWallet are in development; see [pixeljourney.xyz](https://pixeljo
 - [12-step progression path](../../getting-started/your-pixel-journey-12-step-progression.md)
 - [The Pixal PFPs](../../season-1/the-pixal-pfps/README.md)
 - [Common pitfalls](../../getting-started/common-pixel-pitfalls.md)
+
+<!-- merged-from:education/antelope-ecosystem-guides/wax/getting-started/README.md -->
+
+## Notes kept from the shorter status page
+
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before using a wallet, marketplace, or older WAX tool.
+{% endhint %}
+
+## Getting set up on WAX
+
+Last reviewed: Dec 2026
+
+This hub points at the same current setup pages as [Getting set up on WAX](README.md).
+
+- Canonical [WAX 101](wax-101.md)
+- [My Cloud Wallet](../antelope-ecosystem-guides/wax/wallets/cloud-wallet.md) — passkey and 12-word recovery phrase; Google or Apple sign-in is still offered
+- [Anchor](../antelope-ecosystem-guides/wax/wallets/anchor.md) — self-custody key manager
+- Canonical [WAX security tips](wax-security-tips.md)
+
+Use the canonical WAX 101 page linked above.

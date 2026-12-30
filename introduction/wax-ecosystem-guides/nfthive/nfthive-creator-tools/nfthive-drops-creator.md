@@ -1,4 +1,4 @@
-# NFTHive Drops Creator
+# 🚀 NFTHive Drops Creator
 
 Last reviewed: Dec 2026
 

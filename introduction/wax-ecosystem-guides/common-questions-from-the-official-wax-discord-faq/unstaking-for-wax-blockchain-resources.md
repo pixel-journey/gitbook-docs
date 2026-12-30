@@ -2,7 +2,7 @@
 description: 'Q: How do I go about unstaking my WAXP so I can utilize it elsewhere?'
 ---
 
-# Unstaking for WAX Blockchain Resources
+# 🔓 Unstaking for WAX Blockchain Resources
 
 Last reviewed: Dec 2026
 

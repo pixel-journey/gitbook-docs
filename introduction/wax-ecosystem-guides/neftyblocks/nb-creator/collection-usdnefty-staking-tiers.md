@@ -1,4 +1,4 @@
-# Collection NEFTY staking tiers (historical)
+# 📶 Collection NEFTY staking tiers (historical)
 
 Last reviewed: Dec 2026
 

@@ -4,7 +4,7 @@ description: >-
   "Wallet"-menu got it too!
 ---
 
-# Transferring tokens on Waxblock.io
+# ➡️ Transferring tokens on Waxblock.io
 
 Last reviewed: Dec 2026
 

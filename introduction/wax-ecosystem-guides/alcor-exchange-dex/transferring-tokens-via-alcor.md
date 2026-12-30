@@ -1,4 +1,4 @@
-# Transferring tokens via Alcor
+# ➡️ Transferring tokens via Alcor
 
 Last reviewed: Dec 2026
 

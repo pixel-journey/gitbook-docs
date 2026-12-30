@@ -4,7 +4,7 @@ description: >-
   available resources on my WAX account?
 ---
 
-# WAX Account Activity
+# 📋 WAX Account Activity
 
 Last reviewed: Dec 2026
 

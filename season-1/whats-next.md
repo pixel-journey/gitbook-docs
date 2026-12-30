@@ -1,4 +1,4 @@
-# What's next?
+# 🚀 What's next?
 
 Season 1 built the WAX foundation. The next portals are still in development.
 

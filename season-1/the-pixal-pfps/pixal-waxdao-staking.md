@@ -6,7 +6,7 @@ description: Historical note on Pixal staking through WAX DAO.
 **Status (checked 30 Dec 2026):** `waxdao.io` returned HTTP 403. `farms.waxdao` still processed a claim. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../ecosystem-status/abandoned-dapps.md).
 {% endhint %}
 
-# Pixal WAXDAO staking
+# 🏦 Pixal WAXDAO staking
 
 Last reviewed: Dec 2026
 

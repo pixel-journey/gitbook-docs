@@ -2,7 +2,7 @@
 description: 'Q: How can I stake to obtain these resources on WAX?'
 ---
 
-# Staking for WAX Blockchain Resources
+# 🔒 Staking for WAX Blockchain Resources
 
 Last reviewed: Dec 2026
 

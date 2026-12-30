@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Your Inventory on Neftyblocks
+# 🎒 Your Inventory on Neftyblocks
 
 Neftyblocks gives you a convenient overview of all your WAX NFTs, active listings, and recent sales history in one place.
 

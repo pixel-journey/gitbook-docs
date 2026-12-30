@@ -2,7 +2,7 @@
 description: WAX NFT and token bridge at bridge.mycloudwallet.com.
 ---
 
-# Cloud Wallet Bridge
+# ☁️ Cloud Wallet Bridge
 
 Last reviewed: Dec 2026
 

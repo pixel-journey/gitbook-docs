@@ -1,4 +1,4 @@
-# WAX Labs
+# 🧪 WAX Labs
 
 Last reviewed: Dec 2026
 

@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Managing your Collection
+# ⚙️ Managing your Collection
 
 The NB Creator tools allow collection owners to manage various aspects of their project on Neftyblocks, including:
 

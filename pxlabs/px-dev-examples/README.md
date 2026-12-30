@@ -1,4 +1,4 @@
-# PxDev Examples Vault
+# 🧪 PxDev Examples Vault
 
 The index of Pixel Journey's educational repositories.
 

@@ -1,4 +1,4 @@
-# OKX Extension (Wax Wallet Guide)
+# 🟧 OKX Extension (Wax Wallet Guide)
 
 Last reviewed: Dec 2026
 

@@ -1,4 +1,4 @@
-# Anchor Wallet 101
+# 1️⃣ Anchor Wallet 101
 
 Last reviewed: Dec 2026
 

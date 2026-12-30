@@ -1,4 +1,4 @@
-# Liquidity pools on TacoSwap
+# 🏊 Liquidity pools on TacoSwap
 
 Last reviewed: Dec 2026
 

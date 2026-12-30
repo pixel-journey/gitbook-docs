@@ -1,4 +1,4 @@
-# NeftyBlocks guides (historical)
+# 📜 NeftyBlocks guides (historical)
 
 Last reviewed: Dec 2026
 

@@ -1,4 +1,4 @@
-# Personalizing your AH Profile
+# 👤 Personalizing your AH Profile
 
 Last reviewed: Dec 2026
 

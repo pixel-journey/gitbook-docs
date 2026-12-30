@@ -1,4 +1,4 @@
-# TACO staking and rewards
+# 🏦 TACO staking and rewards
 
 Last reviewed: Dec 2026
 

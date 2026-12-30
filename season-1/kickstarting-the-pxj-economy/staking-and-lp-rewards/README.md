@@ -4,7 +4,7 @@ description: >-
   token LP farms! 📉📈📉📈
 ---
 
-# Staking & LP-Rewards
+# 📈 Staking & LP-Rewards
 
 {% hint style="info" %}
 **Status (checked 30 Dec 2026):** Alcor and TacoSwap (swap.tacocrypto.io) were active. Pepperstake’s original domain was parked; pepperstake.online loaded. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md). Farm APRs on child pages are historical unless a live pool page says otherwise.

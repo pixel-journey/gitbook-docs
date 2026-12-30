@@ -1,4 +1,4 @@
-# My Cloud Wallet settings
+# ⚙️ My Cloud Wallet settings
 
 Last reviewed: Dec 2026
 

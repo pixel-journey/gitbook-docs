@@ -6,7 +6,7 @@ description: Wombat wallet front ends did not serve the product on 30 Dec 2026.
 **Status (checked 30 Dec 2026):** Wombat front ends did not serve the wallet. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md).
 {% endhint %}
 
-# Wombat Wallet 101
+# 📜 Wombat Wallet 101
 
 Last reviewed: Dec 2026
 

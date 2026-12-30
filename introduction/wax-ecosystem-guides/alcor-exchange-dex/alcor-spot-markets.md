@@ -2,7 +2,7 @@
 description: Place limit and market orders on Alcor WAX spot books.
 ---
 
-# Alcor Spot Markets
+# 📊 Alcor Spot Markets
 
 Last reviewed: Dec 2026
 

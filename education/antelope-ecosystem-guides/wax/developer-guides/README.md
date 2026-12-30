@@ -1,4 +1,4 @@
-# Developer guides for WAX and other Antelope chains
+# 🛠️ Developer guides for WAX and other Antelope chains
 
 Last reviewed: Dec 2026
 
@@ -80,3 +80,13 @@ const resultTx = await session.transact({
 - Import versions, rechecked: [late-2026-stacks.md](https://github.com/pixel-journey/pixel-journey-templates/blob/main/ai-prompts/knowledge-banks/late-2026-stacks.md)
 - Permission labs: `wax-permission-visualizer-and-editor`, `wax-wharfkit-session-keys-and-linked-permissions`
 - WharfKit's own repository: [wharfkit/wharfkit](https://github.com/wharfkit/wharfkit)
+
+## Examples in our GitHub
+
+These repositories are public. Most are educational labs, not production services.
+
+- [px-antelope-contract-template](https://github.com/pixel-journey/px-antelope-contract-template) — Educational Antelope contract scaffold. C++ is uncompiled and not deployed.
+- [px-ci-cdt-deterministic-compiler](https://github.com/pixel-journey/px-ci-cdt-deterministic-compiler) — Educational CDT workflow notes. Not a verified wasm and not the production compiler.
+- [px-antelope-mpc-threshold-vault](https://github.com/pixel-journey/px-antelope-mpc-threshold-vault) — Educational Antelope MPC course. WharfKit 4.0.2 recovers the vectors. No broadcast.
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Public engineering standards, including CI and claim rules.
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Public repository templates and scaffolds.

@@ -4,7 +4,7 @@ description: >-
   What can be done?
 ---
 
-# Unintended Actions on the WAX Blockchain
+# ⚠️ Unintended Actions on the WAX Blockchain
 
 Last reviewed: Dec 2026
 

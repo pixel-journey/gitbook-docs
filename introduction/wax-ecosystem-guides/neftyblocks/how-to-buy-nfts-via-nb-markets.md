@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# How to buy NFTs via NB markets
+# 🛍️ How to buy NFTs via NB markets
 
 To browse and purchase WAX NFTs on Neftyblocks, visit the marketplace:
 

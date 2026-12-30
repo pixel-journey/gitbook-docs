@@ -2,7 +2,7 @@
 description: 'Q: I''m a developer. How can I build on WAX?'
 ---
 
-# Building on WAX for Developers
+# 🧑‍💻 Building on WAX for Developers
 
 Last reviewed: Dec 2026
 

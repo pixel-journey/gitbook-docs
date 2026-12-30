@@ -1,4 +1,4 @@
-# Developer guides for EVM chains
+# 💠 Developer guides for EVM chains
 
 A large set of Pixel Journey labs is already public on [github.com/pixel-journey](https://github.com/pixel-journey). Most of them are Antelope labs. This page is the EVM map. It is not a second copy of those labs.
 

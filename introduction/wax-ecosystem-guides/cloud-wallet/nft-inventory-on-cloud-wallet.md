@@ -2,7 +2,7 @@
 description: View WAX NFTs held by the selected My Cloud Wallet account.
 ---
 
-# NFT inventory on My Cloud Wallet
+# 🖼️ NFT inventory on My Cloud Wallet
 
 Last reviewed: Dec 2026
 

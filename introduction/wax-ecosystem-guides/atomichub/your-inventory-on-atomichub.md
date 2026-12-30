@@ -1,4 +1,4 @@
-# Your inventory on Atomichub
+# 🎒 Your inventory on Atomichub
 
 Last reviewed: Dec 2026
 

@@ -3,7 +3,7 @@ description: The very beginning of this new grand Pixel Journey
 icon: '1'
 ---
 
-# Season 1 (WAX)
+# 🎮 Season 1 (WAX)
 
 {% hint style="info" %}
 **New to WAX?** Start with [Getting set up on WAX](../education/getting-set-up-on-wax/README.md). For tools that closed or changed hands, see [Ecosystem status](../ecosystem-status/ecosystem-status.md).

@@ -4,7 +4,7 @@ description: >-
   on Wax
 ---
 
-# NFTHive Drops
+# 📦 NFTHive Drops
 
 Last reviewed: Dec 2026
 

@@ -2,7 +2,7 @@
 description: Bridge supported tokens with the WAX Cloud Wallet Bridge.
 ---
 
-# Token Bridge
+# 🪙 Token Bridge
 
 Last reviewed: Dec 2026
 

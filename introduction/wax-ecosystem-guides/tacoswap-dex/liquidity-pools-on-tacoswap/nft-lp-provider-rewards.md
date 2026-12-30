@@ -4,7 +4,7 @@ description: >-
   rewards enabled as well!
 ---
 
-# NFT LP-Provider Rewards
+# 🖼️ NFT LP-Provider Rewards
 
 Last reviewed: Dec 2026
 

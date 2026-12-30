@@ -2,7 +2,7 @@
 description: Bridge an NFT from a collection that is enabled on the WAX bridge.
 ---
 
-# NFT Bridge
+# 🖼️ NFT Bridge
 
 Last reviewed: Dec 2026
 

@@ -2,7 +2,7 @@
 description: wax.bloks.io now redirects to the XPR Network explorer. Use waxblock.io for WAX.
 ---
 
-# wax.bloks.io explorer
+# ↩️ wax.bloks.io explorer
 
 Last reviewed: Dec 2026
 

@@ -1,4 +1,4 @@
-# Offline resilience
+# 📴 Offline resilience
 
 A Pixel Journey app should still open when the RPC is down. It should not pretend the chain moved.
 

@@ -1,4 +1,4 @@
-# Anchor Desktop App
+# 💻 Anchor Desktop App
 
 Last reviewed: Dec 2026
 

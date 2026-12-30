@@ -1,4 +1,4 @@
-# Your Account on NFTHive
+# 👤 Your Account on NFTHive
 
 Last reviewed: Dec 2026
 

@@ -2,7 +2,7 @@
 description: Creating and Claiming WAX Accounts
 ---
 
-# Creating Wax accounts via Waxblock.io (and MCW Claims!)
+# 🆕 Creating Wax accounts via Waxblock.io (and MCW Claims!)
 
 Last reviewed: Dec 2026
 

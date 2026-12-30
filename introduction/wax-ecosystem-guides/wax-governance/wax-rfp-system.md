@@ -4,7 +4,7 @@ description: >-
   Elected Council of Three!
 ---
 
-# Wax RFP System
+# 📝 Wax RFP System
 
 Last reviewed: Dec 2026
 

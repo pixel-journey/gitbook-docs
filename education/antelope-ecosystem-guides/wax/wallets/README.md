@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for Anchor, My Cloud Wallet, and Wombat.
 {% endhint %}
 
-# Wallets on WAX
+# 👛 Wallets on WAX
 
 Last reviewed: Dec 2026
 

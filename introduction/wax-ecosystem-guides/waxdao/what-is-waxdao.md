@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# What is WaxDAO?
+# ❓ What is WaxDAO?
 
 WaxDAO builds tools for users and creators on WAX. And offers a series of tools to help offer easy access to great collect/contract tools for adding utility to any project.
 

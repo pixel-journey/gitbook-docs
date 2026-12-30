@@ -2,7 +2,7 @@
 description: Vote and Claim your Rewards on WaxBlock!
 ---
 
-# WAXP Voting/Staking Rewards
+# 🗳️ WAXP Voting/Staking Rewards
 
 Last reviewed: Dec 2026
 

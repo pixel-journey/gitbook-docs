@@ -1,4 +1,4 @@
-# AtomicHub $WOMBAT rewards (historical)
+# 📜 AtomicHub $WOMBAT rewards (historical)
 
 Last reviewed: Dec 2026
 

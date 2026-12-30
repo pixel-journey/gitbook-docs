@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for Alcor, TacoSwap, A-DEX, and wax.fun.
 {% endhint %}
 
-# DEXes and swapping on WAX
+# 💱 DEXes and swapping on WAX
 
 Last reviewed: Dec 2026
 

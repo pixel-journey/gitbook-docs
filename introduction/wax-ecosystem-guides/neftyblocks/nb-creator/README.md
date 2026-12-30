@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# NB Creator
+# 🧰 NB Creator
 
 The **NB Creator** tools on Neftyblocks give collection owners and creators powerful features to launch drops, create blends, manage staking, run ads, and more.
 

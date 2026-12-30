@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# How to burn NFTs on Neftyblocks
+# 🔥 How to burn NFTs on Neftyblocks
 
 {% hint style="danger" %}
 **BEWARE: Burning NFTs is permanent and irreversible.**

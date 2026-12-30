@@ -4,7 +4,7 @@ description: >-
   PXJ, ecosystem tokens and sometimes (soon?) NFTs!
 ---
 
-# End-of-Month/Holder Airdrops
+# 🎁 End-of-Month/Holder Airdrops
 
 One of the first features of the Pixal PFPs will be an automatic airdrop chance on monthly draws of prizes from our NFT-reward-pool, and/or sweet token rewards. This is a tangible way to see the economy in action and learn real Web3 incentive mechanics.
 

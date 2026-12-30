@@ -1,4 +1,4 @@
-# Burning NFTs on AH
+# 🔥 Burning NFTs on AH
 
 Last reviewed: Dec 2026
 

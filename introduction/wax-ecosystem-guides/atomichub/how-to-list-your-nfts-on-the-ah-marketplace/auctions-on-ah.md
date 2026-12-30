@@ -1,4 +1,4 @@
-# Auctions on AH
+# 🔨 Auctions on AH
 
 Last reviewed: Dec 2026
 

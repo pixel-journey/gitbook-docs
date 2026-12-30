@@ -4,7 +4,7 @@ description: >-
   activated. What should I do?
 ---
 
-# Delay in WAXP Account Activation
+# ⏳ Delay in WAXP Account Activation
 
 Last reviewed: Dec 2026
 

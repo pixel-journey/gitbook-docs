@@ -1,6 +1,6 @@
 ![Pixel Journey 12-step progression path in a snake layout. Follow the arrows from 01 to 12. Row 1 runs left to right: Step 1 Create your first wallet with My Cloud Wallet or Anchor and back up recovery words offline; Step 2 Join the community on Discord; Step 3 Learn what Pixals are — AtomicAssets NFTs used as identity, collectible, and membership. Row 2 runs right to left: Step 4 Obtain your first Pixal; the OG drop is sold out, so use a marketplace you checked yourself; Step 5 Understand Pixel Ingredients, the building blocks of the Season 1 economy; Step 6 Master recycling, which turns items back into resources. Row 3 runs left to right: Step 7 Learn crafting by combining Ingredients after reading the recipe; Step 8 Earn PXJ, the project token, and learn how it is earned before chasing it; Step 9 Stake PXJ only after reading lock-ups, rewards, and current farm status. Row 4 runs right to left: Step 10 Join governance through the Rock Council and read a proposal before voting; Step 11 Go cross-chain by learning how bridges work and moving a small amount only after you understand the risk; Step 12 Help the next pioneer by staying active and contributing art, moderation, or code.](../.gitbook/assets/12-step-progression-path.png)
 
-# Your Pixel Journey: the 12-step progression path
+# 🗺️ Your Pixel Journey: the 12-step progression path
 
 This is the longer quest log after [Start here](new-here-start-your-pixel-journey.md). Each step teaches one Pixel Journey idea and one Web3 habit. You do not have to finish them in a day.
 

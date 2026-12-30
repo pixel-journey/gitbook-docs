@@ -1,4 +1,4 @@
-# Staking and unstaking CPU and NET on waxblock.io
+# ⚡ Staking and unstaking CPU and NET on waxblock.io
 
 Last reviewed: Dec 2026
 

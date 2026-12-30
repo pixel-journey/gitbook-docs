@@ -2,7 +2,7 @@
 description: Season 1 on WAX continues. Upcoming portals are in development.
 ---
 
-# Roadmap
+# 🗺️ Roadmap
 
 <figure><img src="../.gitbook/assets/freemium-microtransaction.gif" alt="Illustration from the Pixel Journey docs"></figure>
 

@@ -1,4 +1,4 @@
-# Managing wallet resources on My Cloud Wallet
+# 📦 Managing wallet resources on My Cloud Wallet
 
 Last reviewed: Dec 2026
 

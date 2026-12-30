@@ -2,7 +2,7 @@
 description: Browse listed WAX dApps from My Cloud Wallet.
 ---
 
-# dApp explorer
+# 🧭 dApp explorer
 
 Last reviewed: Dec 2026
 

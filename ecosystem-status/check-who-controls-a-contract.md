@@ -1,4 +1,4 @@
-# How to check who controls a contract before you use it
+# 🔎 How to check who controls a contract before you use it
 
 On WAX, a website can disappear while the contract account keeps running. The people who can replace that contract are the people who control the contract account’s `owner` permission. Check that before you stake, list, wrap, or send assets to the contract.
 

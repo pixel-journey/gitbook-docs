@@ -1,4 +1,4 @@
-# Name bids on waxblock.io
+# 🏷️ Name bids on waxblock.io
 
 Last reviewed: Dec 2026
 

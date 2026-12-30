@@ -1,4 +1,4 @@
-# Developer guides for Solana
+# ☀️ Developer guides for Solana
 
 Pixel Journey's public labs are mostly Antelope. This page says how to start a Solana client without copying the legacy library those labs do not use.
 

@@ -1,4 +1,4 @@
-# How to list your NFTs on the AH Marketplace
+# 🏷️ How to list your NFTs on the AH Marketplace
 
 Last reviewed: Dec 2026
 

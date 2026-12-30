@@ -1,4 +1,4 @@
-# Alcor Exchange on WAX
+# 📈 Alcor Exchange on WAX
 
 Last reviewed: Dec 2026
 
@@ -37,3 +37,31 @@ Older URLs such as `/farms` and `/buy-crypto` returned 404.
 Bookmark `alcor.exchange`. Read the tokens, amounts, and contract actions before you sign. WAX swaps use signed transfers and contract actions, not an ERC-20 approval.
 
 PxSwap is unreleased. Use Alcor or another live DEX for swaps today.
+
+<!-- merged-from:education/antelope-ecosystem-guides/wax/dexes-and-swapping/alcor.md -->
+
+## Notes kept from the shorter status page
+
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Alcor is active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
+## Alcor Exchange on WAX
+
+Last reviewed: Dec 2026
+
+Alcor is a self-custodial exchange at [alcor.exchange](https://alcor.exchange). On 30 Dec 2026 the homepage described swap and trade on XPR Network, WAX, Vaulta, and Telos.
+
+Detailed guides: [Alcor Exchange DEX](README.md).
+
+This page does not claim Hyperliquid perpetuals or 50x leverage. Those claims were not confirmed on alcor.exchange.
+
+PxSwap and PxWallet are unreleased. Compare quotes with [TacoSwap](../../../education/antelope-ecosystem-guides/wax/dexes-and-swapping/tacoswap.md). Read token contracts before you sign. WAX swaps are signed contract actions, not ERC-20 approvals.
+
+## Examples in our GitHub
+
+These repositories are public. Most are educational labs, not production services.
+
+- [alcor-ui](https://github.com/pixel-journey/alcor-ui) — Public Alcor Exchange interface repository.
+- [px-alcor-bridge-memo-and-credit-rules](https://github.com/pixel-journey/px-alcor-bridge-memo-and-credit-rules) — Educational Alcor Bridge memo and credit rules. Not a live bridge client.
+- [wax-alcor-pool-migration-tracker](https://github.com/pixel-journey/wax-alcor-pool-migration-tracker) — Educational moved-share calculation. Does not read a live Alcor pool.

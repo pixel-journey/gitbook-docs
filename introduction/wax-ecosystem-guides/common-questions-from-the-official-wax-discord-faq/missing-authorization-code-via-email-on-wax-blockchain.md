@@ -2,7 +2,7 @@
 description: 'Q: I haven''t received my Authorization Code in my email. What should I do?'
 ---
 
-# Missing Authorization Code via Email on WAX Blockchain
+# 📧 Missing Authorization Code via Email on WAX Blockchain
 
 Last reviewed: Dec 2026
 

@@ -6,7 +6,7 @@ description: Create or migrate My Cloud Wallet with a passkey and a 12-word reco
 **Status (checked 30 Dec 2026):** My Cloud Wallet is active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# My Cloud Wallet 101
+# 1️⃣ My Cloud Wallet 101
 
 Last reviewed: Dec 2026
 

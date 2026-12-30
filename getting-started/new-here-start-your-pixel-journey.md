@@ -1,4 +1,4 @@
-# Start here
+# 🟦 Start here
 
 Pixel Journey is a community adventure for learning Web3 by doing. It started on WAX in 2023. You collect pixel NFTs called Pixals, try the tools around them, and learn how wallets, tokens, and signatures actually work.
 

@@ -2,7 +2,7 @@
 description: It may just pay off to hold those Pixals folks! 🎁👀
 ---
 
-# Rock/PixelPet (Trait) Airdrops
+# 🪨 Rock/PixelPet (Trait) Airdrops
 
 Among the Pixal PFPs traits there will be three (3) trait types with a chance to on their own reward the PFP holders with NFT airdrops at a later (and community announced) date. These three are:&#x20;
 

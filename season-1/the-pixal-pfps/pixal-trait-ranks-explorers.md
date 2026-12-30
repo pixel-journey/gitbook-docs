@@ -9,7 +9,7 @@ description: >-
 **Status (checked 30 Dec 2026):** pfpwizard.xyz failed the TLS handshake. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# Pixal Trait/Ranks Explorers
+# 🔎 Pixal Trait/Ranks Explorers
 
 PFPWizard’s original domain failed TLS on 30 December 2026. The embeds below are historical. NFTHive rankings were reachable that day.
 

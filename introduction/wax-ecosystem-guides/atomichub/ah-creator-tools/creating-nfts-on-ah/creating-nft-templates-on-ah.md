@@ -1,4 +1,4 @@
-# Creating NFT-Templates on AH
+# 🧩 Creating NFT-Templates on AH
 
 Last reviewed: Dec 2026
 

@@ -1,4 +1,4 @@
-# Creating a new collection
+# 🆕 Creating a new collection
 
 Last reviewed: Dec 2026
 
