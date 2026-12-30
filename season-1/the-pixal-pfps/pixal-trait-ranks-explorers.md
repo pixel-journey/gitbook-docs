@@ -11,6 +11,8 @@ description: >-
 
 # Pixal Trait/Ranks Explorers
 
+PFPWizard’s original domain failed TLS on 30 December 2026. The embeds below are historical. NFTHive rankings were reachable that day.
+
 ### PFP Wizard:
 
 {% embed url="https://www.pfpwizard.xyz/pfp/pixals/traits/" %}

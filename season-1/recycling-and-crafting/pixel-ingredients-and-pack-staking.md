@@ -6,6 +6,11 @@ description: >-
 
 # Pixel Ingredients & Pack Staking
 
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** waxdao.io returned HTTP 403. NeftyBlocks did not serve a usable page. NFTHive was up. Farm and blend contracts can still run when a website is down. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and [How to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md) before staking or blending. Rates below are historical docs figures, not a live quote.
+{% endhint %}
+
+
 As part of season 1, we will introduce WaxDAO and the features there, from where we'll setup farms for certain of our templates to become stakeable for $PXJ, WUF and Wax.
 
 These templates/schemas will initially be the Pixel Packs (that the Pixal PFPs blend into), and soon after their release to include the pixel ingredients that the packs unpack into, as well as later the Pixel collectibles we'll end up crafting with them along the journey.

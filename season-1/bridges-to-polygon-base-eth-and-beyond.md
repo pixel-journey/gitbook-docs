@@ -45,6 +45,6 @@ Bridging is one of the most important skills in modern Web3. It teaches you abou
 
 Bridging is a beautiful extension of our flexible, milestone-driven journey. It allows us to carry the spirit of WAX (our strong foundation since 2023) into the wider Web3 world while building the most educational and pixel-perfect adventure possible.
 
-Over 1050 days strong — and the bridges ahead are full of exciting new pixels! 🚀🛸
+Check current bridge docs before you move an asset. Snapshot airdrops can be missed while a Pixal is bridged or custodially staked.
 
 *Part of our mission to make every individual section Px Perfect, meaningful, and maximally helpful.*

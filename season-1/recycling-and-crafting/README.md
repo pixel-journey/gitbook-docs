@@ -4,6 +4,10 @@ description: Pixels don't just appear out of nowhere on this journey (just yet, 
 
 # ♻️ Recycling & Crafting
 
+{% hint style="warning" %}
+**Front ends (checked 30 Dec 2026):** NeftyBlocks did not serve a usable page. `pixelpack.pixeljourney.xyz` redirected to a NeftyBlocks packs URL and returned HTTP 503. Blend contracts can still be live when a website is down. Check [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../ecosystem-status/abandoned-dapps.md) before you recycle. PxCraft (`craft.pxj`) is in development and was not on chain that day.
+{% endhint %}
+
 A core recurring mechanic in Pixel Journey is **recycling** (blending) of NFTs and pixel collectibles. Most assets are designed to be reusable or upgradable into new things as we progress through each phase. This creates a sustainable, rewarding economy where your early participation continues to generate value.
 
 The Pixal PFPs serve as the primary key to unlock the Pixel Journey economy in Season 1 through their near-exclusive access to PixelPacks. Our $PXJ token is a core resource required at every step of the recycling and crafting routes.
@@ -24,7 +28,7 @@ Recycling and crafting are not just mechanics — they are the heart of our sust
 
 ### What You'll Learn Through Recycling & Crafting
 
-- **Sustainable Economy Design**: How burns, faucets, and progressive costs create balance (tied to our yearly New Year’s Eve PXJ mint of ~10% remaining supply to dao.pxj / team.pxj / dev.pxj / defi.pxj / craft.pxj pools).
+- **Sustainable Economy Design**: How burns, faucets, and progressive costs create balance. The 6 January 2026 PXJ issue memo named `defi.pxj`, `collect.pxj`, `dev.pxj`, `team.pxj`, and `dao.pxj`.
 - **NFT Utility & Blending**: How traits, probabilities, and combinations create rarity and value.
 - **Staking & Rewards**: How to put assets to work earning PXJ.
 - **Strategic Participation**: Timing, risk management, and community coordination.

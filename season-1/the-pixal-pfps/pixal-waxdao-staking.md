@@ -16,4 +16,6 @@ The farm started on 18 March 2024 at 0.25 PXJ per hour per Pixal, later 0.5 PXJ/
 
 The old page said the staking was non-custodial, so Pixals stayed in the staker’s wallet. Confirm that on the contract before you trust any remaining position. `farms.waxdao` still processed claims on 30 Dec 2026, so assets or rewards may still sit in the contract even though the website is down.
 
+[stake.pixeljourney.xyz](https://stake.pixeljourney.xyz) loaded a frameset to the project staking page on 30 December 2026. After Season 1, the docs said it would be up to the [Rock Council](../the-rock-council.md) whether to keep boosting this farm.
+
 Read [how to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md) before you sign a claim or unstake.

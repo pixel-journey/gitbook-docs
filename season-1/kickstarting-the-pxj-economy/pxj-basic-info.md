@@ -20,14 +20,16 @@ By following this model each Season along the way will slowly have a lower alloc
 
 * Find PXJ on chain:
   * [https://waxblock.io](https://waxblock.io) (search the `pixeljourney` contract and PXJ token)
+  * [wax.eosauthority.com](https://wax.eosauthority.com)
   * [Alcor PXJ analytics](https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney)
+  * `wax.bloks.io` redirected away from WAX on 30 December 2026.
 * PXJ/WAX Alcor Pools stats and analytics:&#x20;
 
 {% embed url="https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney" %}
 [https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney](https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney)
 {% endembed %}
 
-* WAX On Edge analytics are omitted. `waxonedge.app` did not serve the product on 30 Dec 2026.
+* WAX On Edge analytics are omitted. `waxonedge.app` did not serve the product on 30 Dec 2026. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
 
 
 
@@ -77,7 +79,7 @@ By following this model each Season along the way will slowly have a lower alloc
 
 ### Pixel Journey NB Drops page:
 
-* NeftyBlocks Drops (to purchase $PXJ redeemable PXJ Token Coins for WAX or PXJ):&#x20;
+* NeftyBlocks Drops (historical links; the NeftyBlocks website did not serve a usable page on 30 December 2026):&#x20;
 
 {% embed url="https://neftyblocks.com/collection/pixeljourney/drops" %}
 [https://neftyblocks.com/collection/pixeljourney/drops](https://neftyblocks.com/collection/pixeljourney/drops/204580)
@@ -93,7 +95,7 @@ By following this model each Season along the way will slowly have a lower alloc
 [https://neftyblocks.com/collection/pixeljourney/blends/blend.nefty/33064](https://neftyblocks.com/collection/pixeljourney/blends/blend.nefty/33064)
 {% endembed %}
 
-* WaxDAO redemption page - with a flat 8000 PXJ claim, not further expanded on once mints run out:
+* WaxDAO redemption page (historical; waxdao.io returned HTTP 403 on 30 December 2026) — with a flat 8000 PXJ claim, not further expanded on once mints run out:
 
 {% embed url="https://waxdao.io/blends/1714" %}
 [https://waxdao.io/blends/1714](https://waxdao.io/blends/1714)

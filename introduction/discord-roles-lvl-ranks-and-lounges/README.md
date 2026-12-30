@@ -31,7 +31,7 @@ We currently support:
 - ETH/Polygon linking (coming soon / being finalized)
 
 {% hint style="warning" %}
-Setting up Honeycomb currently costs around ~8.8 WAX. You’ll need to purchase a Honeycomb from the sixpm drop on Neftyblocks and transfer/burn it with your unique memo.
+Setting up Honeycomb currently costs around ~8.8 WAX. You’ll need to purchase a Honeycomb from the sixpm drop on Neftyblocks and transfer/burn it with your unique memo. On 30 December 2026 the NeftyBlocks website did not serve a usable page. Check [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before you follow an old drop link.
 
 Use the `/honeycomb` or `/verify` commands in our Discord for full step-by-step instructions.
 {% endhint %}
@@ -69,7 +69,7 @@ Higher levels take more time, but you also unlock more channels and opportunitie
 
 Holding certain NFTs (Pixals, WaxRocks, 1/1s, or partner project assets) can unlock exclusive roles with extra perks and channels.
 
-Pixal holders, WaxRocks holders, and Server Boosters also receive XP multipliers (10–30% boosts that can stack up to ~90–100%).
+Pixal holders, WaxRocks holders, and Server Boosters also receive XP multipliers. Official pages currently disagree on the WaxRocks figure: this Discord page says 10–30% (and 10–80% for Honeycomb roles), the Rock Council page says 30%, and the live homepage on 30 December 2026 says 10%. The number is unconfirmed until one current figure is published. See [The Rock Council](../../season-1/the-rock-council.md).
 
 ## tip.cc – Our Discord Tip Bot
 

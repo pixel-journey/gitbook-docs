@@ -50,8 +50,9 @@ This position continues to slowly reduce supply from both KING and PXJ over time
 
 ### How to Buy & Trade KING
 
-- Swap on [WaxOnEdge](https://waxonedge.app/swap/WAX_eosio.token/KING_alpha.waxfun)
-- View analytics on [WaxOnEdge](https://waxonedge.app/analytics/token/KING_alpha.waxfun) or [Alcor](https://alcor.exchange/v/wax/analytics)
+- Swap on [Alcor](https://alcor.exchange) or another live DEX listed on [Ecosystem status](../ecosystem-status/ecosystem-status.md)
+- View analytics on [Alcor](https://alcor.exchange/v/wax/analytics)
+- WaxOnEdge swap and analytics links are omitted here because that front end did not serve the product on 30 December 2026
 - Liquidity position: [Alcor](https://alcor.exchange/v/wax/swap/positions/109636)
 
 ### What's Next for KING?

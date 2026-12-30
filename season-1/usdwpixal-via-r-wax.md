@@ -22,4 +22,4 @@ R-WAX links to NFTHive. `rwax` owner and active keys matched `nft.hive` on 30 De
 
 WAX On Edge analytics links are removed. That front end was down on 30 Dec 2026.
 
-Liquidity, if you use it, is on live DEXes such as [Alcor](https://alcor.exchange) and [TacoSwap](https://swap.tacocrypto.io). This page is not a promise of future governance or cross-chain utility.
+Liquidity, if you use it, is on live DEXes such as [Alcor](https://alcor.exchange) and [TacoSwap](https://swap.tacocrypto.io). This page is not a promise of future governance or cross-chain utility. WaxOnEdge analytics links stay omitted because that front end was down on 30 December 2026.
