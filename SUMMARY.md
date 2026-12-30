@@ -277,6 +277,7 @@
   * [🛠️ WharfKit front ends](education/antelope-ecosystem-guides/wax/developer-guides/README.md)
   * [👷 CI workflows](developers/ci.md)
   * [📦 Open-source examples](developers/open-source-examples.md)
+  * [📚 Smart-contract examples](developers/smart-contract-examples.md)
 * [🖥️ For developers](journey-use-cases/for-developers.md)
 * [🧪 PxDev Examples Vault](pxlabs/px-dev-examples/README.md)
 * [🟣 XPR developer guides](education/antelope-ecosystem-guides/xpr/developer-guides/README.md)
