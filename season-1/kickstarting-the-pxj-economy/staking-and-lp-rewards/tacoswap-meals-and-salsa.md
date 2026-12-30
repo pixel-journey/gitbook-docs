@@ -38,7 +38,7 @@ Alcor Swap Pool Link:&#x20;
 [https://swap.tacocrypto.io/meal?search=pxj](https://swap.tacocrypto.io/meal?search=pxj)
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/image (97).png" alt=""><figcaption><p>PXJ/Token LP pairs on TacoSwap with PXJ MEAL rewards</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (97).png" alt=""><figcaption><p>PXJ/Token LP pairs on TacoSwap with PXJ MEAL rewards</p></figcaption></figure>
 
 * TacoSwap SALSA Staking Link:
 
@@ -46,7 +46,7 @@ Alcor Swap Pool Link:&#x20;
 [https://swap.tacocrypto.io/salsa?search=pxj](https://swap.tacocrypto.io/salsa?search=pxj)
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/image (96).png" alt=""><figcaption><p>SALSA Pool on Tacoswap -> Stake TACO Earn PXJ</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (96).png" alt=""><figcaption><p>SALSA Pool on Tacoswap -> Stake TACO Earn PXJ</p></figcaption></figure>
 
 *   Pepperstake **Pixel Journey $PXJ Token Stake**
 
@@ -56,4 +56,4 @@ Alcor Swap Pool Link:&#x20;
 [https://pepperstake.online/pool/203](https://pepperstake.online/pool/203)
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/image (95).png" alt=""><figcaption><p>PXJ staking pool on Pepperstake -> Stake PXJ Earn PXJ</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (95).png" alt=""><figcaption><p>PXJ staking pool on Pepperstake -> Stake PXJ Earn PXJ</p></figcaption></figure>

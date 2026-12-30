@@ -40,7 +40,7 @@ Whether you are brand new to Web3 or a seasoned explorer or builder, these docs 
 5. **[Getting Set Up on WAX](education/getting-set-up-on-wax/README.md)** — Wallets, first Pixal, safety basics.
 6. **[How to Get Your First Pixal](season-1/the-pixal-pfps/README.md)** — OG collection and entry point.
 
-**Already have a wallet?** Jump straight into [WAX 101](education/getting-set-up-on-wax/wax-101.md) or explore the full [Wax Ecosystem Guides](introduction/wax-ecosystem-guides/README.md).
+**Already have a wallet?** Jump straight into [WAX 101](education/getting-set-up-on-wax/wax-101.md) or explore the full [Wax Ecosystem Guides](education/wax-ecosystem-guides/README.md).
 
 **Developer or builder?** Head straight to the **[For Developers hub](journey-use-cases/for-developers.md)**, the **[PxDev Examples Vault](pxlabs/px-dev-examples/README.md)** (170+ production-grade educational code quests inside PxLabs), the [WAX Developer Guides](education/antelope-ecosystem-guides/wax/developer-guides/README.md), or our [standards & templates repos](https://github.com/pixel-journey/pixel-journey-standards) on GitHub. Everything is designed from our real 1,050+ day production experience.
 

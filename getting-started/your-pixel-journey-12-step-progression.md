@@ -1,4 +1,4 @@
-![Your Pixel Journey 12 Step Progression Path](.gitbook/assets/12-step-progression-path.png)
+![Your Pixel Journey 12 Step Progression Path](../.gitbook/assets/12-step-progression-path.png)
 
 # 🗺️ YOUR PIXEL JOURNEY — The Legendary 12-Step Progression Path
 
@@ -30,7 +30,7 @@ Every step is designed to:
 - Safely back up your seed phrase (write it down, never share, never screenshot)
 - Add a tiny bit of WAX for fees
 
-**→ Go here:** [Getting Set Up on WAX](education/getting-set-up-on-wax/)
+**→ Go here:** [Getting Set Up on WAX](../education/getting-set-up-on-wax/README.md)
 
 **Next Pixel Step:** Once your wallet is ready and secured, move to Step 2.
 
@@ -63,7 +63,7 @@ Every step is designed to:
 - Explore traits and ranks
 - Understand how Pixals connect to crafting, recycling, and governance
 
-**→ Go here:** [The Pixal PFPs](season-1/the-pixal-pfps/)
+**→ Go here:** [The Pixal PFPs](../season-1/the-pixal-pfps/README.md)
 
 **Next Pixel Step:** Time to get one in your wallet.
 
@@ -80,7 +80,7 @@ Every step is designed to:
 - Follow safe steps
 - Set it as your profile pic (fun optional)
 
-**→ Go here:** [The Pixal PFPs](season-1/the-pixal-pfps/)
+**→ Go here:** [The Pixal PFPs](../season-1/the-pixal-pfps/README.md)
 
 **Next Pixel Step:** Now understand the resources that power everything.
 
@@ -97,7 +97,7 @@ Every step is designed to:
 - Start collecting through gameplay or trading
 - Understand scarcity and balance
 
-**→ Go here:** [Recycling & Crafting](season-1/recycling-and-crafting/)
+**→ Go here:** [Recycling & Crafting](../season-1/recycling-and-crafting/README.md)
 
 **Next Pixel Step:** Put those ingredients to work.
 
@@ -114,7 +114,7 @@ Every step is designed to:
 - See what you get back
 - Understand long-term effects on rarity
 
-**→ Go here:** [Recycling & Crafting](season-1/recycling-and-crafting/)
+**→ Go here:** [Recycling & Crafting](../season-1/recycling-and-crafting/README.md)
 
 **Next Pixel Step:** Creation time!
 
@@ -131,7 +131,7 @@ Every step is designed to:
 - Check recipes and possibilities
 - Plan your next masterpiece
 
-**→ Go here:** [Recycling & Crafting](season-1/recycling-and-crafting/)
+**→ Go here:** [Recycling & Crafting](../season-1/recycling-and-crafting/README.md)
 
 **Next Pixel Step:** Get rewarded.
 
@@ -148,7 +148,7 @@ Every step is designed to:
 - Check your balance
 - Understand all earning methods
 
-**→ Go here:** [Kickstarting the PXJ-Economy](season-1/kickstarting-the-pxj-economy/)
+**→ Go here:** [Kickstarting the PXJ-Economy](../season-1/kickstarting-the-pxj-economy/README.md)
 
 **Next Pixel Step:** Make your PXJ work for you.
 
@@ -165,7 +165,7 @@ Every step is designed to:
 - Understand rewards and lock-ups
 - See connection to governance
 
-**→ Go here:** [Staking & LP-Rewards](season-1/kickstarting-the-pxj-economy/staking-and-lp-rewards/)
+**→ Go here:** [Staking & LP-Rewards](../season-1/kickstarting-the-pxj-economy/staking-and-lp-rewards/README.md)
 
 **Next Pixel Step:** Shape the future.
 
@@ -182,7 +182,7 @@ Every step is designed to:
 - Cast your first vote
 - Understand how proposals work
 
-**→ Go here:** [The Rock Council](season-1/the-rock-council.md)
+**→ Go here:** [The Rock Council](../season-1/the-rock-council.md)
 
 **Next Pixel Step:** Broaden horizons.
 
@@ -199,7 +199,7 @@ Every step is designed to:
 - Learn how bridging works safely
 - Try a small bridge when ready
 
-**→ Go here:** [Bridges to Polygon, BASE, ETH and beyond](season-1/bridges-to-polygon-base-eth-and-beyond.md)
+**→ Go here:** [Bridges to Polygon, BASE, ETH and beyond](../season-1/bridges-to-polygon-base-eth-and-beyond.md)
 
 **Next Pixel Step:** The final evolution.
 
@@ -217,11 +217,11 @@ Every step is designed to:
 - Contribute ideas, art, moderation, **or code**
 - Earn the respect of being a true builder
 
-**→ Go here:** [The Rock Council](season-1/the-rock-council.md)
+**→ Go here:** [The Rock Council](../season-1/the-rock-council.md)
 
 **Builder Bonus:** If you want to go deeper into building, exploring production patterns, or contributing code, check out:
-- **[For Developers Hub](journey-use-cases/for-developers.md)**
-- **[PxDev Examples Vault](pxlabs/px-dev-examples/README.md)** (170+ educational code quests inside PxLabs)
+- **[For Developers Hub](../journey-use-cases/for-developers.md)**
+- **[PxDev Examples Vault](../pxlabs/px-dev-examples/README.md)** (170+ educational code quests inside PxLabs)
 - **Developer Guides** across WAX, Solana, and EVM chains
 
 ---

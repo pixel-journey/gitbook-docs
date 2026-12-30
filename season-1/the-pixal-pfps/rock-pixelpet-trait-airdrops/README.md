@@ -17,11 +17,11 @@ Additionally each of the special PigaPhoto-BG traits will have a chance to both 
 
 <div>
 
-<figure><img src="../../../../.gitbook/assets/gm-fire-pixel-pupper-eyes.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/gm-fire-pixel-pupper-eyes.png" alt=""><figcaption></figcaption></figure>
 
  
 
-<figure><img src="../../../../.gitbook/assets/gm-gm--pixel.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/gm-gm--pixel.png" alt=""><figcaption></figcaption></figure>
 
 </div>
 

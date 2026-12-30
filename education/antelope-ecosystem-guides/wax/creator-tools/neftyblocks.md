@@ -1,3 +1,7 @@
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** [https://neftyblocks.com](https://neftyblocks.com) returned HTTP 103 and then timed out, so the frontend could not be confirmed. Treat marketplace and creator actions as unverified until you can load the site yourself.
+{% endhint %}
+
 # 🔮 Neftyblocks on WAX
 
 > **⚠️ Important Safety Note**  
@@ -38,7 +42,7 @@ Neftyblocks-style mechanics (blends, drops, staking tiers) are very relevant to 
 
 **For Collection Owners**: When using advanced creator tools like Neftyblocks, you may be asked to grant **notify authority** or other collection-level permissions. These are powerful and different from regular token approvals. See the dedicated guide for details and risks:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
 Neftyblocks remains useful for understanding advanced creator mechanics on WAX, but treat it as a higher-risk tool compared to more stable alternatives. Monitor community feedback closely.

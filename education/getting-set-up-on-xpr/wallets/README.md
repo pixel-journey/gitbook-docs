@@ -21,5 +21,5 @@ Both wallets are **non-custodial by default** when using the full account key se
 
 Choose your wallet below:
 
-- [WebAuth Wallet](webauth-101.md) — Recommended for most users
-- [Metal Pay](metal-pay-101.md) — Best for beginners and fiat on-ramp
+- [WebAuth Wallet](../xpr-wallets.md) — Recommended for most users
+- [Metal Pay](../xpr-wallets.md) — Best for beginners and fiat on-ramp

@@ -4,7 +4,7 @@ description: Stake your PXJ in our Pepperstake farms on its own, and earn PXJ re
 
 # PXJ (Pepper)staking
 
-<figure><img src="../../../../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 
 {% embed url="https://pepperstake.online/pool/203" %}
 [https://pepperstake.online/pool/203](https://pepperstake.online/pool/203)

@@ -9,7 +9,7 @@ Make sure to know there's a difference between WAXP, WAXE and which blockchains/
 
 
 
-WAXP is sent to Wax Accounts. WAXE to Ethereum Accounts. You can bridge from WAXP to WAXE and Visa-versa via the [CloudWallet](creating-a-wallet/cloudwallet-101.md) token bridges
+WAXP is sent to Wax Accounts. WAXE to Ethereum Accounts. You can bridge from WAXP to WAXE and Visa-versa via the [My Cloud Wallet](https://docs.mycloudwallet.com/guides/create-a-wallet) token bridges
 {% endhint %}
 
 Our main recommended route to acquire Wax is by market orders from exchanges listing Wax (a list can be found here via the [Wax page of coinmarketcap](https://coinmarketcap.com/currencies/wax/): [Exchanges listing Wax](https://coinmarketcap.com/currencies/wax/markets))

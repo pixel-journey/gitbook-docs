@@ -37,7 +37,7 @@ The Pixal PFPs are far more than just collectibles — they are your gateway int
 
 Among the traits we included references, tributes, and easter eggs to ~42 projects active in the Web3 space around the time of creation (Autumn 2023). The example above shows a headband/gold-necklace combo referencing the PocketPeople universe and their early Pixel PFPs.
 
-You can find many of the featured ecosystem projects in our [Ecosystem Partners](../../introduction/ecosystem-partners/) section.
+You can find many of the featured ecosystem projects in our Ecosystem Partners section.
 
 Certain trait groups (especially WaxRocks and PixelPets) make holders eligible for special airdrops. The WaxRocks trait in particular grants access to our first phase of PixelDAO governance.
 

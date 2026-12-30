@@ -56,7 +56,7 @@ By following this model each Season along the way will slowly have a lower alloc
 
 * Alcor Farm Link:
 
-<figure><img src="../../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
 
 {% embed url="https://alcor.exchange/farm" %}
 [https://alcor.exchange/farm](https://alcor.exchange/farm)

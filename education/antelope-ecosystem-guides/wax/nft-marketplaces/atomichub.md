@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** [atomichub.io](https://atomichub.io) is online. The [AtomicHub imprint](https://atomichub.io/imprint) says FACINGS INC. has operated AtomicHub since 4 March 2026. An [AtomicHub post of 2 September 2026](https://atomichub.io/blog/a-new-era-of-atomic-is-upon-us-introducing-atomicassets-v2-0-0) says FACINGS INC. took ownership from Spielworks Markets in the September 2025 bankruptcy. Confirm the site and the collection contracts yourself before a large trade.
+{% endhint %}
+
 # ⚛️ AtomicHub on WAX
 
 > **⚠️ Important Safety Note**  
@@ -31,6 +35,6 @@ While **PxMarket** is our top recommended marketplace for Pixel Journey assets g
 
 **For Collection Owners**: When using marketplaces and creator tools, be aware of **notify authority** and other collection-level permissions. These are different from regular token approvals. See the dedicated guide:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 *Educational content only. Always DYOR. Not financial advice.*

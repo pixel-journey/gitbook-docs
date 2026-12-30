@@ -34,7 +34,7 @@ We chose Polygon as one of our early expansion chains because it balances perfor
 
 ## How This Fits Your Pixel Journey
 
-If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. Polygon is one of the friendliest places to start that adventure.
+If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. Polygon is one of the friendliest places to start that adventure.
 
 Everything you learn here (wallets, bridging, gas, security) applies across many EVM chains — skills that will serve you for years in Web3.
 

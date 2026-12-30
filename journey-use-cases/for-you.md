@@ -36,7 +36,7 @@ We read and consider everything. No idea is too small.
 **Pixel Journey Tips for You**
 - Start where you are — use our wallet and getting-started guides.
 - Engage actively — your input shapes PxLearn content.
-- Track the bigger picture via the [Roadmap](roadmap-summary.md).
+- Track the bigger picture via the [Roadmap](../introduction/roadmap-summary.md).
 - Experiment safely with crafting, staking, and governance.
 
 This is **your** journey too. Over 1050 days strong, and the best chapters are still ahead. Welcome home. 🛸🧩✨

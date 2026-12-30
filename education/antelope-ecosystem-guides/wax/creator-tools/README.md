@@ -1,5 +1,9 @@
 # 🛠️ Creator Tools on WAX
 
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** [https://www.pfpwizard.xyz](https://www.pfpwizard.xyz) failed the TLS handshake, and [https://f12key.com](https://f12key.com) did not complete a connection. The older PFPWizard and F12Key guides are not in the current navigation until those sites can be rechecked.
+{% endhint %}
+
 > **⚠️ Important Safety Note**  
 > Many creator tools on WAX involve smart contracts, drops, blends, staking, and breeding. Always DYOR thoroughly, start small when testing new tools, and verify contracts before interacting. Some tools have had ownership changes and may be less reliable — use caution. Be especially cautious with new or high-value projects.
 
@@ -35,7 +39,7 @@ NFTHive offers creator tools, drops, crafts, collection management, and a second
 ### PFPWizard
 PFPWizard provides breeding mechanics, gems, magic power systems, leaderboards, and raffles.
 
-[Read the full PFPWizard guide →](pfpwizard.md)
+The PFPWizard site could not be loaded on 30 Dec 2026.
 
 ### WaxDAO
 WaxDAO supports token and NFT farms, staking, whitelisting, and creating custom tokens. It functions more as a creator and staking platform.
@@ -45,7 +49,7 @@ WaxDAO supports token and NFT farms, staking, whitelisting, and creating custom 
 ### F12Key
 F12Key serves as both a marketplace helper and a powerful creator tool for quick access to drops, blends, and setup actions.
 
-[Read the full F12Key guide →](f12key.md)
+The F12Key site could not be loaded on 30 Dec 2026.
 
 ## Important: Atomic Assets Permissions & Notify Authority
 
@@ -53,7 +57,7 @@ When using creator tools, collection owners sometimes grant **notify authority**
 
 For a detailed explanation of the risks and best practices, see:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 **Quick Summary**:
 - Notify authority gives another account/contract significant power over your collection.

@@ -28,7 +28,7 @@ NFTHive-style crafting and reward mechanics align well with the Pixel Journey fo
 
 **For Collection Owners**: When using creator platforms, you may encounter requests to grant **notify authority** or other collection-level permissions. These are powerful and different from regular token approvals. See the dedicated guide:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
 NFTHive can be a useful complement for specific crafting and collection needs. Combine it thoughtfully with PxMarket and PxWallet for the best Pixel Journey experience.

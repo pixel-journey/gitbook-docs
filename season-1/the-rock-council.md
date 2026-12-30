@@ -6,7 +6,7 @@ description: The first phase of building towards a PixelDAO
 
 The **Rock/WaxRocks Council** represents the first major step toward community-driven governance in Pixel Journey. It serves as the highest influence level in our current governance structure, with plans to evolve into a full **PixelDAO** as the project grows. This is your hands-on education in real Web3 governance — learning how communities make decisions, allocate resources, and shape the future together.
 
-<figure><img src="../../.gitbook/assets/pixelspetrock-ackaliens.png" alt="" width="563"><figcaption><p>A Pixal PFP with a random WaxRock trait generated at mint</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/pixelspetrock-ackaliens.png" alt="" width="563"><figcaption><p>A Pixal PFP with a random WaxRock trait generated at mint</p></figcaption></figure>
 
 ### Why Governance Education Matters in Your Pixel Journey
 

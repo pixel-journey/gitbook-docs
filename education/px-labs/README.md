@@ -30,12 +30,12 @@ PxLabs houses the next-generation dApps that power staking, trading, battling, l
 ## 🔗 Quick Navigation
 
 - [PxHot — Arena Battles](px-hot/README.md)
-- [PxLanding — The Hub](px-landing/README.md)
+- [PxLanding — The Hub](../../pxlabs/px-landing/README.md)
 - [PxWallet — Your Vault](px-wallet/README.md)
-- [PxStaking — Yield Engine](px-staking/README.md)
-- [PxSwap — Decentralized Exchange](px-swap/README.md)
-- [PxMarket — NFT Marketplace](px-market/README.md)
-- [PxLearn — Web3 Academy](px-learn/README.md)
+- [PxStaking — Yield Engine](../../pxlabs/px-staking/README.md)
+- [PxSwap — Decentralized Exchange](../../pxlabs/px-swap/README.md)
+- [PxMarket — NFT Marketplace](../../pxlabs/px-market/README.md)
+- [PxLearn — Web3 Academy](../../pxlabs/px-learn/README.md)
 
 **Stay tuned** — more tools (PxTD, PxSim, PxDie, and future mini-games) will be added as they mature.
 

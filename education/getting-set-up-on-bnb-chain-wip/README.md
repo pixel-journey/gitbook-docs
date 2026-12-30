@@ -34,7 +34,7 @@ We see BNB Chain as an important part of our expansion because it offers a high-
 
 ## How This Fits Your Pixel Journey
 
-If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. BNB Chain is another friendly and powerful destination that expands your pixel empire.
+If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. BNB Chain is another friendly and powerful destination that expands your pixel empire.
 
 Everything you learn here (wallets, bridging, gas, security) adds to your growing toolkit as a multi-chain Pixel Pioneer.
 

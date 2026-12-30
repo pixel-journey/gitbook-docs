@@ -125,7 +125,7 @@ Knowledge = power (and safer pixels).
 
 - Go back to the **[New Here? Start Here](new-here-start-your-pixel-journey.md)** hub
 - Follow the **[12-Step Legend Path](your-pixel-journey-12-step-progression.md)** step by step
-- Explore **[Season 1 Mechanics](season-1/)** once you have your first Pixal
+- Explore **[Season 1 Mechanics](../season-1/season-1-wax.md)** once you have your first Pixal
 
 You’ve got this, Pioneer.  
 The pixels are on your side. 🟦
