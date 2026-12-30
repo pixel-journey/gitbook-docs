@@ -2,6 +2,10 @@
 description: DROP IS LIVE!
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: pocketpeople.io and pocketpeople.world failed the TLS connection. Treat product links on this page as unverified until a live site is confirmed.
+{% endhint %}
+
 # Pocket People PFPs
 
 {% embed url="https://nfthive.io/drop/nfthivedrops/5868" %}

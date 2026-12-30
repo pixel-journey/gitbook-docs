@@ -5,10 +5,14 @@ description: >-
   legend!", by M3tztli, a Pixel Journey Legend!
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: stormstruggle.space loaded and identified itself as a Storm Struggle production, with page title Neon Dominion. The old /Gateway/ path returned HTTP 404.
+{% endhint %}
+
 # Storm Struggle
 
-{% embed url="https://stormstruggle.space/Gateway/" %}
-[https://stormstruggle.space/Gateway/](https://stormstruggle.space/Gateway/)
+{% embed url="https://stormstruggle.space/" %}
+[https://stormstruggle.space/](https://stormstruggle.space/)
 {% endembed %}
 
 

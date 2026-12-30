@@ -2,6 +2,10 @@
 description: Where Pocked Sized WaxRocks can even be found! 🪨👀
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: pocketpeople.io and pocketpeople.world failed the TLS connection. Treat product links on this page as unverified until a live site is confirmed.
+{% endhint %}
+
 # Gacha Event
 
 {% embed url="https://neftyblocks.com/collection/pocketsizedp/blends/blend.nefty/37060" %}

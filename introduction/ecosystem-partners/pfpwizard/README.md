@@ -2,6 +2,10 @@
 description: The home of Wizzy PFP series, Breeding, Gem Raffles & much more!
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: pfpwizard.xyz failed the TLS handshake. See Ecosystem status.
+{% endhint %}
+
 # PFPWizard
 
 

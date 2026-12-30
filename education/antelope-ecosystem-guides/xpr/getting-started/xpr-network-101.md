@@ -1,6 +1,6 @@
 # 📘 XPR Network 101 — Feeless Antelope Basics for Pixel Journey Explorers
 
-**XPR Network** (formerly ProtonChain) is a high-performance, feeless Layer 1 blockchain built on the Antelope (EOSIO) framework — the same tech family as WAX. This makes it immediately familiar if you've used WAX accounts, resources, or NFTs.
+**XPR Network** (formerly Proton) is an Antelope chain. On 30 Dec 2026 the official docs described it as gas-free for users: [docs.xprnetwork.org](https://docs.xprnetwork.org/getting-started/introduction). CPU, NET, and RAM still exist. Everyday users may not pay a gas fee, and dApps can cover resources. That is not the same as having no resource limits. Source: [How XPR Network achieves zero gas fees](https://xprnetwork.org/blog/how-xpr-network-achieves-zero-gas-fees).
 
 ## What Makes XPR Network Special
 

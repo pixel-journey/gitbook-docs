@@ -2,6 +2,10 @@
 description: The Stupid and Silly Cat Meme taking WAX with storm and endless YEETings!
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: yeet.quest returned HTTP 525. The WaxOnEdge analytics link points at a front end that was down.
+{% endhint %}
+
 # YEET
 
 {% embed url="https://yeet.quest/" %}

@@ -4,6 +4,10 @@ cover: ../../../.gitbook/assets/f3N_msug.png
 coverY: 0
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: wuffi.io redirected to giphy.com/wuffi. Do not treat the old WUFFI site as live. See Ecosystem status.
+{% endhint %}
+
 # WUFFI.io
 
 {% embed url="https://www.wuffi.io/" %}

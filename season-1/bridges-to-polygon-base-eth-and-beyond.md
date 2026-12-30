@@ -10,14 +10,7 @@ Certain series and collectibles from the Pixel Journey (including Pixals) are br
 
 This means your assets can move beyond WAX while retaining their utility and history. Bridging opens access to different markets, ecosystems, and features on each chain — a powerful real-world lesson in Web3 interoperability.
 
-We have already bridged to:
-
-- **Polygon** (view on OpenSea)
-- **Ethereum** (view on OpenSea)
-- **Base** (view on OpenSea)
-- **BNB Chain** (view on Monbase)
-
-All via the [WAX bridges guide](../education/antelope-ecosystem-guides/wax/bridges/README.md).
+Older notes said Pixel Journey assets had been bridged to Polygon, Ethereum, Base, and BNB Chain. Those destination claims were not reconfirmed on 30 Dec 2026. The live bridge is [bridge.mycloudwallet.com](https://bridge.mycloudwallet.com/). Check the current chain list there before you bridge. See the [WAX bridges guide](../education/antelope-ecosystem-guides/wax/bridges/README.md).
 
 Future phases will continue expanding bridging options as new opportunities arise. Mechanics from previous chains (like recycling on WAX) generally remain available even as we explore new ecosystems.
 

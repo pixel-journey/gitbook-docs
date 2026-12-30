@@ -258,12 +258,19 @@
 
 ## 🧑‍💻 Developers
 
+* [🧭 Developer path](developers/README.md)
+  * [📜 What contracts are](developers/contracts.md)
+  * [🧰 Toolchain and CDT](developers/toolchain.md)
+  * [🧪 Local testing](developers/local-testing.md)
+  * [🔐 Deploy and permissions](developers/deploy-and-permissions.md)
+  * [⚛️ AtomicAssets integration](developers/atomicassets.md)
+  * [🛠️ WharfKit front ends](education/antelope-ecosystem-guides/wax/developer-guides/README.md)
+  * [👷 CI workflows](developers/ci.md)
+  * [📦 Open-source examples](developers/open-source-examples.md)
 * [🖥️ For developers](journey-use-cases/for-developers.md)
-* [📦 Open-source examples](developers/open-source-examples.md)
 * [🧪 PxDev Examples Vault](pxlabs/px-dev-examples/README.md)
-* [🛠️ WAX developer guides](education/antelope-ecosystem-guides/wax/developer-guides/README.md)
 * [🟣 XPR developer guides](education/antelope-ecosystem-guides/xpr/developer-guides/README.md)
-* [⛓️ Vaulta developer guides](education/antelope-ecosystem-guides/eos/developer-guides/README.md)
+* [🔶 Vaulta developer guides](education/antelope-ecosystem-guides/eos/developer-guides/README.md)
 * [☀️ Solana developer guides](education/solana-ecosystem-guides/developer-guides/README.md)
 * [💠 EVM developer guides](education/evm-ecosystem-guides/developer-guides/README.md)
 
@@ -357,6 +364,28 @@
   * [⛓️ Antelope wallets](education/common-guides/wallets/antelope.md)
   * [💠 EVM wallets guide](education/common-guides/wallets/evm.md)
   * [🟣 Solana wallets guide](education/common-guides/wallets/solana.md)
+
+## 🤝 Partners
+
+* [🤝 Ecosystem partners](introduction/ecosystem-partners/README.md)
+  * [🅰️ A-DEX](introduction/ecosystem-partners/a-dex.md)
+  * [🎨 AI Geometrics and WAXART](introduction/ecosystem-partners/ai-geometrics-waxart-collective.md)
+  * [🎯 Bountyblok](introduction/ecosystem-partners/bountyblok.md)
+  * [🛰️ NIMA Odyssey](introduction/ecosystem-partners/nima-odyssey/README.md)
+  * [🧙 PFPWizard](introduction/ecosystem-partners/pfpwizard/README.md)
+  * [👛 Pocket People](introduction/ecosystem-partners/pocket-people/README.md)
+    * [🪙 Coins and staking](introduction/ecosystem-partners/pocket-people/coins-and-staking.md)
+    * [🎰 Gacha event](introduction/ecosystem-partners/pocket-people/gacha-event.md)
+    * [🏅 Pocket medals](introduction/ecosystem-partners/pocket-people/pocket-medals.md)
+    * [🖼️ Pocket People PFPs](introduction/ecosystem-partners/pocket-people/pocket-people-pfps.md)
+    * [🎫 Pocketverse Pass](introduction/ecosystem-partners/pocket-people/pocketverse-pass.md)
+  * [⛈️ Storm Struggle](introduction/ecosystem-partners/storm-struggle/README.md)
+  * [📡 WaxOnEdge](introduction/ecosystem-partners/waxonedge.md)
+  * [🐶 WUFFI](introduction/ecosystem-partners/wuffi.io/README.md)
+    * [🔗 Pawtner utility integrations](introduction/ecosystem-partners/wuffi.io/pawtner-utility-integrations.md)
+    * [🎁 WUFFI holder airdrops](introduction/ecosystem-partners/wuffi.io/wuffi-holder-airdrops.md)
+    * [👆 WUFFITap](introduction/ecosystem-partners/wuffi.io/wuffitap.md)
+  * [🐱 YEET](introduction/ecosystem-partners/yeet/README.md)
 
 ## 🧭 Use cases
 

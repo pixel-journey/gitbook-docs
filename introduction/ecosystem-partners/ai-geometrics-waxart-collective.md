@@ -4,6 +4,10 @@ description: >-
   Created by  @mr___riro, who also created the $WAXART Collective on Wax
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: waxart.io failed the TLS connection. Current status unverified.
+{% endhint %}
+
 # AI Geometrics/WAXART Collective
 
 ### The WAXART Collective

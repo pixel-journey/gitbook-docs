@@ -2,13 +2,13 @@
 
 A large set of Pixel Journey labs is already public on [github.com/pixel-journey](https://github.com/pixel-journey). Most of them are Antelope labs. This page is the EVM map. It is not a second copy of those labs.
 
-Checked against the npm registry on 2026-12-16. Run `npm view` again before you pin.
+Checked against the npm registry on 2026-12-30. Run `npm view` again before you pin.
 
 ## What the registry said that day
 
 | Package | Latest | How to treat it |
 | --- | --- | --- |
-| `viem` | 2.58.13 | The client library for new Pixel Journey EVM code. This is a v2 release. Do not write "use viem v3" until `npm view viem version` says 3. |
+| `viem` | 2.58.16 | The client library for new Pixel Journey EVM code. This is a v2 release. Do not write "use viem v3" until `npm view viem version` says 3. |
 | `wagmi` | 3.7.12 | React hooks on top of viem. Hook names changed between major versions. Read the docs for the major you installed. Do not copy `useContractRead` or `useContractWrite` from older guides. |
 | `@rainbow-me/rainbowkit` | 2.2.11 | One wallet picker. Confirm it supports the wagmi major you installed before you add it. |
 

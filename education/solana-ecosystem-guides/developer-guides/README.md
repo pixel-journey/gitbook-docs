@@ -2,11 +2,11 @@
 
 Pixel Journey's public labs are mostly Antelope. This page says how to start a Solana client without copying the legacy library those labs do not use.
 
-Checked against the npm registry on 2026-12-16.
+Checked against the npm registry on 2026-12-30.
 
 | Package | Latest that day | Use |
 | --- | --- | --- |
-| `@solana/kit` | 8.6.0 | New TypeScript. Pipe helpers, transaction messages, signers that are not the old `Keypair` class. |
+| `@solana/kit` | 8.7.0 | New TypeScript. Pipe helpers, transaction messages, signers that are not the old `Keypair` class. |
 | `@solana/web3.js` | still published | Legacy `Connection`, `Transaction`, and `PublicKey` classes. Do not start a new lab on them. |
 
 ```bash
