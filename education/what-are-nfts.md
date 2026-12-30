@@ -27,3 +27,11 @@ So, in a nutshell, NFTs are like one-of-a-kind digital treasures, and cryptocurr
 
 
 We think so! So if you do so too, [please come join us further along on Discord](https://discord.gg/WQ59KEBSMp), where there's always someone around to answer or help you with any issues you might encounter as well.
+
+## Where to go next
+
+- [Start here](../getting-started/new-here-start-your-pixel-journey.md)
+- [The Pixal PFPs](../season-1/the-pixal-pfps/README.md)
+- [Glossary](../getting-started/pixel-journey-glossary.md)
+- [12-step progression path](../getting-started/your-pixel-journey-12-step-progression.md)
+- [Common pitfalls](../getting-started/common-pixel-pitfalls.md)

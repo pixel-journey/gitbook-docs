@@ -48,17 +48,17 @@ A special token in the Pixel Journey ecosystem (often referred to as $KING of Pi
 ## Technical & Web3 Basics
 
 ### NFT (Non-Fungible Token)
-A unique digital asset on the blockchain that you truly own. Your Pixal is an NFT. Unlike regular tokens, each one is distinct.
+A unique digital asset on the blockchain. Your Pixal is an NFT. You own the asset the chain says you own. A signature you approve can still move it.
 
 → Learn more: [What Are NFTs?](../education/what-are-nfts.md)
 
 ### Wallet
-Your personal digital keychain and vault for everything on-chain. It holds your Pixals, PXJ, and other assets. You control it with your seed phrase.
+Your on-chain account and the tool that signs for it. It holds Pixals, PXJ, and other assets. Usual starting wallets on WAX are [My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md) and [Anchor](../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md). PxWallet is still in development.
 
-→ Learn more: [Getting Set Up on WAX](../education/getting-set-up-on-wax/README.md)
+→ Learn more: [Getting set up on WAX](../education/getting-set-up-on-wax/README.md)
 
-### Seed Phrase
-The master backup (usually 12 or 24 words) for your wallet. Never share it. This is the most important security rule in Web3.
+### Seed phrase / recovery phrase
+The master backup for a wallet, often 12 or 24 words. My Cloud Wallet currently uses a 12-word recovery phrase plus a passkey. Never share the words. This is the most important security rule in Web3.
 
 → See safety tips: [Common Pixel Pitfalls](common-pixel-pitfalls.md)
 
@@ -94,10 +94,10 @@ Tracks community activity, crafting, recycling, and other contributions. Climb t
 
 → Check it: [Journey Leaderboard](../season-1/journey-leaderboard.md)
 
-### Pixel Journey Journey (the 1,050+ Day Adventure)
-Our ongoing story that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**. We’ve been building, educating, and playing together for over 1,050 days — a true long-term Web3 odyssey.
+### Pixel Journey
+The ongoing community adventure that began on **WAX in 2023**, with **Pixal PFPs minted in spring 2024**.
 
-→ Start here: [Pixel Journey Begins](../introduction/the-pixel-journey-begins.md)
+→ Start here: [Pixel Journey begins](../introduction/the-pixel-journey-begins.md)
 
 ---
 
@@ -109,7 +109,10 @@ Our ongoing story that began on the **WAX Blockchain in 2023**, with **Pixal PFP
 
 ---
 
-**Welcome to the pixelverse, Pioneer.**  
-You now speak a little Pixel. Keep exploring — the best way to learn is by doing.
+## Where to go next
 
-*Pixel Journey — WAX 2023 • Pixals Spring 2024 • 1,050+ days of pixel-powered progress*
+- [Start here](new-here-start-your-pixel-journey.md)
+- [12-step progression path](your-pixel-journey-12-step-progression.md)
+- [Common pitfalls](common-pixel-pitfalls.md)
+- [What are NFTs?](../education/what-are-nfts.md)
+- [Getting set up on WAX](../education/getting-set-up-on-wax/README.md)

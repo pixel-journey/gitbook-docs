@@ -1,264 +1,228 @@
-![Your Pixel Journey 12 Step Progression Path](../.gitbook/assets/12-step-progression-path.png)
+![Pixel Journey 12-step progression path. Step 1: Create your first wallet with My Cloud Wallet or Anchor and back up recovery words offline. Step 2: Join the Pixel Guild on Discord. Step 3: Learn what Pixals are — AtomicAssets NFTs used as identity, collectible, and membership. Step 4: Obtain your first Pixal; the OG drop is sold out, so use a marketplace you checked yourself. Step 5: Understand Pixel Ingredients, the building blocks of the Season 1 economy. Step 6: Master recycling, which turns items back into resources. Step 7: Learn crafting by combining Ingredients after reading the recipe. Step 8: Earn PXJ, the project token, and learn how it is earned before chasing it. Step 9: Stake PXJ only after reading lock-ups, rewards, and current farm status. Step 10: Join governance through the Rock Council and read a proposal before voting. Step 11: Go cross-chain by learning how bridges work and moving a small amount only after you understand the risk. Step 12: Help the next pioneer by staying active and contributing art, moderation, or code.](../.gitbook/assets/12-step-progression-path.png)
 
-# 🗺️ YOUR PIXEL JOURNEY — The Legendary 12-Step Progression Path
+# Your Pixel Journey: the 12-step progression path
 
-{% hint style="success" %}
-**From Zero to Pixel Legend**  
-*One quest at a time. One pixel at a time.*
+This is the longer quest log after [Start here](new-here-start-your-pixel-journey.md). Each step teaches one Pixel Journey idea and one Web3 habit. You do not have to finish them in a day.
 
-This is your **personal quest log** — the ultimate guided adventure through Pixel Journey and Web3 at the same time.
+The twelve steps on this page are the current path. An older Start-here checklist numbered Step 0 through Step 10 and combined recycling with crafting. That checklist was removed on 16 December 2026. This page keeps recycling and crafting as separate steps, then continues through PXJ, staking, governance, bridges, and helping others.
+
+{% hint style="info" %}
+PxMarket and PxWallet are in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. Use a live wallet and a marketplace you checked yourself. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-Every step is designed to:
-- Teach you something meaningful about **Pixel Journey**
-- Simultaneously level up your **real Web3 knowledge**
-- Give you clear "next pixel" actions
-- Link you directly to the exact docs you need
-
-**Pro move:** Bookmark this page. Come back after each step. Watch yourself transform from curious visitor → confident Pixel Pioneer → true Council Member.
+The source image is also available as [SVG](../.gitbook/assets/12-step-progression-path.svg).
 
 ---
 
-## 🟦 STEP 1: Create Your First Wallet
+## Step 1: Create your first wallet
 
-**Pixel Journey Lesson:** Your wallet is the key to your entire on-chain identity — including your future Pixals, PXJ, and crafted items.
+**Pixel Journey lesson:** Your wallet is the key to Pixals, PXJ, and crafted items.
 
-**Web3 Lesson:** Wallets are your personal bank, passport, and vault all in one. You control your keys = you control your assets.
+**Web3 lesson:** The backup is the wallet. Anyone with the recovery words or private key can move what the account holds.
 
-**Action Items:**
-- Create a WAX-compatible wallet (start with WAX Cloud Wallet or Anchor — beginner friendly)
-- Safely back up your seed phrase (write it down, never share, never screenshot)
-- Add a tiny bit of WAX for fees
+**Do this:**
+- Create a WAX wallet. Start with [My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md) (passkey plus a 12-word recovery phrase) or [Anchor](../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md).
+- Write the backup down offline. Never share it, never paste it into a chat, never screenshot it into a cloud album.
+- Get a little WAX for CPU, NET, and RAM. WAX does not use an Ethereum-style gas fee. Read [WAX 101](../education/getting-set-up-on-wax/wax-101.md).
 
-**→ Go here:** [Getting Set Up on WAX](../education/getting-set-up-on-wax/README.md)
+**Go here:** [Getting set up on WAX](../education/getting-set-up-on-wax/README.md)
 
-**Next Pixel Step:** Once your wallet is ready and secured, move to Step 2.
-
----
-
-## 🔴 STEP 2: Join the Pixel Guild (Discord)
-
-**Pixel Journey Lesson:** Pixel Journey is a living community. The Discord is where quests are announced, help is given, trades happen, and the culture lives.
-
-**Web3 Lesson:** Most successful projects are communities first. Discord = your guild hall.
-
-**Action Items:**
-- Join the official [Pixel Journey Discord](https://discord.gg/WQ59KEBSMp)
-- Introduce yourself in the new-pioneers channel
-- Read the rules and pinned messages
-- Explore lore, trading, support, and meme channels
-
-**Next Pixel Step:** After saying hello, head to Step 3.
+**Next:** When the wallet is ready and the backup is stored, go to Step 2.
 
 ---
 
-## 🟨 STEP 3: Learn What Pixals Really Are
+## Step 2: Join the Pixel Guild (Discord)
 
-**Pixel Journey Lesson:** Pixals are your unique 8-bit identity. They’re not just PFPs — they’re your membership card, character sheet, and proof of being here.
+**Pixel Journey lesson:** Pixel Journey is a living community. Discord is where announcements, help, and the culture live.
 
-**Web3 Lesson:** NFTs can represent identity, membership, utility, and collectibles all at once. Powerful use case.
+**Web3 lesson:** Most projects are communities first. A DM that asks you to sign is not support.
 
-**Action Items:**
-- Read the full Pixals section
-- Explore traits and ranks
-- Understand how Pixals connect to crafting, recycling, and governance
+**Do this:**
+- Join the official [Pixel Journey Discord](https://discord.gg/WQ59KEBSMp).
+- Read the rules and pinned messages.
+- Ask in public channels. Ignore DMs that offer mints, claims, or "wallet verification".
 
-**→ Go here:** [The Pixal PFPs](../season-1/the-pixal-pfps/README.md)
-
-**Next Pixel Step:** Time to get one in your wallet.
+**Next:** After you know where to ask for help, go to Step 3.
 
 ---
 
-## 🟩 STEP 4: Obtain Your First Pixal
+## Step 3: Learn what Pixals really are
 
-**Pixel Journey Lesson:** Owning a Pixal makes you a real citizen of the pixelverse. The moment the journey becomes *yours*.
+**Pixel Journey lesson:** Pixals are pixel-art identity pieces. They are also membership in the Season 1 economy.
 
-**Web3 Lesson:** Your first real NFT experience. Learn marketplaces, fees (tiny on WAX), and true ownership.
+**Web3 lesson:** An NFT can be a collectible, a membership card, and a key to later mechanics at the same time. Holding one does not make it valuable by itself.
 
-**Action Items:**
-- Decide your path: mint (when live), buy on secondary, or earn via community events
-- Follow safe steps
-- Set it as your profile pic (fun optional)
+**Do this:**
+- Read the Pixals section.
+- Look at traits and ranks.
+- See how Pixals connect to recycling, crafting, and governance.
 
-**→ Go here:** [The Pixal PFPs](../season-1/the-pixal-pfps/README.md)
+**Go here:** [The Pixal PFPs](../season-1/the-pixal-pfps/README.md) and [What are NFTs?](../education/what-are-nfts.md)
 
-**Next Pixel Step:** Now understand the resources that power everything.
-
----
-
-## 🟦 STEP 5: Understand Ingredients — The Building Blocks
-
-**Pixel Journey Lesson:** Ingredients are the raw materials of the entire economy. Collect, combine, create value.
-
-**Web3 Lesson:** Resource tokens and crafting systems in action — practical tokenomics.
-
-**Action Items:**
-- Learn what each Ingredient does
-- Start collecting through gameplay or trading
-- Understand scarcity and balance
-
-**→ Go here:** [Recycling & Crafting](../season-1/recycling-and-crafting/README.md)
-
-**Next Pixel Step:** Put those ingredients to work.
+**Next:** When you can explain what a Pixal is, go to Step 4.
 
 ---
 
-## 🔴 STEP 6: Master Recycling & The Circular Pixel Economy
+## Step 4: Obtain your first Pixal
 
-**Pixel Journey Lesson:** Recycling keeps the economy healthy and gives value back to players.
+**Pixel Journey lesson:** Holding a Pixal is how many people start using the Season 1 tools.
 
-**Web3 Lesson:** Sustainable tokenomics with burn/sink mechanics.
+**Web3 lesson:** Buying an NFT is a signed transfer. Check the marketplace, the collection, and the price yourself.
 
-**Action Items:**
-- Try recycling an item
-- See what you get back
-- Understand long-term effects on rarity
+**Do this:**
+- The OG Pixal drop is sold out. Do not wait for this page to announce a new mint.
+- If you buy, use a marketplace you checked, such as [AtomicHub](../education/antelope-ecosystem-guides/wax/nft-marketplaces/atomichub.md) or [NFTHive](../education/antelope-ecosystem-guides/wax/creator-tools/nfthive.md). Confirm the collection is `pixeljourney`.
+- Start with one. Read [Common pitfalls](common-pixel-pitfalls.md) before you buy more.
 
-**→ Go here:** [Recycling & Crafting](../season-1/recycling-and-crafting/README.md)
+**Go here:** [The Pixal PFPs](../season-1/the-pixal-pfps/README.md)
 
-**Next Pixel Step:** Creation time!
-
----
-
-## 🟨 STEP 7: The Sacred Art of Crafting
-
-**Pixel Journey Lesson:** Crafting is where magic happens. Combine Ingredients to make new valuable items.
-
-**Web3 Lesson:** User-generated content + smart contracts + player economy working together.
-
-**Action Items:**
-- Complete your first craft
-- Check recipes and possibilities
-- Plan your next masterpiece
-
-**→ Go here:** [Recycling & Crafting](../season-1/recycling-and-crafting/README.md)
-
-**Next Pixel Step:** Get rewarded.
+**Next:** After you understand how a Pixal moves, go to Step 5.
 
 ---
 
-## 🟩 STEP 8: Earn Your First PXJ Tokens
+## Step 5: Understand Ingredients — the building blocks
 
-**Pixel Journey Lesson:** PXJ is the lifeblood of the economy. Earn it by participating, creating, and contributing.
+**Pixel Journey lesson:** Pixel Ingredients are the raw materials of the Season 1 economy.
 
-**Web3 Lesson:** Utility tokens that reward real activity, not just speculation.
+**Web3 lesson:** Resource NFTs and crafting inputs are still on-chain assets. Scarcity is a design choice, not a promise of profit.
 
-**Action Items:**
-- Complete quests or activities that reward PXJ
-- Check your balance
-- Understand all earning methods
+**Do this:**
+- Learn what each Ingredient is for.
+- See how packs unpack into Ingredients.
+- Read the current recycling and crafting pages before you collect anything.
 
-**→ Go here:** [Kickstarting the PXJ-Economy](../season-1/kickstarting-the-pxj-economy/README.md)
+**Go here:** [Recycling and crafting](../season-1/recycling-and-crafting/README.md) and [Pixel Ingredients and pack staking](../season-1/recycling-and-crafting/pixel-ingredients-and-pack-staking.md)
 
-**Next Pixel Step:** Make your PXJ work for you.
-
----
-
-## 🟦 STEP 9: Stake Your PXJ
-
-**Pixel Journey Lesson:** Staking lets you lock PXJ to help the ecosystem while earning more rewards and governance power.
-
-**Web3 Lesson:** Core DeFi concept. You’re not just holding — you’re participating.
-
-**Action Items:**
-- Stake your first PXJ
-- Understand rewards and lock-ups
-- See connection to governance
-
-**→ Go here:** [Staking & LP-Rewards](../season-1/kickstarting-the-pxj-economy/staking-and-lp-rewards/README.md)
-
-**Next Pixel Step:** Shape the future.
+**Next:** When Ingredients make sense, go to Step 6.
 
 ---
 
-## 🔴 STEP 10: Participate in Governance
+## Step 6: Master recycling
 
-**Pixel Journey Lesson:** The Rock Council gives real say to the community. Token holders (especially stakers) vote on direction.
+**Pixel Journey lesson:** Recycling turns some items back into packs or resources and keeps the loop moving.
 
-**Web3 Lesson:** Real DAO governance in action.
+**Web3 lesson:** A blend or recycle is a contract action. Read the inputs and the outputs before you sign.
 
-**Action Items:**
-- Read a current or past proposal
-- Cast your first vote
-- Understand how proposals work
+**Do this:**
+- Read how Pixal recycling into PixelPacks works.
+- Check which front ends still work. Some older blend sites have changed. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
+- Recycle only an item you are willing to give up.
 
-**→ Go here:** [The Rock Council](../season-1/the-rock-council.md)
+**Go here:** [Recycling and crafting](../season-1/recycling-and-crafting/README.md)
 
-**Next Pixel Step:** Broaden horizons.
-
----
-
-## 🟨 STEP 11: Go Cross-Chain — Expand Your Pixel Empire
-
-**Pixel Journey Lesson:** We’re building bridges to Polygon, BASE, ETH and beyond. Take your progress with you.
-
-**Web3 Lesson:** Cross-chain interoperability is key to the future of Web3.
-
-**Action Items:**
-- Understand why multi-chain matters
-- Learn how bridging works safely
-- Try a small bridge when ready
-
-**→ Go here:** [Bridges to Polygon, BASE, ETH and beyond](../season-1/bridges-to-polygon-base-eth-and-beyond.md)
-
-**Next Pixel Step:** The final evolution.
+**Next:** After you understand recycling, go to Step 7.
 
 ---
 
-## 🟩 STEP 12: Become a True Pixel Council Member / Legend
+## Step 7: Learn crafting
 
-**Pixel Journey Lesson:** The highest honor. Dedicated members who help shape everything and welcome new pioneers.
+**Pixel Journey lesson:** Crafting combines Ingredients into new items.
 
-**Web3 Lesson:** In great DAOs, power comes from contribution, reputation, and sustained participation.
+**Web3 lesson:** A recipe is a contract. If the live tool is down, the recipe on an old page may no longer be usable.
 
-**Action Items:**
-- Stay active in Discord and governance
-- Help new pioneers (teach what you’ve learned)
-- Contribute ideas, art, moderation, **or code**
-- Earn the respect of being a true builder
+**Do this:**
+- Read the current crafting pages.
+- Check recipes against a live tool before you send Ingredients.
+- Plan one small craft, not a large batch.
 
-**→ Go here:** [The Rock Council](../season-1/the-rock-council.md)
+**Go here:** [Pixel Collectibles](../season-1/recycling-and-crafting/pixel-collectibles.md)
 
-**Builder Bonus:** If you want to go deeper into building, exploring production patterns, or contributing code, check out:
-- **[For Developers Hub](../journey-use-cases/for-developers.md)**
-- **[PxDev Examples Vault](../pxlabs/px-dev-examples/README.md)** (public pixel-journey labs; 137 public repositories on 30 Dec 2026)
-- **Developer Guides** across WAX, Solana, and EVM chains
+**Next:** When you know how a craft is signed, go to Step 8.
 
 ---
 
-{% hint style="success" %}
-## 🏆 CONGRATULATIONS, PIXEL LEGEND
+## Step 8: Earn PXJ
 
-If you’ve made it through all 12 steps — you’ve done something special.
+**Pixel Journey lesson:** PXJ is the project token used in the Season 1 economy.
 
-You now understand:
-- Wallets & self-custody
-- NFTs & digital ownership
-- Token economies & utility
-- Crafting & player-driven economies
-- Staking & DeFi basics
-- Governance & DAOs
-- Cross-chain movement
-- Community building
+**Web3 lesson:** A utility token is not a promise of price. Learn how it is issued and used before you treat it as income.
 
-...all while having fun with actual pixel art and real ownership.
+**Do this:**
+- Read how PXJ is used in the project.
+- Check your balance on an explorer or in your wallet.
+- Do not buy PXJ because a stranger said a quest pays it.
 
-Most people try to learn Web3 by reading Twitter threads.  
-**You learned by playing.**
-{% endhint %}
+**Go here:** [Kickstarting the PXJ economy](../season-1/kickstarting-the-pxj-economy/README.md) and [PXJ basic info](../season-1/kickstarting-the-pxj-economy/pxj-basic-info.md)
+
+**Next:** After you know what PXJ is for, go to Step 9.
 
 ---
 
-## 🔄 This Path is Living
+## Step 9: Stake PXJ
 
-We will update these steps as new seasons, mechanics, and chains are added.  
-Come back often. Help us improve it. Suggest new quests.
+**Pixel Journey lesson:** Some Season 1 pages describe staking PXJ or providing liquidity for rewards.
 
-**Bookmark this page.**  
-**Share it with friends who want to enter Web3 the fun way.**
+**Web3 lesson:** Staking and LP positions can lock funds, carry contract risk, and depend on a front end that may have moved.
 
-**The pixels chose you for a reason.**
+**Do this:**
+- Read the staking pages before you lock anything.
+- Check the current farm or portal on [Ecosystem status](../ecosystem-status/ecosystem-status.md). Pepperstake's original domain is parked; the contract and an alternate site were checked on 30 December 2026.
+- Stake a small amount only after you understand the lock-up.
 
-Now go forth and build something beautiful. 🟦✨
+**Go here:** [Staking and LP rewards](../season-1/kickstarting-the-pxj-economy/staking-and-lp-rewards/README.md)
 
-*Pixel Journey — Started on WAX in 2023 • Pixal PFPs minted Spring 2024 • Over 1,050 days of on-chain adventure • Forever forward*
+**Next:** When you understand what staking does and does not do, go to Step 10.
+
+---
+
+## Step 10: Participate in governance
+
+**Pixel Journey lesson:** The Rock Council is the first governance phase, with plans described toward a fuller PixelDAO.
+
+**Web3 lesson:** A vote is only as real as the process behind it. Read the proposal, who can vote, and what the vote can change.
+
+**Do this:**
+- Read how the current governance levels work.
+- Read a current or past proposal if one is published.
+- Do not treat a Discord poll as an on-chain vote unless the docs say it is.
+
+**Go here:** [The Rock Council](../season-1/the-rock-council.md)
+
+**Next:** After you know how decisions are described today, go to Step 11.
+
+---
+
+## Step 11: Go cross-chain
+
+**Pixel Journey lesson:** Some Pixel Journey assets have been bridged beyond WAX. Later seasons are still described as future work.
+
+**Web3 lesson:** A bridge is a high-risk tool. Wrong chain, wrong memo, or a dead front end can lose the asset.
+
+**Do this:**
+- Read how bridging is described for this project.
+- Check the current bridge guide and the status of the tool you plan to use.
+- Move a small test amount only after you understand the path back.
+
+**Go here:** [Bridges to Polygon, BASE, ETH and beyond](../season-1/bridges-to-polygon-base-eth-and-beyond.md) and [WAX bridges](../education/antelope-ecosystem-guides/wax/bridges/README.md)
+
+**Next:** When you can explain the risk of a bridge, go to Step 12.
+
+---
+
+## Step 12: Help the next pioneer
+
+**Pixel Journey lesson:** The journey lasts longer when people teach what they learned.
+
+**Web3 lesson:** Contribution, reputation, and staying around matter more than a title.
+
+**Do this:**
+- Stay active in Discord.
+- Help a newcomer without asking for their keys.
+- Contribute ideas, art, moderation, or code.
+
+**Go here:** [The Rock Council](../season-1/the-rock-council.md) and [Discord roles](../introduction/discord-roles-lvl-ranks-and-lounges/README.md)
+
+**Builder bonus:** If you want to build, start with [For developers](../journey-use-cases/for-developers.md), the [PxDev Examples Vault](../pxlabs/px-dev-examples/README.md) (public pixel-journey labs; 137 public repositories on 30 Dec 2026), and the [WAX developer guides](../education/antelope-ecosystem-guides/wax/developer-guides/README.md).
+
+---
+
+## After the twelve steps
+
+You have practiced wallets, community safety, NFTs, crafting loops, tokens, staking risk, governance, and bridges.
+
+**Where to go next**
+- [Start here](new-here-start-your-pixel-journey.md)
+- [Glossary](pixel-journey-glossary.md)
+- [Common pitfalls](common-pixel-pitfalls.md)
+- [Season 1 (WAX)](../season-1/season-1-wax.md)
+- [Roadmap](../introduction/roadmap-summary.md)
