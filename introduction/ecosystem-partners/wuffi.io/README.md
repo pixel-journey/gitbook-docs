@@ -34,13 +34,13 @@ Simultaneously we airdropped 1.5M PXJ across holders in the same swoop, incentiv
 
 From day 1 of the WUF we've offered a few different Liquidity Pool Incentives on Alcor and TacoSwap, offering amongst the best LP-pairs for WUFFI on the Wax Blockchain for these few first months of WUFFI DeFi. With Farm/MEAL APR Rewards starting at high as 8000% APR, and still going strong at nearly 200% APR (at time of writing)!
 
-<figure><img src="../../../.gitbook/assets/image (45).png" alt=""><figcaption><p>WUF/PXJ for the first few months from launch</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (45).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>WUF/PXJ for the first few months from launch</p></figcaption></figure>
 
 Over 10M of our pixeljourney PXJ have been added towards their LP Rewards, and their pools will periodically be balanced towards being competitive with our WAX/LSW/USDT and many other pairs.
 
-<figure><img src="../../../.gitbook/assets/image (46).png" alt=""><figcaption><p>Alcor Farm Rewards for PXJ/WUF</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (46).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Alcor Farm Rewards for PXJ/WUF</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (47).png" alt=""><figcaption><p>TacoSwap MEAL rewards for PXJ/WUF</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (47).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>TacoSwap MEAL rewards for PXJ/WUF</p></figcaption></figure>
 
 ## Our Pawtner Allocations
 
@@ -130,7 +130,7 @@ Occasionally there may be extraordinary events where rates will be near equal or
 
 25% of WUFFI spent towards our PXJ Token Coin redeemable drops is burned, and the remaining 75% is added towards our PXJ/WUF positions towards further building up our interlaced DeFi economy.
 
-<figure><img src="../../../.gitbook/assets/image (172).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (172).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 
 
@@ -166,7 +166,7 @@ Join our WaxRocks Council and help decide where our WUFs go next! :fire:\
   [https://waxblock.io/transaction/3bd88254e58985993cd8f786c2c1142ce09bd39e3fadd1f0762c01696dde7f68](https://waxblock.io/transaction/3bd88254e58985993cd8f786c2c1142ce09bd39e3fadd1f0762c01696dde7f68)
 * 5% of WUF spent on (upcoming) WUFFI themed PixelJourney collectibles will be burned, with the remaining refilling our PixelDAOs WUF coffers to become allocated once again
 
-<figure><img src="../../../.gitbook/assets/image (189).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (189).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 
 

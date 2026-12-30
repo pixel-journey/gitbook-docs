@@ -1,8 +1,9 @@
----
-description: >-
-  Custodial or non-custodial, and more or less "strict". WaxDAO offer Farms in 2
-  different versions
----
+# Creating a WAX DAO NFT farm (historical)
 
-# Creating a WaxDAO NFT Farm
+Last reviewed: Dec 2026
 
+{% hint style="warning" %}
+**Historical.** `waxdao.io` returned HTTP 403 on 30 Dec 2026. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
+This page used to describe creating an NFT farm in the WAX DAO UI. That UI did not load in the 30 Dec 2026 check.

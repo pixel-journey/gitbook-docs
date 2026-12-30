@@ -1,35 +1,25 @@
 ---
-description: >-
-  The MyCloudWallet bridge offers Token Bridges for a few token-bridged enabled
-  transfers to/from the Wax Network, depending on which wallets are used when
-  logging in.
+description: Bridge supported tokens with the WAX Cloud Wallet Bridge.
 ---
 
 # Token Bridge
 
-{% embed url="https://bridge.mycloudwallet.com/token-bridge" %}
-[https://bridge.mycloudwallet.com/token-bridge](https://bridge.mycloudwallet.com/token-bridge)
-{% endembed %}
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (78).png" alt=""><figcaption><p>Step 1: Swap Token</p></figcaption></figure>
+Open [bridge.mycloudwallet.com](https://bridge.mycloudwallet.com/) and use the token bridge. The older `/token-bridge` path should be confirmed on the live site.
 
-The Token Bridging happens in 2 steps:
+Typical flow:
 
-1\) First tokens are "Swapped" from the Swap Token step, initiating the process to transfer tokens across the bridge.\
-In this step the user selects which blockchains to send to/from, and which tokens they want to bridge.\
-At the time of writing all tokens bridged are bridged at a 1 - 1 conversion rate. \
-And there's no fees on the Wax side for bridging tokens.
+1. Choose origin chain, destination chain, and token.
+2. Sign the send on the origin chain.
+3. Claim on the destination chain if the UI asks you to.
 
-<figure><img src="../../../.gitbook/assets/image (79).png" alt=""><figcaption><p>Step 2: Claim Tokens</p></figcaption></figure>
+Supported tokens and chains change. Read the live list. Do not rely on an old screenshot that named WUF, WAX, BRWL, or AIMR.
 
-2\) In the second step users claim the bridged tokens on the destination blockchain once the bridging process is confirmed on the Wax side. This usually requires a minor claim gas fee depending on the network chosen to bridge to (unless it's to Wax, where it's free and not always necessary to claim: WUF arrives directly to your wallet!)
+A destination-chain claim can cost that chain’s native fee. WAX-side resource use is CPU and NET, plus RAM if a new row is created.
 
+<figure><img src="../../../.gitbook/assets/image (78).png" alt="Token bridge swap step"><figcaption><p>Step 1: start the token transfer.</p></figcaption></figure>
 
+<figure><img src="../../../.gitbook/assets/image (79).png" alt="Token bridge claim step"><figcaption><p>Step 2: claim tokens on the destination chain.</p></figcaption></figure>
 
-Token Bridging is only active for WUF, WAX, BRWL, AIMR and a few other tokens on the MyCloudWallet bridge at this time, to specifically linked blockchains. If interested, contact the Wax Team directly to request/propose the opportunity to get tokens added to the bridge on [partnerships@wax.io](mailto:partnerships@wax.io)
-
-
-
-The third/final navigation tab option is the users Bridging History, where you can see your recent transfers, and History of bridge usage.
-
-<figure><img src="../../../.gitbook/assets/image (180).png" alt=""><figcaption><p>Token Bridging History Page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (180).png" alt="Token bridging history page"><figcaption><p>Token bridging history.</p></figcaption></figure>

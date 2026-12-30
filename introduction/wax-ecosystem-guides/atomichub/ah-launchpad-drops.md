@@ -1,5 +1,7 @@
 # AH Launchpad / Drops
 
+Last reviewed: Dec 2026
+
 {% embed url="https://atomichub.io/launchpad" %}
 [https://atomichub.io/launchpad](https://atomichub.io/launchpad)
 {% endembed %}

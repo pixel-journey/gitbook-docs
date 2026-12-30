@@ -4,6 +4,8 @@ description: Creating a collection/project on Wax doesn't take more than a few m
 
 # Creating Collections on AH
 
+Last reviewed: Dec 2026
+
 {% embed url="https://atomichub.io/creator/create-collection" %}
 [https://atomichub.io/creator/create-collection](https://atomichub.io/creator/create-collection)
 {% endembed %}
@@ -12,11 +14,11 @@ All that is needed is filling out the metadata/uploading a logo, and you're set 
 
 <div>
 
-<figure><img src="../../../../.gitbook/assets/image (181).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (181).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
  
 
-<figure><img src="../../../../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (182).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 </div>
 

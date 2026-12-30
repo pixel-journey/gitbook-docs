@@ -27,7 +27,7 @@
 
 - Always read transaction details before confirming.
 - Use hardware wallets for significant assets.
-- Regularly review and revoke permissions.
+- Regularly review account permissions, `linkauth`, and notify authority.
 - Never share seed phrases or private keys.
 - Verify all dApps and contracts through official explorers.
 

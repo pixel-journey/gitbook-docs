@@ -1,5 +1,7 @@
 # $HONEY Rewards
 
+Last reviewed: Dec 2026
+
 {% embed url="https://nfthive.io/honey" %}
 
 HONEY is NFTHive's native token
@@ -8,7 +10,7 @@ You make HONEY by selling and buying NFTs on NFTHive.io at rate of:
 
 * 1 HONEY per 100 WAX spent / received. \*
 
-<figure><img src="../../../.gitbook/assets/image (158).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (158).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 HONEY can be used to [rent CPU here](https://nfthive.io/cpu)
 

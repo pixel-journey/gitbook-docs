@@ -13,7 +13,7 @@ Vaulta has platforms supporting token creation, staking, farming, and project to
 - Always verify the latest status and reputation of any platform.
 - Start with small test positions or actions when exploring new tools.
 - Double-check all transaction details and contracts.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Be cautious of platforms that have undergone significant changes.
 
 ## Pixel Journey Relevance

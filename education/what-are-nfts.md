@@ -20,7 +20,7 @@ Think of the blockchain as a big, super-secure list that shows who owns what NFT
 
 People also like NFTs because they can be worth a lot of money. If someone wants your special digital collectible, they might pay a lot for it! Just like how some baseball cards are super rare and valuable.
 
-And last, but not least, because an NFT usually does not 'tare from the passage of time'. NFTs are digital on-chain, and could potentially last in perfect shape there, **forever**! Although this can of course never be guaranteed..
+On WAX, an NFT lasts only while the chain stores it. AtomicAssets rows use RAM. Collection and schema rules decide whether an asset can be transferred, burned, or have its data changed. Burning is permanent. An NFT is not automatically permanent just because it was minted.
 
 So, in a nutshell, NFTs are like one-of-a-kind digital treasures, and cryptocurrencies are the digital money you use to buy them. It's all about owning and trading cool, digital stuff on the internet. Cool, right? 😄
 

@@ -1,25 +1,17 @@
 ---
-description: Stake your WAXP, and gain ~8% APR via Voting Rewards!
+description: Stake WAX, vote, and review rewards in My Cloud Wallet.
 ---
 
-# Staking Rewards via Cloud Wallet
+# Staking and voting in My Cloud Wallet
 
-{% embed url="https://www.mycloudwallet.com/staking-rewards" %}
-[https://www.mycloudwallet.com/staking-rewards](https://www.mycloudwallet.com/staking-rewards)
-{% endembed %}
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+[https://www.mycloudwallet.com/staking-rewards](https://www.mycloudwallet.com/staking-rewards) returned HTTP 200 on 30 Dec 2026.
 
-The **Staking Rewards** page is one of the most useful tools in Cloud Wallet. Here you can:
+On WAX you can stake WAX for CPU and NET, vote for block producers or a proxy, and claim voting rewards when the wallet shows a claimable balance. Reward rates change. This page does not quote an APR.
 
-- Stake WAXP
-- Choose or change your proxy vote
-- See your current voting strength and estimated APR
-- Claim your staking rewards
+Unstaking CPU and NET has a delay. RAM is a separate purchase.
 
-**Important tips:**
-- Refresh your votes periodically to maintain maximum voting efficiency (this directly affects how many rewards you earn).
-- Claiming rewards occasionally and re-staking them is a good way to grow your resources over time.
-- You can stake/unstake for yourself or for other accounts.
+See [WAX 101](../../../education/getting-set-up-on-wax/wax-101.md) and [voting on waxblock.io](../waxblock.io-explorer/waxp-voting-staking-rewards.md).
 
-This page combines resource management with voting rewards in one clean interface.
+<figure><img src="../../../.gitbook/assets/image (15).png" alt="Cloud Wallet staking rewards page"><figcaption><p>Older Cloud Wallet staking rewards screen.</p></figcaption></figure>

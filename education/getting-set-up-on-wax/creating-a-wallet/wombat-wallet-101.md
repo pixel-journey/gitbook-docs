@@ -1,26 +1,19 @@
 ---
-description: The completely free option!
+description: Wombat wallet front ends did not serve the product on 30 Dec 2026.
 ---
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Status (checked 30 Dec 2026):** Wombat front ends did not serve the wallet. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md).
 {% endhint %}
 
 # Wombat Wallet 101
 
-The second option for creating a Wax Wallet is via the [wombat app](https://www.wombat.app/the-app), this one is free to setup and use, and another non-custodial wallet option. With a $2 option to claim your Wax Account Keys for taking full ownership and exporting them into Anchor or elsewhere.
+Last reviewed: Dec 2026
 
-Their Wombat app also opens up for a long series of neat dApp bonus perks via their Wombat-Play programs, and can be recommended to use for getting started on certain games.
+This page is historical. Do not open old Wombat links expecting a working wallet.
 
-Their apps are available for iOS, Android and as a Desktop App:
+On 30 Dec 2026, `wombat.app` and `app.wombat.app` presented a self-signed TLS certificate, and `www.wombat.app` redirected to `survey-twist.com`. Secondary reports about a sale conflict, so the ownership change stays unconfirmed. Details are on the [ecosystem status](../../../ecosystem-status/ecosystem-status.md) page.
 
-[![](https://assets-global.website-files.com/628ccc5810f7b0809540c835/6295d6de5b4346678d1a8bb9\_download-appstore.svg)](https://apps.apple.com/de/app/wombat-wallet/id1474392110)
+If you created a WAX account in Wombat and still control the keys, those keys remain on chain. Import them only into a wallet you already trust, such as Anchor, and only from your own backup. Never type a key into a redirected Wombat page.
 
-[![](https://assets-global.website-files.com/628ccc5810f7b0809540c835/6295d6de20598e8c70efc8cc\_download-googleplay.svg)](https://play.google.com/store/apps/details?id=io.getwombat.android)
-
-[![](https://assets-global.website-files.com/628ccc5810f7b0809540c835/64be59de7010b67112efadb8\_Desktop%20Button.svg)](https://desktop.wombat.app/home)
-
-And can serve as a central wallet to connect with many known blockchains such as Wax, Ethereum, EOS, Telos, Enjin and many more!
-
-![](<../../../.gitbook/assets/image (132).png>)
-
+For a current wallet, use [Anchor Wallet 101](anchor-wallet-101.md) or [My Cloud Wallet 101](cloudwallet-101.md).

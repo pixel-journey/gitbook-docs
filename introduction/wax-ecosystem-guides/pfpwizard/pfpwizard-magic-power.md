@@ -6,7 +6,7 @@ description: Sourced from Wizzy PFPs and PFPWizard Crystals 🧙
 
 Magic Power comes either from OG Wizzys, or in the main part from the following gems:
 
-<figure><img src="../../../.gitbook/assets/image (41).png" alt=""><figcaption><p>The PFPWizard Crystals</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (41).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>The PFPWizard Crystals</p></figcaption></figure>
 
 Learn about the details of Magic Power on the [PFPWizard Gems](pfpwizard-gems.md) page:
 

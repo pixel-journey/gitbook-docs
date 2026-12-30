@@ -1,25 +1,22 @@
 ---
-description: With either a Soft or a Hard Claim
+description: Migrate a legacy Cloud Wallet, or move the account to another wallet.
 ---
 
-# Claiming your Cloud Wallet account keys
+# Migrating a legacy Cloud Wallet
 
-{% embed url="https://www.mycloudwallet.com/settings/account-claim" %}
-[https://www.mycloudwallet.com/settings/account-claim](https://www.mycloudwallet.com/settings/account-claim)
-{% endembed %}
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+Older Cloud Wallet pages described a soft claim and a hard claim. Current My Cloud Wallet docs describe **migration**.
 
-Claiming your private keys from Cloud Wallet gives you more control and flexibility. You can import your account into other wallets (like Anchor) if you ever want to.
+Source: [Migrate your legacy wallet](https://docs.mycloudwallet.com/guides/migration/).
 
-There are two options:
+1. Sign in with the original email, Google, or Apple account. For Steam, Discord, or another missing provider, use **Recover an older sign-in**.
+2. When **Migration Required** appears, check the WAX account name.
+3. To stay on My Cloud Wallet, save the 12 recovery words and create a passkey.
+4. To move to another wallet, enter the owner and active **public** keys from a wallet you control. Never paste a private key into that form.
 
-- **Soft Claim**: Get your keys while still keeping full use of Cloud Wallet.
-- **Hard Claim**: Get your keys and remove Cloud Wallet's permissions (more advanced — only do this if you're comfortable managing keys yourself).
+Migration keeps the same account name, tokens, and NFTs. You do not send the assets to a new account.
 
-**Why claim keys?**
-- Backup your account independently
-- Use your account in other WAX wallets and dApps
-- Greater long-term control
+The old claim URL `https://www.mycloudwallet.com/settings/account-claim` still returned HTTP 200 on 30 Dec 2026. Follow the on-screen migration flow and the official docs, not the older soft/hard claim wording.
 
-Follow the on-screen process on the linked page. Always store your keys securely and never share them with anyone.
+<figure><img src="../../../.gitbook/assets/image (25).png" alt="Older Cloud Wallet account claim screen"><figcaption><p>Older account-claim screen. Current accounts use the migration flow.</p></figcaption></figure>

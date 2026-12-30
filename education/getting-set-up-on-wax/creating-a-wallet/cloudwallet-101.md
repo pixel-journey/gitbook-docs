@@ -1,37 +1,45 @@
 ---
-description: Your Wax Wallet in the online clouds!
+description: Create or migrate My Cloud Wallet with a passkey and a 12-word recovery phrase.
 ---
 
-# CloudWallet 101
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** My Cloud Wallet is active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
 
-The first option for creating on Wax is Wax.io's own wallet solution: CloudWallet ([mycloudwallet.com](https://www.mycloudwallet.com/)). This wallet option is completely in-browser based, and does not require any downloads or installation.
+# My Cloud Wallet 101
 
-A Wax wallet can be created either with email, or via a series of social-media account signin options:
+Last reviewed: Dec 2026
 
-[Create an account on cloudwallet](https://www.mycloudwallet.com/signin#create-account)
+My Cloud Wallet is the current name of the browser wallet at [www.mycloudwallet.com](https://www.mycloudwallet.com). Current docs describe a sign-in, a passkey, and a 12-word recovery phrase. That is a different model from older Cloud Wallet pages that called the product custodial, or that listed Facebook and Discord as signup options.
 
-<figure><img src="../../../.gitbook/assets/image (131).png" alt=""><figcaption></figcaption></figure>
+Sources: [Create a wallet](https://docs.mycloudwallet.com/guides/create-a-wallet), [Understand wallet security](https://docs.mycloudwallet.com/guides/wallet-security), [Migrate your legacy wallet](https://docs.mycloudwallet.com/guides/migration/).
 
-Once the account is created, the CloudWallet option requires a 5 Wax (\~$0.25 at time of writing) deposit to 'unlock' it's on-chain functions. It can also be paid by CreditCard, however this option costs $5 instead (not recommended).
+## Create a new wallet
 
-In the future the Pixel Journey will help providing CloudWallet redemption codes for certain users as well, to smoothen this account creation/on-boarding route.
+1. Open [www.mycloudwallet.com](https://www.mycloudwallet.com) from a bookmark.
+2. Choose **Create a wallet**.
+3. Sign in with **Google or Apple**, or with **email and password**.
+4. Write down the 12 recovery words, in order, on paper. Confirm the three words the wallet asks for.
+5. Choose a 12-character WAX account name, or accept a random name.
+6. Create a passkey on this device, your phone, or a hardware security key that supports PRF.
+7. If a payment is due, follow the amount, destination, and memo on the payment page. Do not send a second payment if the first one already left your other wallet.
 
-Each CloudWallet starts out with a small amount of CPU, NET and RAM staked from creation, however you will need to add more to these to be able to smoothly use the Wax Blockchain.
+A password reset can restore sign-in. It cannot recreate the recovery phrase or a private key.
 
-50-200 Wax of resources ($2.5-10 worth of Wax at the time of writing), is plenty for most casual users, and allow for up to hundreds of transactions made available on the network every day.\
+## If you already have a legacy Cloud Wallet
 
+Sign in with the original email, Google, or Apple account. Steam, Discord, or another missing provider uses **Recover an older sign-in**. Migration keeps the same WAX account name, tokens, and NFTs. You then save a 12-word phrase and create a passkey, or you move the account to another wallet by entering owner and active public keys.
 
-CloudWallet by default a non-custodial wallet option. However it's possible to soft/hard claim your account from there, to export it's keys, and allow for them to be imported into other wallet options (such as [Anchor Wallet](anchor-wallet-101.md)).
+Older “soft claim / hard claim” screens are legacy steps. Use the current migration guide instead of those URLs.
 
-By "Soft-Claim", you get access to your keys, but can continue to make use of the many 'perks/features" of cloudwallet itself still.
+## Resources
 
-And by "Hard-Claim", you gain full custody of your keys, while losing access to using the core/cloudwallet exclusive features.
+A new account still needs CPU, NET, and RAM. WAX uses that resource model, not an Ethereum-style gas field. See [WAX 101](../wax-101.md).
 
-## Special features offered by cloudwallet are:
+## After setup
 
-* 25 daily free transactions (with your CPU/NET being covered by Wax)
-* Automatic transaction signing for trusted dApps (manually enablable for most transactions)
-* Access to CloudWallet only dApps/projects (such as BlockchainBrawlers, or Alien Worlds)
-* Access to the cloudwallet dashboard/account overview
-* Access to the cloudwallet bridge tools for tokens and NFTs (this will be necessary for bridging later in the Pixel Journey)
-* Custodial/Non-custodial Wax account management options
+- [Cloud Wallet guides](../../../introduction/wax-ecosystem-guides/cloud-wallet/README.md)
+- [Anchor Wallet 101](anchor-wallet-101.md)
+- [WAX security tips](../wax-security-tips.md)
+
+<figure><img src="../../../.gitbook/assets/image (17).png" alt="Older Cloud Wallet registration screen, kept as a historical screenshot"><figcaption><p>Older Cloud Wallet registration screen. Current setup uses the steps in the My Cloud Wallet docs.</p></figcaption></figure>

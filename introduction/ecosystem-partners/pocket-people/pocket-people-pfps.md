@@ -12,4 +12,4 @@ description: DROP IS LIVE!
 * Supply: 5000 Pocket People
 * Weekly Raffles & Airdrops for Holders
 
-<figure><img src="../../../.gitbook/assets/image (175).png" alt=""><figcaption><p>Top ranking Pocket People on PFPWizard</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (175).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Top ranking Pocket People on PFPWizard</p></figcaption></figure>

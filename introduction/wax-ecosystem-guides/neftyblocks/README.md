@@ -1,34 +1,13 @@
-# NeftyBlocks - Trade to Earn NFT Marketplace (2026)
+# NeftyBlocks guides (historical)
 
-**Overview**: NeftyBlocks is a powerful, feature-packed NFT marketplace and tool suite on WAX. Known for 'Trade to Earn', advanced creator tools, blending/crafting, staking rewards, and reliable uptime.
+Last reviewed: Dec 2026
 
-## Getting Started
-1. Go to [neftyblocks.com](https://neftyblocks.com/).
-2. Connect Cloud or Anchor Wallet.
-3. Explore drops, markets, or creator tools.
+{% hint style="warning" %}
+**Historical how-tos.** On 30 Dec 2026 the NeftyBlocks front end did not load. Contracts such as `neftyblocksp` still processed actions. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md).
+{% endhint %}
 
-## Key Features
-- Trade-to-Earn rewards in $NEFTY.
-- Advanced blending and crafting systems.
-- Collection staking for bonuses.
-- Real-time tools like The Gutter.
-- Bulk listing, burning, and inventory management.
-- Drop creation and management.
+These pages record how NeftyBlocks worked when the website was available: markets, inventory, drops, blends, and creator tools. They are not current click-paths. Do not open `neftyblocks.com` expecting a working shop.
 
-## PXJ-Specific Uses
-- Perfect for Pixal crafting, recycling, and trading.
-- Participate in community drops and staking levels for extra rewards.
+If you still have assets in a Nefty contract, read [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md) and [how to check who controls a contract](../../../ecosystem-status/check-who-controls-a-contract.md) before you sign anything.
 
-## Tutorials (Sub-Guides)
-- How to Buy/Sell/List NFTs
-- Inventory Management
-- Burning NFTs
-- Collection Staking
-- Creator Tools (NB-Creator)
-- USD/NEFTY Rewards
-
-## Safety
-- Double-check blends and contracts.
-- Manage resources for smooth transactions.
-
-**Links**: [neftyblocks.com](https://neftyblocks.com/) | Discord | PXJ Community
+Live marketplaces on 30 Dec 2026 included [AtomicHub](../atomichub/README.md) and [NFTHive](../nfthive/README.md).

@@ -1,12 +1,14 @@
 # Your Account on NFTHive
 
+Last reviewed: Dec 2026
+
 Your account / inventory (and many other account-related things) on NFTHive are accessed by clicking your profile up in the top right corner:
 
-<figure><img src="../../../../.gitbook/assets/image (159).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (159).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 Via the shortcut list found there you can easily navigate to your account, inventory, listings, [HONEY-staking site](../usdhoney-rewards.md) and etc.
 
-<figure><img src="../../../../.gitbook/assets/image (160).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (160).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 Once opened you have access to 2 different rows of tabs of information/options for your wallet. In the top row you have:
 

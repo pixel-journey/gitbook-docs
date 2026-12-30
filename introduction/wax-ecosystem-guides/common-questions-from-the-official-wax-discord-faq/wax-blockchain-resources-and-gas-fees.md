@@ -1,22 +1,19 @@
 ---
-description: >-
-  Q: I've heard that WAX doesn't have gas fees. Can you explain how its
-  blockchain resources function?
+description: WAX uses CPU, NET, and RAM. It does not use an Ethereum-style gas fee.
 ---
 
-# WAX Blockchain Resources and Gas Fees
+# WAX blockchain resources
 
-WAX doesn't use traditional gas fees. Instead, it uses three resources: **CPU**, **NET**, and **RAM**.
+Last reviewed: Dec 2026
 
-**CPU & NET**
-- Used to process and send transactions.
-- These resources are consumed when you make transactions.
-- They naturally regenerate over time and are fully replenished after ~24 hours.
+WAX uses a resource model rather than a gas model. Source: [PowerUp and Resources](https://docs.wax.io/learn/getting-started/powerup-and-resources).
 
-**RAM**
-- Stores your account's data on the blockchain.
-- RAM does **not** regenerate automatically.
-- You can buy more RAM when needed, or sell excess RAM.
+- **CPU** covers processing time for transactions and contract actions.
+- **NET** covers bandwidth for transaction data.
+- **RAM** is storage for account data and contract state. You buy it. It does not refill.
 
-Monitor your resources regularly to avoid transaction issues. For a deeper explanation, read this guide:
-[Understanding WAX Blockchain Resources (CPU, NET, RAM)](https://wax-io.medium.com/understanding-wax-blockchain-resources-cpu-net-ram-aa7d1880acb3)
+PowerUp rents CPU and NET. Staking WAX also allocates CPU and NET. Neither one buys RAM.
+
+A transaction can still fail if the account cannot cover the resources it uses.
+
+Canonical explanation: [WAX 101](../../../education/getting-set-up-on-wax/wax-101.md).

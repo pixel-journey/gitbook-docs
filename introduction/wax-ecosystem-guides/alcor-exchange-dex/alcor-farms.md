@@ -1,42 +1,25 @@
 ---
-description: Provide Liquidity on Alcor Farms for Rewards - Pixel Journey Guide
+description: Provide liquidity and review Alcor farms on the current WAX farms path.
 ---
 
-# 🌽 Alcor Farms — Earn While You Provide Liquidity
+# Alcor Farms
 
-Ahoy Pixel Liquidity Providers! One of the best ways to earn passive rewards on WAX is by providing liquidity (LP) on **Alcor Exchange Farms**.
+Last reviewed: Dec 2026
 
-## What are Alcor Farms?
-Alcor Farms let you stake your LP tokens (from Alcor spot or swap pools) to earn extra yield in various tokens — often project tokens, $WAX, or even ecosystem gems like $PXJ in partnered farms!
+Alcor farms let you stake LP tokens from a pool to earn extra rewards. Liquidity provision can lose value when the two token prices move apart.
 
-This is **DeFi 101 on WAX**: You add liquidity to a pair (e.g. PXJ/WAX), receive LP tokens, then stake those LP tokens in the farm to harvest rewards.
+On 30 Dec 2026:
 
-## How to Get Started on Alcor Farms
-1. Go to [alcor.exchange](https://alcor.exchange/)
-2. Connect your **Cloud Wallet** or **Anchor Wallet**
-3. Navigate to **Farms** or **Pools** section
-4. Find active farms (filter by APR, your tokens, or "Pixel Journey" related if available)
-5. Add liquidity to the underlying pool if you don't have LP tokens yet
-6. Stake your LP tokens in the farm
-7. Harvest rewards periodically (claim & compound!)
+- [https://alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms) returned 404
+- [https://alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms) returned 200
+- The homepage Earn menu linked to Farms and Liquidity positions
 
-## Key Features & Tips
-- **High APR Farms**: Watch for new farms with boosted rewards (often from project incentives).
-- **Impermanent Loss (IL)**: Understand the risk when providing liquidity to volatile pairs.
-- **Auto-compound**: Some farms or tools help automate harvesting.
-- **WAX Resources**: Make sure you have enough CPU/NET for transactions.
+1. Open [alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms).
+2. Connect a wallet.
+3. Add liquidity to the pool if you do not already hold the LP tokens.
+4. Stake those LP tokens in the farm if the farm is open.
+5. Read the reward token, end time, and whether the farm is still funded.
 
-## PXJ-Specific Opportunities
-- Look for $PXJ paired farms or ecosystem incentive programs.
-- Stake LP from our community pools to support the Pixel Journey economy while earning.
-- Many Pixel holders use farms to grow their bags for more Pixal mints, recycling, or staking.
+This page does not quote APRs. Read the live farm.
 
-## Best Practices from 1050+ Days of Pixeling
-- Start small and learn the UI.
-- Track your positions in Alcor portfolio tools or external trackers.
-- Diversify across a few farms.
-- Always DYOR — check farm end dates and token utility.
-
-**Pro Link**: [Alcor Farms](https://alcor.exchange/farms) | Check our [Alcor Spot Markets Guide](alcor-spot-markets.md) first for trading basics.
-
-*Liquidity is the lifeblood of Web3 — provide it wisely, Pixel Pioneer!* 🔥
+See also [Alcor farms overview](../../../education/antelope-ecosystem-guides/wax/defi-and-yield/alcor-farms.md) and [Season 1 PXJ farms](../../../season-1/kickstarting-the-pxj-economy/staking-and-lp-rewards/alcor-usdpxj-farms.md).

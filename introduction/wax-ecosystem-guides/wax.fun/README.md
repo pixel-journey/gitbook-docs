@@ -4,6 +4,8 @@ description: The First Meme Coin Fair Launch Platform on WAX
 
 # WAX.FUN
 
+Last reviewed: Dec 2026
+
 ### WAX.FUN Introduction
 
 WAX.FUN is in many ways similar to the very popular "pumpdotfun" platform from the Solana network

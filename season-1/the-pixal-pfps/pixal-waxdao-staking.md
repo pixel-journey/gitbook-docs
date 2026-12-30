@@ -1,27 +1,19 @@
 ---
-description: >-
-  Pixals currently have non-custodial staking via WaxDAO (for a bonus 1 PXJ an
-  hour per Pixal PFP)
+description: Historical note on Pixal staking through WAX DAO.
 ---
 
-{% hint style="info" %}
-**Status (checked 30 Dec 2026):** waxdao.io returned HTTP 403; check the contract before staking. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** `waxdao.io` returned HTTP 403. `farms.waxdao` still processed a claim. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../ecosystem-status/abandoned-dapps.md).
 {% endhint %}
 
-# Pixal WAXDAO Staking
+# Pixal WAXDAO staking
 
-{% embed url="https://waxdao.io/v2/farm/pixeljourney" %}
-[https://waxdao.io/v2/farm/pixeljourney](https://waxdao.io/v2/farm/pixeljourney)
-{% endembed %}
+Last reviewed: Dec 2026
 
-Our first Pixal NFT Staking Farm on WaxDAO started out 18th of March 2024, and initially distributed 0.25 PXJ/hour for each Pixal staked.&#x20;
+This page is historical. The farm URL `https://waxdao.io/v2/farm/pixeljourney` returned HTTP 403 on 30 Dec 2026. Do not open it expecting a working staking screen.
 
-In June it was increased to 0.5 PXJ/h, and finally in October up to the current rate of 1 PXJ/h.
+The farm started on 18 March 2024 at 0.25 PXJ per hour per Pixal, later 0.5 PXJ/h, then 1 PXJ/h. Those rates describe the Season 1 farm as these docs recorded it. They are not a live quote.
 
-The current plan for Pixal PFPs is to let them stake at the current rates till the end of Season 1, after which it will be up to the [Rock Council](../the-rock-council.md) to allocate them PXJ to boost their WaxDAO Farm staking power if desired in the community.
+The old page said the staking was non-custodial, so Pixals stayed in the staker’s wallet. Confirm that on the contract before you trust any remaining position. `farms.waxdao` still processed claims on 30 Dec 2026, so assets or rewards may still sit in the contract even though the website is down.
 
-
-
-The staking is non-custodial, meaning that the Pixal PFPs remain in stakers wallets (and can for example be listed on markets simultaneously with staking).
-
-###
+Read [how to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md) before you sign a claim or unstake.

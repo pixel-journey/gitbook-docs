@@ -6,6 +6,8 @@ description: >-
 
 # Delay in Receiving WAXP from a Market or Exchange
 
+Last reviewed: Dec 2026
+
 If you bought or received WAXP from an exchange or marketplace and it hasn’t arrived:
 
 Please contact the **support team of that specific exchange or market** directly.

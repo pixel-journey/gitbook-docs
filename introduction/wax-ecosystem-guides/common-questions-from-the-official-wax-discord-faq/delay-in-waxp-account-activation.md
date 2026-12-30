@@ -6,6 +6,8 @@ description: >-
 
 # Delay in WAXP Account Activation
 
+Last reviewed: Dec 2026
+
 **First step:** Log out completely and log back in. If your account has received the WAXP, this often finishes the activation process automatically.
 
 If that doesn’t work:

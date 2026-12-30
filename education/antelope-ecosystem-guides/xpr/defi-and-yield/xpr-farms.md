@@ -32,7 +32,7 @@ As PxSwap and PxStaking mature, they may offer optimized or safer ways to access
 - Start with very small test positions.
 - Monitor positions frequently — DeFi moves fast.
 - Use hardware wallets for larger liquidity positions when possible.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Security Tips
 

@@ -15,7 +15,7 @@ Vaulta has several platforms supporting token swaps, liquidity provision, and yi
 - Start with small test positions on new farms or pools.
 - Monitor your positions regularly.
 - Use hardware wallets for larger DeFi positions when possible.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Step-by-Step: Safe DeFi Workflow on Vaulta
 

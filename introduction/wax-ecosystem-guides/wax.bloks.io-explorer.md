@@ -1,18 +1,21 @@
 ---
-description: The OG wax.bloks.io Explorer (still functional)
+description: wax.bloks.io now redirects to the XPR Network explorer. Use waxblock.io for WAX.
 ---
 
-# wax.bloks.io Explorer Guide
+# wax.bloks.io explorer
 
-**Overview**: Classic WAX explorer, popular in early days. Still works for basic lookups although development has slowed.
+Last reviewed: Dec 2026
 
-## Features
-- Block, transaction, account exploration.
-- Simple interface for quick checks.
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** [wax.bloks.io](https://wax.bloks.io) redirected to [explorer.xprnetwork.org](https://explorer.xprnetwork.org/). See [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
 
-## PXJ Use
-- Historical data and legacy transaction verification.
+Do not use `wax.bloks.io` for WAX accounts, tokens, or transactions. That host now opens the XPR Network explorer.
 
-**Link**: [wax.bloks.io](https://wax.bloks.io/)
+For WAX, use:
 
-Note: Prefer waxblock.io or WaxItems for modern 2026 usage.
+- [waxblock.io](https://waxblock.io)
+- [wax.eosauthority.com](https://wax.eosauthority.com)
+- [waxitems.com](https://waxitems.com)
+
+WAX explorer guides: [waxblock.io](waxblock.io-explorer/README.md).

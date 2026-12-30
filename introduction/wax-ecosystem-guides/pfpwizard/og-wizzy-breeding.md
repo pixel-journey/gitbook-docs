@@ -28,7 +28,7 @@ It is not 'illegal' to burn Wizzy Children to try and influence the Rarity Trait
 
 ### Season 1 - Deer Wizzy (WaxDeer)
 
-<figure><img src="../../../.gitbook/assets/image (38).png" alt=""><figcaption><p>Deer Wizzys</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (38).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Deer Wizzys</p></figcaption></figure>
 
 In the first season of Wizzy breeding, the WaxDeer project was featured in a series of special Deer Wizzy children exclusive traits.&#x20;
 

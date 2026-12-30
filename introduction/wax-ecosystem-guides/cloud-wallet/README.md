@@ -1,25 +1,21 @@
-# Cloud Wallet (My Cloud Wallet) - 2026 Px Guide
+# My Cloud Wallet guides
 
-**Overview**: Non-custodial passkey wallet for WAX. Mobile apps discontinued.
+Last reviewed: Dec 2026
 
-## Getting Started & Migration
-1. Go to [mycloudwallet.com](https://www.mycloudwallet.com/)
-2. Sign in with Google/Email.
-3. Follow passkey setup.
-4. Soft/Hard claim keys for full control (12-word mnemonic).
-5. Transition to Anchor or PxWallet for advanced use.
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** My Cloud Wallet is active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
 
-## Key Features
-- Resource management (CPU/NET/RAM)
-- Staking (~10% APY)
-- NFT bridge
-- dApp connections
+These pages cover the current My Cloud Wallet at [www.mycloudwallet.com](https://www.mycloudwallet.com). Setup uses a sign-in, a passkey, and a 12-word recovery phrase. See [Create a wallet](https://docs.mycloudwallet.com/guides/create-a-wallet).
 
-## PXJ Workflows
-- Mint/Recycle Pixals directly.
+- [Creating a Cloud Wallet](creating-a-cloud-wallet.md)
+- [Migrating a legacy wallet and keys](claiming-your-cloud-wallet-account-keys.md)
+- [Settings](cloud-wallet-settings.md)
+- [Resources](managing-wallet-resources-on-cloudwallet.md)
+- [NFT inventory](nft-inventory-on-cloud-wallet.md)
+- [Staking and voting](staking-rewards-via-cloud-wallet.md)
+- [dApp explorer](dapp-explorer.md)
 
-## Safety & DYOR
-- Backup mnemonic securely.
-- Beware phishing.
+The older WAX Social / Uncut page is not in this list. `uncut.network` did not resolve on 30 Dec 2026.
 
-Full sub-guides coming.
+Start with [My Cloud Wallet 101](../../../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md).

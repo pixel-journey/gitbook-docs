@@ -4,6 +4,8 @@
 
 # NFTHive - Comprehensive 2026 Guide
 
+Last reviewed: Dec 2026
+
 **Overview**: One of the most reliable NFT marketplaces on WAX. Features secondary trading, creator tools, bulk operations, airdrops, and USDHONEY rewards. Excellent for high-volume trading and as backup during AtomicHub congestion.
 
 **PXJ Focus**: Ideal for buying/selling Pixals, participating in community drops, and managing NFT inventory.

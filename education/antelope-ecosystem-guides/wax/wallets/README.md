@@ -2,62 +2,39 @@
 **Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for Anchor, My Cloud Wallet, and Wombat.
 {% endhint %}
 
-# 👛 Wallets on WAX
+# Wallets on WAX
 
-> **⚠️ Important Safety Note**  
-> Always use official or well-audited wallets. Never share your private keys or seed phrases. Be extremely cautious with any website or tool asking for your private keys. Start small when testing new wallets or features. DYOR.
+Last reviewed: Dec 2026
 
-WAX offers several wallet options. For the Pixel Journey ecosystem, we recommend a combination of trusted established wallets and our own **PxWallet** for the best integration.
+A WAX wallet holds or unlocks the keys that sign for an account. Read every action before you approve it.
 
-## Top Recommended Wallets
+## Current options
 
-### PxWallet (Top Recommendation for Pixel Journey)
+### Anchor
 
-**PxWallet** is our official wallet built specifically for the Pixel Journey ecosystem. It offers deep integration with PxMarket, PxStaking, PxSwap, and future PxPackages, along with PxVault for secure key management and automation features.
+Anchor is a self-custody key manager. The keys stay with you. Official site: [anchorwallet.io](https://anchorwallet.io).
 
-[Read the full PxWallet guide →](pxwallet.md)
+[Anchor guide](anchor.md) · [Anchor 101](../../../getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md)
 
-**Best For**
-- Users who want the best native integration with Pixel Journey tools
-- Those who value PxVault and future automation features
-- A modern, purpose-built experience
+### My Cloud Wallet
 
-### Anchor (Strong Alternative / Power User Choice)
+Browser wallet. Current docs describe Google or Apple sign-in, email and password, a passkey, and a 12-word recovery phrase. It is not described as custodial in those docs.
 
-Anchor remains one of the most trusted and feature-rich wallets on WAX. It is excellent for serious users, creators, and those who prefer desktop workflows or need advanced features and hardware support.
+[My Cloud Wallet guide](cloud-wallet.md) · [My Cloud Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md)
 
-[Read the full Anchor guide →](anchor.md)
+### OKX
 
-**Best For**
-- Power users and creators
-- Users who want hardware wallet integration
-- Those who prefer a mature, widely supported wallet
+OKX offers a WAX wallet in its extension and apps. Confirm you are on the official OKX site before you install anything.
 
-## Other Wallet Options
+[OKX wallet guide](../../../getting-set-up-on-wax/creating-a-wallet/okx-extension-wax-wallet-guide.md)
 
-### Cloud Wallet
+## Not available
 
-A simple, browser-based custodial wallet operated by the WAX team. Convenient for beginners but offers less control.
+- **Wombat.** Front ends did not serve the wallet on 30 Dec 2026. See [Wombat Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/wombat-wallet-101.md).
+- **PxWallet.** Unreleased Pixel Journey product. Do not treat it as a wallet you can install today.
 
-[Read the full Cloud Wallet guide →](cloud-wallet.md)
+## Safety
 
-**Best For**
-- Absolute beginners wanting the simplest experience
-- Quick testing
-
-**Note**: For larger holdings or serious engagement, we recommend moving to a non-custodial option like PxWallet or Anchor with hardware support.
-
-## Security Best Practices on WAX
-
-- Use hardware wallets (where supported) for large holdings.
-- Never enter your seed phrase on any website.
-- Double-check URLs before connecting your wallet.
-- Revoke approvals regularly.
-- Start with small amounts when trying new dApps or features.
-- Keep sessions clean and revoke those you no longer use.
-
-## Pixel Journey Recommendation
-
-For the best experience with Pixel Journey tools and future features, we recommend **PxWallet**. **Anchor** remains an excellent and trusted alternative for many users. Cloud Wallet can be convenient for beginners but is generally not recommended for larger or long-term holdings.
-
-*This is educational content only. Always DYOR and use caution with any wallet or dApp. Not financial advice.*
+- Never paste a private key or recovery phrase into a website, bot, or support chat.
+- Bookmark the wallet site.
+- On WAX, review the contract account, action name, and data in each prompt. There is no ERC-20 infinite approval to revoke later.

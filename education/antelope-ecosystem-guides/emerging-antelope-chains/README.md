@@ -39,7 +39,7 @@ This section covers emerging or newer Antelope-based blockchains that are gainin
 
 ### 3. Start Very Small
 - Test with minimal amounts to understand the ecosystem, fees, and UX.
-- Revoke approvals regularly after use.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Monitor transactions closely on explorers.
 - Be prepared for potential delays or issues common in newer chains.
 

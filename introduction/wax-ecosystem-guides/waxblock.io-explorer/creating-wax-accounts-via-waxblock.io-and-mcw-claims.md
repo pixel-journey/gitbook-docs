@@ -4,6 +4,8 @@ description: Creating and Claiming WAX Accounts
 
 # Creating Wax accounts via Waxblock.io (and MCW Claims!)
 
+Last reviewed: Dec 2026
+
 This guide walks you through creating a brand new WAX account using WaxBlock.io and claiming control of an existing WAX account via MyCloudWallet.com. We'll cover key generation, account creation, importing accounts into your Anchor Wallet for easy management, and considerations for securing shorter account names.
 
 ## Understanding WAX Account Keys
@@ -103,7 +105,7 @@ If you desire an account name shorter than 12 characters (e.g., "bigboss"), you 
 2. Bid for your desired name (re/overbidding a name in the queue, needs to increase the amount by more than +10%).
 3. Your bid must be the highest Premium Namebid for 24 hours straight to win the name.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 {% embed url="https://waxblock.io/namebids" %}
 [https://waxblock.io/namebids](https://waxblock.io/namebids)
@@ -136,7 +138,7 @@ This new key pair will be used to take ownership of your account.&#x20;
 [https://www.mycloudwallet.com/settings/account-claim](https://www.mycloudwallet.com/settings/account-claim)
 {% endembed %}
 
-<div><figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/image.png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (1).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/image (2).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure></div>
 
 ### 3. Import the Account into Anchor Wallet (Same as Before)&#x20;
 

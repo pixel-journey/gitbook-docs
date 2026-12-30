@@ -4,6 +4,8 @@ description: 'Q: I haven''t received my Authorization Code in my email. What sho
 
 # Missing Authorization Code via Email on WAX Blockchain
 
+Last reviewed: Dec 2026
+
 Sometimes email providers filter or redirect messages. Here’s what to try:
 
 1. Check **all folders** in your email inbox, including **Spam**, **Junk**, and **Promotions**, for an email from `info@wax.io`.

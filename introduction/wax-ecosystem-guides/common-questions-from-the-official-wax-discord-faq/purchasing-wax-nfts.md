@@ -4,6 +4,8 @@ description: 'Q: Where can I buy WAX NFTs?'
 
 # Purchasing WAX NFTs
 
+Last reviewed: Dec 2026
+
 You can buy and discover WAX NFTs on these popular marketplaces:
 
 - [vIRL.io Marketplace](https://virl.io)

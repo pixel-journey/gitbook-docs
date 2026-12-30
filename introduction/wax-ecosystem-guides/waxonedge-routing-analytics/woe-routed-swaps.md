@@ -8,7 +8,7 @@ WaxOnEdge Swap helps users' swaps get split/routed most optimally through all th
 
 No more needing to look for the pool with the highest liquidity, or to spike single pool rates massively leaving a lot of wasted value to be eaten up by arbitrage bots. With WaxOnEdge Swaps your trades automatically take care of all of that in themselves.
 
-<figure><img src="../../../.gitbook/assets/image (92).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (92).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 It's mostly like the Swaps known/seen everywhere in crypto, where there's a Sell token and a Buy token selected to make a swap between the two.
 

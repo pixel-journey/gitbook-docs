@@ -2,34 +2,14 @@
 **Status (checked 30 Dec 2026):** TacoSwap is active at swap.tacocrypto.io. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# 🌮 TacoSwap on WAX
+# TacoSwap on WAX
 
-> **⚠️ Important Safety Note**  
-> Always verify contract addresses and use the official TacoSwap site. Be cautious of fake tokens. Start small when testing new pools. DYOR.
+Last reviewed: Dec 2026
 
-TacoSwap is a major decentralized exchange on WAX, known for competitive rates on many pairs and strong community support. It is frequently used alongside Alcor for swapping and liquidity provision.
+Use [https://swap.tacocrypto.io](https://swap.tacocrypto.io). `tacoswap.io` did not resolve on 30 Dec 2026.
 
-## Key Features
+Detailed guides: [TacoSwap DEX](../../../../introduction/wax-ecosystem-guides/tacoswap-dex/README.md).
 
-- Competitive rates on various WAX token pairs
-- Good integration with farming and staking opportunities
-- User-friendly interface
-- Active community and development
+Compare quotes with [Alcor](alcor.md). Confirm token contracts. PxSwap is unreleased.
 
-## Pixel Journey Relevance
-TacoSwap is commonly used by Pixel Journey participants for swapping tokens, providing liquidity, and accessing farms related to the ecosystem. It complements Alcor well and is part of the core DeFi toolkit on WAX.
-
-As PxSwap develops, it may offer optimized routing that includes TacoSwap pools.
-
-## Security & Best Practices
-- Always use the official TacoSwap website.
-- Compare rates with Alcor before large swaps.
-- Be cautious of new or low-liquidity tokens.
-- Revoke approvals regularly.
-- Start with small test swaps when exploring new pools.
-- Use hardware wallets for significant holdings when possible.
-
-## Recommendation
-TacoSwap is a reliable and frequently used DEX in the WAX ecosystem. It works well in combination with Alcor. Keep an eye on PxSwap for future optimized swapping across multiple venues.
-
-*Educational content only. Always DYOR. Not financial advice.*
+WAX has no ERC-20 approval to revoke. Read the swap actions you sign.

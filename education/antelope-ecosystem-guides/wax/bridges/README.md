@@ -1,5 +1,7 @@
 # 🌉 Bridges on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Bridges carry significant risks (smart contract exploits, bridge-specific hacks, liquidity issues, etc.). Always use official or well-audited bridges, start with tiny test transfers, and never bridge more than you can afford to lose. DYOR thoroughly before any bridge transaction. Be especially cautious with new or high-value projects.
 
@@ -31,7 +33,7 @@ WAX supports bridges to major EVM chains and other ecosystems. Common options in
 4. Start with a tiny test transfer (e.g., a small amount of a low-value token).
 5. Confirm the transaction and monitor progress on both explorers.
 6. Once the test succeeds, proceed with larger amounts if needed.
-7. Revoke any unnecessary approvals after use.
+7. Read every signed action. Destination-chain EVM fees are separate from WAX CPU, NET, and RAM.
 
 ## Pixel Journey Relevance
 
@@ -43,7 +45,7 @@ As PxPortals matures, native or optimized bridging experiences may become availa
 
 - Double-check all bridge URLs and contract addresses every single time.
 - Read every transaction detail carefully before confirming (especially recipient addresses and amounts).
-- Revoke approvals after use when possible.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Be extremely cautious during periods of high network activity or any reported bridge issues.
 - Never bridge assets you cannot afford to lose if something goes wrong.
 - Keep records of all bridge transactions for your own tracking.

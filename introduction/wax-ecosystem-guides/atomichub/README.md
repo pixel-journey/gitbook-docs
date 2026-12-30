@@ -4,6 +4,8 @@
 
 # AtomicHub Guide 2026
 
+Last reviewed: Dec 2026
+
 **Overview**: Premier WAX NFT marketplace, now live and improved under new management.
 
 ## Getting Started

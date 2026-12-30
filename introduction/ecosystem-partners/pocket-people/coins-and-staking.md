@@ -48,4 +48,4 @@ Holders of the Pocketverse Pass can also exclusively reverse blend Gold and Silv
 [https://neftyblocks.com/collection/pocketsizedp/blends](https://neftyblocks.com/collection/pocketsizedp/blends)
 {% endembed %}
 
-<figure><img src="../../../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (183).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>

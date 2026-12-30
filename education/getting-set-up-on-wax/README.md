@@ -2,31 +2,25 @@
 **Status (checked 30 Dec 2026):** See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before using a wallet, marketplace, or older WAX tool.
 {% endhint %}
 
-# 🛠️ Getting Set Up on WAX — Pixel-Perfect Onboarding Hub
+# Getting set up on WAX
 
-**Welcome, fellow Pixel Pioneer!** This is your official starting point for safely and confidently joining the **WAX blockchain** — the home of Season 1 and the rock-solid foundation of the entire Pixel Journey.
+Last reviewed: Dec 2026
 
-Whether you're brand new to Web3 or a seasoned explorer from other chains, these guides deliver **professional-grade, UX-optimized onboarding**. Every page is crafted with clarity, safety-first design, and real-world practicality in mind — reflecting the same high standards you'd expect from a state-of-the-art network engineer turned photographer turned UX designer turned Web3 educator.
+This is the starting hub for a WAX account used with Pixel Journey.
 
-> **Current 2026 Ecosystem Reality Check (Important!)**  
-> The WAX ecosystem has evolved. Some platforms have changed hands or gone quiet. **Always DYOR**, but here are our current top recommendations based on reliability and active support:
->
-> - **Top Wallet Recommendation**: **Anchor Wallet** (free via AtomicHub onboarding page — highly recommended primary choice right now).  
-> - **Cloud Wallet Update**: Now requires **passkeys** (Google Passkey Manager etc.). Mobile apps discontinued. Social login/OAuth scrapped. 5 WAX paywall back for some features. Less "cloud" custodial feel — treat it as a solid secondary option.  
-> - **Marketplace**: **AtomicHub** is currently the top recommended active marketplace.  
-> - **Avoid or Use Caution**: Neftyblocks and Wombat Wallet appear largely inactive/MIA after ownership handovers and lack of maintenance. We cannot highly recommend them at this time — focus on proven active tools instead.
->
-> Our own **PxMarket** (part of the upcoming PxPortals suite) is in development and will soon offer a native Pixel Journey experience.
+## Current recommendations
 
-## What You'll Find Here (Fully Production-Ready)
+- **Wallets you can use today:** [Anchor](creating-a-wallet/anchor-wallet-101.md) and [My Cloud Wallet](creating-a-wallet/cloudwallet-101.md). My Cloud Wallet docs describe Google or Apple sign-in, email and password, a passkey, and a 12-word recovery phrase.
+- **Marketplace:** [AtomicHub](../../introduction/wax-ecosystem-guides/atomichub/README.md) is active. FACINGS INC. operates the site. See the status page.
+- **Wombat:** front ends did not serve the wallet. See [Wombat Wallet 101](creating-a-wallet/wombat-wallet-101.md).
+- **NeftyBlocks:** front end down; contracts still active. Historical guides only.
 
-- **WAX 101** – Crystal-clear basics of the WAX blockchain, why it's perfect for NFTs/collectibles, and how it powers Pixel Journey.
-- **Wallet Setup Guides** – Step-by-step for Anchor (primary), Cloud Wallet (updated), and others. Safety, resources management, and common pitfalls covered with UX precision.
-- **Common Questions & Troubleshooting** – Answers pulled from official WAX Discord + our community experience. No fluff.
-- **Best Practices & Security** – Professional-grade tips to stay safe while exploring.
+PxMarket and PxWallet are unreleased. They are not tools you can use today.
 
-Everything is designed for **progressive disclosure** — start simple, go deep when ready. Clear hierarchy, actionable steps, warnings where needed, and cross-links to the full WAX Ecosystem Guides.
+## Pages
 
-Our Discord is always there if you hit a snag. Let's get you pixel-perfect on WAX! 🚀
-
-**Next**: Dive into [WAX 101](wax-101.md) or jump to a specific wallet guide below.
+- [WAX 101](wax-101.md) — CPU, NET, RAM, and PowerUp. WAX does not use an Ethereum-style gas fee.
+- [How to get WAX](how-to-get-wax.md)
+- [OKX wallet](creating-a-wallet/okx-extension-wax-wallet-guide.md)
+- [WAX security tips](wax-security-tips.md)
+- [WAX Discord FAQ](../../introduction/wax-ecosystem-guides/common-questions-from-the-official-wax-discord-faq/README.md)

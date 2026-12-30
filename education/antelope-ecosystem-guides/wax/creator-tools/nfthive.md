@@ -4,6 +4,8 @@
 
 # 🐝 NFTHive on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Always verify current platform status and DYOR before using any creator tools extensively. Some tools on WAX have experienced changes in reliability over time.
 
@@ -27,7 +29,7 @@ NFTHive-style crafting and reward mechanics align well with the Pixel Journey fo
 ## Security & Best Practices
 - Start small when exploring new features.
 - Verify all transactions carefully.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Monitor community feedback for any changes in platform reliability.
 
 **For Collection Owners**: When using creator platforms, you may encounter requests to grant **notify authority** or other collection-level permissions. These are powerful and different from regular token approvals. See the dedicated guide:

@@ -1,20 +1,27 @@
 ---
-description: 'Q: How do I set up a WAX Wallet?'
+description: Set up a WAX wallet with My Cloud Wallet or Anchor.
 ---
 
 # Setting Up a WAX Wallet
 
-Here's a simple step-by-step guide:
+Last reviewed: Dec 2026
 
-1. Go to [https://mycloudwallet.com/](https://mycloudwallet.com/)
-2. Choose to sign up with email or use social login (Google, Facebook, or Discord).
-3. Follow the on-screen prompts and accept the terms.
-4. Your wallet is now ready to send and receive WAX assets.
+Use a current wallet. Do not start from old Cloud Wallet screenshots or from Wombat.
 
-**For extra security:** Link your wallet to Discord in the 🔗┃link-wallet channel.
+## My Cloud Wallet
 
-**Helpful video:** [WAX Cloud Wallet Setup Guide](https://youtu.be/L4wTqNAG6sc?si=_Wj6rX5lISE3yYiq)
+1. Open [www.mycloudwallet.com](https://www.mycloudwallet.com).
+2. Create a wallet with Google, Apple, or email and password.
+3. Save the 12 recovery words and create a passkey.
 
-**Prefer Anchor Wallet instead?** Check this guide: [How to use Anchor instead of Cloud Wallet](https://medium.com/@di0nix/how-to-use-your-wax-account-with-anchor-instead-of-wax-cloud-wallet-7bfe5d8fb3ad)
+Details: [My Cloud Wallet 101](../../../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md).
 
-Always prioritize security when setting up any wallet.
+## Anchor
+
+1. Open [anchorwallet.io](https://anchorwallet.io).
+2. Create or import an account.
+3. Back up the keys.
+
+Details: [Anchor Wallet 101](../../../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md).
+
+After the account exists, make sure it has CPU, NET, and RAM. See [WAX 101](../../../education/getting-set-up-on-wax/wax-101.md).

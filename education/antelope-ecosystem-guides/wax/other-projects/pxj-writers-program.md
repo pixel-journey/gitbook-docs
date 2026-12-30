@@ -1,5 +1,7 @@
 # ✍️ PXJ Writers Program
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > The PXJ Writers Program is our own community content initiative. Participation is voluntary and should be done for the love of the ecosystem and learning. Always follow official guidelines when contributing.
 

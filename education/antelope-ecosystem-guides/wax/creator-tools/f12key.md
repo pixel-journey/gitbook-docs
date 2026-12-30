@@ -30,7 +30,7 @@ F12Key-style quick access tools can be very useful when managing large numbers o
 ## Security & Best Practices
 - Always review transaction details carefully before confirming.
 - Start with small/test actions when learning the tool.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Use it as a power-user tool rather than a primary marketplace.
 
 **For Collection Owners**: When using advanced creator tools, you may encounter requests involving **notify authority** or other collection-level permissions. These are different from regular token approvals. See the dedicated guide:

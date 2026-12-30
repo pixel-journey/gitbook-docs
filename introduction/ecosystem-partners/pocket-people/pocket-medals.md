@@ -6,15 +6,15 @@ description: Claim your exclusive reward for holding 10/20/50 Pocket Persons!
 
 <div>
 
-<figure><img src="../../../.gitbook/assets/image (176).png" alt=""><figcaption><p>Bronze Medal</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (176).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Bronze Medal</p></figcaption></figure>
 
  
 
-<figure><img src="../../../.gitbook/assets/image (177).png" alt=""><figcaption><p>Silver Medal</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (177).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Silver Medal</p></figcaption></figure>
 
  
 
-<figure><img src="../../../.gitbook/assets/image (178).png" alt=""><figcaption><p>Gold Medal</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (178).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Gold Medal</p></figcaption></figure>
 
 </div>
 

@@ -1,3 +1,9 @@
+{% hint style="warning" %}
+**Historical how-to.** `waxdao.io` returned HTTP 403 on 30 Dec 2026. Contracts such as `farms.waxdao` may still be active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md). These steps are not a current click-path.
+{% endhint %}
+
+Last reviewed: Dec 2026
+
 # Whitelisting options
 
 Certain tools on WaxDAO requires to be unlocked for usage(s) via whitelisting on the platform.&#x20;

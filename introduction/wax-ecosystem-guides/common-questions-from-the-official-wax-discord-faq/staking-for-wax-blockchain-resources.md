@@ -4,6 +4,8 @@ description: 'Q: How can I stake to obtain these resources on WAX?'
 
 # Staking for WAX Blockchain Resources
 
+Last reviewed: Dec 2026
+
 **For Cloud Wallet users:**
 1. Go to My Cloud Wallet and click the **"Resources"** button on the right panel.
 2. Choose the resource you want to increase (CPU, NET, or RAM).

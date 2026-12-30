@@ -12,7 +12,7 @@ In the Gacha Season 1 event, we have the opportunity to blend our Bronze Coins i
 
 For participants lucky to find 3 of the same one, they can be blended into an Upgraded Gacha Sticker, that aside from looking fancier, also has the opportunity to stake in the WaxDAO Farm for the Pocketverse! 👀🥳
 
-<figure><img src="../../../.gitbook/assets/image (179).png" alt=""><figcaption><p>The Upgraded Gacha Stickers (The WaxRock is animated!)</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (179).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>The Upgraded Gacha Stickers (The WaxRock is animated!)</p></figcaption></figure>
 
 {% embed url="https://neftyblocks.com/collection/pocketsizedp/blends" %}
 [https://neftyblocks.com/collection/pocketsizedp/blends](https://neftyblocks.com/collection/pocketsizedp/blends)

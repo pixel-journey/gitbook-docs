@@ -4,6 +4,8 @@
 
 # 🌈 Wax.fun on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Wax.fun involves token bonding curves and DeFi-style mechanics. These can carry significant risks including impermanent loss, smart contract risks, and high volatility. Always DYOR thoroughly, start with very small amounts, and never invest more than you can afford to lose.
 
@@ -25,7 +27,7 @@ However, your primary focus and capital should remain on WAX collections, Pixals
 - Bonding curve mechanics can be complex — fully understand them before participating.
 - Start with very small test amounts.
 - Verify all contracts and platform status.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Be extremely cautious of new or low-liquidity tokens on bonding curve platforms.
 
 ## Recommendation

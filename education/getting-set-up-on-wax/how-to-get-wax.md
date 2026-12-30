@@ -4,6 +4,8 @@ description: The ticker needed here is $WAXP
 
 # 💱 How to get Wax
 
+Last reviewed: Dec 2026
+
 {% hint style="info" %}
 Make sure to know there's a difference between WAXP, WAXE and which blockchains/account types each are sent or received by! WAXP is the token used by the Wax Blockchain itself. Whereas WAXE is the Ethereum ERC-20 token for the part of Wax DeFI happening and originating from there.
 
@@ -14,11 +16,11 @@ WAXP is sent to Wax Accounts. WAXE to Ethereum Accounts. You can bridge from WAX
 
 Our main recommended route to acquire Wax is by market orders from exchanges listing Wax (a list can be found here via the [Wax page of coinmarketcap](https://coinmarketcap.com/currencies/wax/): [Exchanges listing Wax](https://coinmarketcap.com/currencies/wax/markets))
 
-<figure><img src="../../.gitbook/assets/image (137).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (137).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 If you're experiencing issues finding exchanges that will allow your location (for example coming from the US, or another country not supported by Binance or KuCoin), an another alternative option can be using [SimpleSwap.io](https://simpleswap.io/):
 
-<figure><img src="../../.gitbook/assets/image (136).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (136).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 From SimpleSwap you can easily Swap most common cryptocurrencies into Wax, only requiring a destination Wax-wallet to have the swap results deposited to. (No KYC, no account creation needed, low \~1-2% swap fees)
 
@@ -28,21 +30,19 @@ In comparison the Market/Swap tools on Binance (Binance Convert/Trade), might of
 
 On Alcor Exchange you can also find a Simpleswap.io integration on their "buy crypto" section, which similarly easily allows you to buy crypto swapping in a few steps by selecting the token you want to swap, asking you where the bought WAXP tokens should be sent, and giving you a deposit address to send your tokens to be exchanged.
 
-{% embed url="https://alcor.exchange/buy-crypto" %}
-[https://alcor.exchange/buy-crypto](https://alcor.exchange/buy-crypto)
-{% endembed %}
+The old Alcor buy-crypto URL `https://alcor.exchange/buy-crypto` returned HTTP 404 on 30 Dec 2026. Open [alcor.exchange](https://alcor.exchange) and look for a current buy or bridge path, or use another exchange listing.
 
 <div>
 
-<figure><img src="../../.gitbook/assets/image (169).png" alt=""><figcaption><p>Selecting which tokens to swap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (169).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Selecting which tokens to swap</p></figcaption></figure>
 
  
 
-<figure><img src="../../.gitbook/assets/image (168).png" alt=""><figcaption><p>Selecting the WAXP receiver</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (168).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Selecting the WAXP receiver</p></figcaption></figure>
 
  
 
-<figure><img src="../../.gitbook/assets/image (166).png" alt=""><figcaption><p>Swap deposit info</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (166).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Swap deposit info</p></figcaption></figure>
 
 </div>
 

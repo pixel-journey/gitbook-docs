@@ -6,11 +6,13 @@ description: >-
 
 # Creating Categories(Schemas) on AH
 
+Last reviewed: Dec 2026
+
 Navigate to your collections creator page, and find the "Categories" Tab in the Creator Tools.
 
 From there click the first icon from the left "Create Category ( + )"
 
-<figure><img src="../../../../../.gitbook/assets/image (30).png" alt=""><figcaption><p>Category/schema creation</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (30).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Category/schema creation</p></figcaption></figure>
 
 Here the first thing you need is to name your category. Choosing an easily classifiable Category Name can be a good idea, pick something descriptive of the NFTs/templates of NFTs you're intending to create within the Category.
 

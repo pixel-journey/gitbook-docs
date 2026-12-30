@@ -4,6 +4,8 @@ description: 'Q: How do I go about unstaking my WAXP so I can utilize it elsewhe
 
 # Unstaking for WAX Blockchain Resources
 
+Last reviewed: Dec 2026
+
 **To unstake your WAXP:**
 
 1. Go to the WAX Block Explorer: [https://waxblock.io/wallet/resources/unstake](https://waxblock.io/wallet/resources/unstake)

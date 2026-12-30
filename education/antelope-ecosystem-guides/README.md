@@ -4,7 +4,7 @@
 
 Antelope powers some of the most efficient, account-centric blockchains in Web3 — optimized for **low fees, fast finality, human-readable accounts, and seamless NFT/DeFi experiences**. WAX is Pixel Journey's core home (Pixals, PXJ economy, creator tools), but exploring sister chains like **XPR Network** and **Vaulta (previously EOS)**, plus truly new/emerging Antelope chains, offers incredible value for cost-effective experimentation, future-proofing with PxPortals, and diversified learning — all while keeping your primary focus and capital on the Pixel Journey ecosystem.
 
-**Strong Safety First (DYOR Always)**: These are fast-moving ecosystems with smart contract risks, potential scams, and platform-specific gotchas. Never invest more than you can afford to lose. Start tiny. Use hardware wallets where possible. Revoke approvals regularly. Verify every contract and dapp. Pixel Journey content is educational only — not endorsements.
+**Strong Safety First (DYOR Always)**: These are fast-moving ecosystems with smart contract risks, potential scams, and platform-specific gotchas. Never invest more than you can afford to lose. Start tiny. Use hardware wallets where possible. Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later. Verify every contract and dapp. Pixel Journey content is educational only — not endorsements.
 
 ---
 
@@ -35,7 +35,7 @@ Use this table to quickly compare mechanics, economics, and fit for your Pixel J
 - **Start Tiny & Scale Slowly**: Test every new dapp, DEX, or NFT platform with dust amounts first. Learn the UI, fees, and risks.
 - **Resource Management**: Always monitor/stake sufficient CPU/NET (or use REX on EOS). Running out mid-transaction is frustrating and costly in opportunity.
 - **Wallet Hygiene**: Primary recommendation for WAX = **Anchor Wallet** (desktop + mobile). For XPR/EOS explore official or trusted options (e.g. Anchor-compatible where available). Use hardware wallets (Ledger etc.) for larger holdings.
-- **Revoke Approvals Regularly**: Smart contracts can retain infinite approvals. Use trusted revoke tools or manual checks on explorers. Never approve what you don't understand.
+- **Read signed actions**: Antelope contracts do not keep ERC-20 infinite approvals. Review `linkauth`, notify authority, and every action in the prompt.
 - **Scam Awareness**: Fast ecosystems = fast scams (fake airdrops, phishing sites mimicking AtomicHub/Neftyblocks, malicious contracts). Verify URLs, contracts on official explorers (waxblock.io, bloks.io, eosauthority.com, etc.). Never click random links from Discord/Twitter.
 - **Smart Contract Risks**: Even audited contracts can have bugs. DYOR, read docs, check audits if available. Pixel Journey content highlights known cautions on specific platforms.
 - **Hardware & Backup**: For anything beyond play money, use hardware. Backup seeds securely. Never share private keys.

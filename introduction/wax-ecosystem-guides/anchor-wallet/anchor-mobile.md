@@ -1,5 +1,7 @@
 # Anchor Mobile
 
+Last reviewed: Dec 2026
+
 **Anchor Mobile** brings the power and security of Anchor Wallet to your phone.
 
 It allows you to easily manage your WAX accounts, sign transactions for dApps, and stay connected while on the go.

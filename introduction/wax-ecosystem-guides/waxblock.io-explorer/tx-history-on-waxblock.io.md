@@ -6,11 +6,13 @@ description: >-
 
 # TX history on Waxblock.io
 
-<figure><img src="../../../.gitbook/assets/image (6).png" alt=""><figcaption><p>Find the Account tab in the navigation bar on Waxblock.io</p></figcaption></figure>
+Last reviewed: Dec 2026
+
+<figure><img src="../../../.gitbook/assets/image (6).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Find the Account tab in the navigation bar on Waxblock.io</p></figcaption></figure>
 
 After the basic account info section, you'll find "Recent Activity", and Transactions just below:
 
-<figure><img src="../../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (7).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 From this panel you can search/filter to find specific TX, or you can see a log of all the latest TX made by the account.
 

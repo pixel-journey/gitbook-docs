@@ -4,6 +4,8 @@ description: 'Q: What steps should I take if I can''t access my 2FA app?'
 
 # Two-Factor Authentication
 
+Last reviewed: Dec 2026
+
 If you lose access to your 2FA codes, use the **recovery code** you received when you first enabled 2FA on WAX Cloud Wallet.
 
 This is an 8–10 character alphanumeric string. Enter it in the normal 2FA field when logging in (it is case-sensitive).

@@ -20,7 +20,7 @@ While your primary NFT activity and collections remain on WAX (Pixals and relate
 - Double-check all marketplace URLs and contract addresses.
 - Be extremely cautious of new or unverified collections.
 - Read every transaction detail before confirming.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Recommendation
 XPR Market is the main venue for NFTs on XPR. For general trading and Pixel Journey asset management, PxMarket (when fully available) and established WAX marketplaces remain the recommended primary options, but XPR Market is useful for XPR-specific exploration.

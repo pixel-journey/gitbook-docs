@@ -4,6 +4,8 @@ description: Vote and Claim your Rewards on WaxBlock!
 
 # WAXP Voting/Staking Rewards
 
+Last reviewed: Dec 2026
+
 This guide will walk you through the process of voting for guilds and claiming your WAXP staking rewards using WaxBlock.io. Voting for guilds helps secure the WAX blockchain and earns you staking rewards.
 
 #### Prerequisites
@@ -41,7 +43,7 @@ This guide will walk you through the process of voting for guilds and claiming y
 * Click the "Claim" button to claim your rewards.
 * Your wallet will prompt you to sign the transaction. Approve the transaction to receive your WAXP.
 
-<figure><img src="../../../.gitbook/assets/image (194).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (194).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 #### Tips and Considerations:
 

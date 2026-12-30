@@ -17,7 +17,7 @@ XPR Swap can be useful for efficient token movement and DeFi experimentation at 
 
 ## Security Tips for DEX Usage on XPR
 
-- Never approve unlimited token spending unless necessary (revoke regularly).
+- Read the token contracts and amounts in the swap you sign.
 - Be extremely cautious of new or low-liquidity tokens (higher scam risk).
 - Use hardware wallets for large holdings when possible.
 - Start small when interacting with new pools or tokens on XPR.

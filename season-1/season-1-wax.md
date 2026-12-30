@@ -67,7 +67,7 @@ Season 1 gives you hands-on experience with the fundamentals that will power eve
 
 Are you ready to explore, craft, and adventure with us? 🚀🎨
 
-<figure><img src="../.gitbook/assets/gm-red-stellar-pixel-pupper-eyess.png" alt="" width="375"><figcaption><p>A Pixal PFP featuring traits from the "World of Cryptopups" collection on the WAX Blockchain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gm-red-stellar-pixel-pupper-eyess.png"  alt="Illustration from the Pixel Journey docs" width="375"><figcaption><p>A Pixal PFP featuring traits from the "World of Cryptopups" collection on the WAX Blockchain</p></figcaption></figure>
 
 ## The Season 1 Plan (Summary)
 

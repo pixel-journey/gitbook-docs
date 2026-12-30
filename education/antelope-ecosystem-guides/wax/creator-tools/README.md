@@ -4,6 +4,8 @@
 
 # 🛠️ Creator Tools on WAX
 
+Last reviewed: Dec 2026
+
 {% hint style="warning" %}
 **Status (checked 30 Dec 2026):** [https://www.pfpwizard.xyz](https://www.pfpwizard.xyz) failed the TLS handshake, and [https://f12key.com](https://f12key.com) did not complete a connection. The older PFPWizard and F12Key guides are not in the current navigation until those sites can be rechecked.
 {% endhint %}
@@ -77,7 +79,7 @@ For a detailed explanation of the risks and best practices, see:
 4. Start with very small test actions (e.g., a simple drop or blend) to confirm everything works.
 5. Review all transaction details carefully before confirming.
 6. Monitor activity on explorers and the platform.
-7. Revoke approvals regularly after use.
+7. Read every signed action. WAX has no ERC-20 approval to revoke.
 
 ## Pixel Journey Relevance
 Creator tools are fundamental for building and sustaining value in the Pixel Journey ecosystem. Many of our future PxPackages and mini-games will rely on these kinds of mechanics for crafting, staking, progression, and collectibles. Mastering them now gives you a strong advantage as we expand.
@@ -95,8 +97,8 @@ As PxMarket, PxStaking, and other Px Portals mature, integration with these crea
 
 ## Pro Tips
 
-- Combine multiple creator tools strategically (e.g., Neftyblocks for drops + WaxDAO for staking).
-- Use F12Key for quick access to common creator actions.
+- Check [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) before you use a creator tool. NeftyBlocks and WAX DAO front ends were down on 30 Dec 2026.
+- F12Key did not load on 30 Dec 2026. Do not use old F12Key links.
 - Stay updated via trusted Pixel Journey channels for any new recommended tools or changes in reliability.
 - Focus on tools that align with your Pixel Journey goals (crafting, staking, collection management).
 - Keep primary focus on WAX collections and the PXJ economy while using creator tools to build additional value.

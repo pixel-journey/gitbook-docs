@@ -1,5 +1,7 @@
 # Developer guides for WAX and other Antelope chains
 
+Last reviewed: Dec 2026
+
 These pages are the map. The runnable labs live in the public [pixel-journey](https://github.com/pixel-journey) organization. A large set of those repositories is already public. Some labs, and the design system, are still private. If a public README still says "private preview", that line is stale.
 
 Checked against the npm registry on 2026-12-16. Run `npm view` again before you pin a version.

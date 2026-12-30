@@ -1,19 +1,15 @@
 ---
-description: >-
-  Powered by the Uncut platform, the WAX Social hub offers a direct plug into
-  the Uncut SoMe platform directly from your Cloud Wallet wallet!
+description: Historical note. Uncut did not resolve on 30 Dec 2026.
 ---
 
 # WAX Social (Uncut)
 
-<figure><img src="../../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+**Last reviewed:** Dec 2026
 
-**WAX Social (powered by Uncut)** gives you direct access to a social platform tailored for NFT collectors and creators, right from inside Cloud Wallet.
+{% hint style="warning" %}
+**Left unpublished as a how-to.** `uncut.network` DNS returned SERVFAIL on 30 Dec 2026. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
 
-It works similarly to Twitter/X but is focused on showcasing collections, sharing drops, and connecting with the WAX community across multiple blockchains.
+This page used to describe Uncut inside Cloud Wallet. The Uncut site did not resolve in the 30 Dec 2026 check. Do not follow old Uncut links.
 
-For more details about Uncut and how to use it, see our dedicated guide:
-
-{% content-ref url="../uncut-nft-some-platform.md" %}
-[uncut-nft-some-platform.md](../uncut-nft-some-platform.md)
-{% endcontent-ref %}
+<figure><img src="../../../.gitbook/assets/image (11).png" alt="Older WAX Social Uncut screen inside Cloud Wallet"><figcaption><p>Historical screenshot of WAX Social / Uncut.</p></figcaption></figure>

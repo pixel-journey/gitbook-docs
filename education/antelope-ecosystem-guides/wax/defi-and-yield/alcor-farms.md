@@ -4,6 +4,8 @@
 
 # 🌾 Alcor Farms and Yield on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Yield farming and liquidity provision carry risks including impermanent loss, smart contract vulnerabilities, and changing APYs. Always DYOR thoroughly, start with small positions, and never invest more than you can afford to lose. Monitor your positions regularly.
 
@@ -40,14 +42,14 @@ As PxSwap and PxStaking mature, they may offer optimized or safer ways to access
 - Start with very small test positions.
 - Monitor positions frequently — DeFi moves fast.
 - Use hardware wallets for larger liquidity positions when possible.
-- Revoke approvals regularly.
+- Read every signed action. WAX has no ERC-20 approval to revoke.
 
 ## Security Tips
 
 - Always verify you are interacting with the official Alcor contracts.
 - Be extremely cautious of new or very high-APY farms (often higher risk).
 - Never approve contracts you don’t fully understand.
-- Keep some WAX liquid for transaction fees.
+- Keep some WAX available for RAM, staking, or PowerUp. WAX does not use an Ethereum-style gas fee.
 
 ## Recommendation
 Alcor farms can be a useful part of a diversified WAX DeFi strategy. However, they should be approached with caution and used as a complement to (not a replacement for) core Pixel Journey staking and activities. Always prioritize safety and understanding over chasing high yields.

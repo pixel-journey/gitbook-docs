@@ -4,6 +4,8 @@
 
 # 🔮 Neftyblocks on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Neftyblocks has undergone ownership changes that have affected reliability for some users. Always DYOR thoroughly, verify current status before using advanced features, and start small when testing drops, blends, or staking.
 
@@ -38,7 +40,7 @@ Neftyblocks-style mechanics (blends, drops, staking tiers) are very relevant to 
 - Always verify the latest status of the platform before committing significant assets.
 - Start with small test blends or drops.
 - Double-check all transaction details.
-- Revoke approvals regularly.
+- Read every signed action. WAX has no ERC-20 approval to revoke.
 
 **For Collection Owners**: When using advanced creator tools like Neftyblocks, you may be asked to grant **notify authority** or other collection-level permissions. These are powerful and different from regular token approvals. See the dedicated guide for details and risks:
 

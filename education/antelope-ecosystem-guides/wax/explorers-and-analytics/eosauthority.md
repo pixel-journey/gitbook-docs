@@ -4,6 +4,8 @@
 
 # 🔎 EOSAuthority Explorer on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Always use trusted, well-known explorers. Be cautious of fake explorer sites. Verify data across multiple sources when making important decisions. DYOR.
 
