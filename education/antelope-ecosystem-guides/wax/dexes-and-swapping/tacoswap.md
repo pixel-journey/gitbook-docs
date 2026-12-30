@@ -1,5 +1,5 @@
 {% hint style="info" %}
-**Status (checked 30 Dec 2026):** [https://swap.tacocrypto.io](https://swap.tacocrypto.io) loaded as Taco Swap. Confirm that URL before connecting a wallet.
+**Status (checked 30 Dec 2026):** TacoSwap is active at swap.tacocrypto.io. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
 # 🌮 TacoSwap on WAX

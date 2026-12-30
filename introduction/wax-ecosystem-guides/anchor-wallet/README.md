@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Anchor is active at anchorwallet.io. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # Anchor Wallet — Primary Self-Custodial Power Wallet for WAX (2026)
 
 **Anchor Wallet** is currently our top recommended wallet for most Pixel Journey users on WAX. It offers full self-custodial control, excellent security, desktop and mobile apps, and seamless integration with dApps, marketplaces, and tools across the ecosystem.

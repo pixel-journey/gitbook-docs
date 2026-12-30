@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** pfpwizard.xyz failed the TLS handshake. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🧙 PFPWizard on WAX
 
 > **⚠️ Important Safety Note**  

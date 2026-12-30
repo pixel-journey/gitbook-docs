@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** My Cloud Wallet is active; current docs describe passkeys and a recovery phrase. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # ☁️ Cloud Wallet on WAX
 
 > **⚠️ Important Safety Note**  

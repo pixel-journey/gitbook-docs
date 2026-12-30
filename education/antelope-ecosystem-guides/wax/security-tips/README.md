@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Check a project on [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) and read [how to check who controls a contract](../../../../ecosystem-status/check-who-controls-a-contract.md).
+{% endhint %}
+
 # 🛡️ Security Tips for WAX
 
 > **⚠️ Critical Safety Reminder**  

@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Alcor is active. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🔄 Alcor Exchange on WAX
 
 > **⚠️ Important Safety Note**  

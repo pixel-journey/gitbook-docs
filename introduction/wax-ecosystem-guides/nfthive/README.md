@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** NFTHive is active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # NFTHive - Comprehensive 2026 Guide
 
 **Overview**: One of the most reliable NFT marketplaces on WAX. Features secondary trading, creator tools, bulk operations, airdrops, and USDHONEY rewards. Excellent for high-volume trading and as backup during AtomicHub congestion.

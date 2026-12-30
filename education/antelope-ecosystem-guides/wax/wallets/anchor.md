@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Anchor is active at anchorwallet.io. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🔧 Anchor Wallet on WAX
 
 > **⚠️ Important Safety Note**  

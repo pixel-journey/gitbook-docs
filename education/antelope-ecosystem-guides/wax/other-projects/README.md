@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for Uncut, F12Key, WAX On Edge, and other older tools.
+{% endhint %}
+
 # 📦 Other Projects on WAX
 
 {% hint style="warning" %}

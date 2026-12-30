@@ -1,5 +1,5 @@
-{% hint style="warning" %}
-**Status (checked 30 Dec 2026):** [https://neftyblocks.com](https://neftyblocks.com) returned HTTP 103 and then timed out, so the frontend could not be confirmed. Treat marketplace and creator actions as unverified until you can load the site yourself.
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** NeftyBlocks front end did not load; contracts still active. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
 # 🔮 Neftyblocks on WAX

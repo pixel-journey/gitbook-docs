@@ -1,5 +1,5 @@
-{% hint style="warning" %}
-**Status (checked 30 Dec 2026):** [https://waxdao.io](https://waxdao.io) returned HTTP 403. Do not assume the farm or staking screens are available. Check the site and the contract on an explorer before staking.
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** waxdao.io returned HTTP 403; farms.waxdao still processed claims. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
 # 🏛️ WaxDAO on WAX

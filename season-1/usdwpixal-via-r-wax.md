@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** rwax.io did not load; r-wax.io loaded; the rwax contract still processed redeems. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 👾 $WPIXAL via R-WAX
 
 ### $WPIXAL: Your Gateway to Pixal PFP Power! 🚀
