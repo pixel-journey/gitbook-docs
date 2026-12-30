@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** NFTHive is active. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🐝 NFTHive on WAX
 
 > **⚠️ Important Safety Note**  

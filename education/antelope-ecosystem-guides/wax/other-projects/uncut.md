@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** uncut.network DNS returned SERVFAIL. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🎨 Uncut NFT Platform on WAX
 
 > **⚠️ Important Safety Note**  

@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for Alcor, WAX DAO farms, WAX Fusion, and Pepperstake.
+{% endhint %}
+
 # 💰 DeFi and Yield on WAX
 
 > **⚠️ Important Safety Note**  

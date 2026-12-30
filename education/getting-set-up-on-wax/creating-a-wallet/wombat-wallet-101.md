@@ -2,6 +2,10 @@
 description: The completely free option!
 ---
 
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Wombat front ends did not serve the wallet. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md).
+{% endhint %}
+
 # Wombat Wallet 101
 
 The second option for creating a Wax Wallet is via the [wombat app](https://www.wombat.app/the-app), this one is free to setup and use, and another non-custodial wallet option. With a $2 option to claim your Wax Account Keys for taking full ownership and exporting them into Anchor or elsewhere.

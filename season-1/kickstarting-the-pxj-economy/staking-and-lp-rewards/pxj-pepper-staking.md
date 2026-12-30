@@ -2,6 +2,10 @@
 description: Stake your PXJ in our Pepperstake farms on its own, and earn PXJ rewards!
 ---
 
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** pepperstake.com is parked; pepperstake.online loaded. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # PXJ (Pepper)staking
 
 <figure><img src="../../../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>

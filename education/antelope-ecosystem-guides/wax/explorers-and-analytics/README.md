@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** waxblock.io is active; wax.bloks.io redirects to the XPR explorer. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🔍 Explorers and Analytics on WAX
 
 > **⚠️ Important Safety Note**  

@@ -5,6 +5,10 @@ description: >-
   first to bond to reach Alcor!
 ---
 
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** waxonedge.app did not serve the product. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # $KING of Pixals
 
 Our $KING meme token launched on the wax.fun platform (a pump.fun-style fair launch on WAX) as the 5th meme on the platform, created within the first hour on December 12th.

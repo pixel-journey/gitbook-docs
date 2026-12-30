@@ -146,6 +146,9 @@
 
 ## Ecosystem status and safety
 
+* [Ecosystem status](ecosystem-status/ecosystem-status.md)
+* [How to check who controls a contract](ecosystem-status/check-who-controls-a-contract.md)
+* [Abandoned dApps: what to do with your assets](ecosystem-status/abandoned-dapps.md)
 * [WAX security tips](education/antelope-ecosystem-guides/wax/security-tips/README.md)
 * [WAX security tips (getting started copy)](education/antelope-ecosystem-guides/wax/getting-started/wax-security-tips.md)
 * [AtomicAssets permissions and notify authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)

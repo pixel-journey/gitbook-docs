@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** waxitems.com returned HTTP 200. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🔎 WaxItems.com on WAX
 
 > **⚠️ Important Safety Note**  

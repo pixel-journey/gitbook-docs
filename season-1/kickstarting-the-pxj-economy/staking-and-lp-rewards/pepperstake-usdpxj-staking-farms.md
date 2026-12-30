@@ -2,6 +2,10 @@
 description: Stake PXJ -> Earn PXJ!
 ---
 
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** pepperstake.com is parked; pepperstake.online loaded; the contract still processed withdrawals. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # Pepperstake $PXJ Staking Farms
 
 <figure><img src="../../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>

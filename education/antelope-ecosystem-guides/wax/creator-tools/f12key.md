@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** f12key.com had no A record and did not load. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🔧 F12Key on WAX
 
 > **⚠️ Important Safety Note**  

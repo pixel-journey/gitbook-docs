@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** a-dex.io returned HTTP 200. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 # 🔄 A-DEX on WAX
 
 > **⚠️ Important Safety Note**  
