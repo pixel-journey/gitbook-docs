@@ -6,7 +6,7 @@ description: Migrate a legacy Cloud Wallet, or move the account to another walle
 
 Last reviewed: Dec 2026
 
-Older Cloud Wallet pages described a soft claim and a hard claim. Current My Cloud Wallet docs describe **migration**.
+Current My Cloud Wallet docs describe **migration** for a legacy Cloud Wallet.
 
 Source: [Migrate your legacy wallet](https://docs.mycloudwallet.com/guides/migration/).
 

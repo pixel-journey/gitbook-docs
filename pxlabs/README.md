@@ -3,7 +3,7 @@
 **Welcome to PxLabs** — the experimental frontier where the Pixel Journey ecosystem is being built, tested, and expanded into a full suite of interconnected Web3 experiences.
 
 > **⚠️ DEVELOPMENT STATUS UPDATE (July 2026)**  
-> Most Px platforms are in late-stage development / pre-alpha or advanced stages. Core mechanics are functional in current builds, but final smart contract work, security audits, and cross-dApp state synchronization are ongoing.  
+> PxWallet, PxMarket, PxSwap, PxStaking, PxLearn, PxHot, and the other Px products are in development. They are not current tools. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.  
 > **We need YOU.** Join our Discord for early alpha/beta access, provide feedback, and help shape the final experience. Together we reach new ATHs! 🚀
 
 PxLabs houses the next-generation dApps and foundational infrastructure that power staking, trading, battling, learning, portfolio management, and future cross-chain experiences.
@@ -35,13 +35,15 @@ PxLabs houses the next-generation dApps and foundational infrastructure that pow
 
 We’ve organized PxLabs in a logical order for new users:
 
-1. **PxLanding** — Start here (your central hub)
-2. **PxLearn** — Build strong foundations
-3. **PxWallet** — Take control of your assets
-4. **PxMarket** — Participate in the economy
-5. **PxStaking** — Optimize your yield & crafting
-6. **PxSwap** — Efficient token movement
-7. **PxHot** — Fun engagement layer
+These products are in development. Do not use this list as a current onboarding path. For live WAX setup, start with [Getting set up on WAX](../education/getting-set-up-on-wax/README.md). Check [pixeljourney.xyz](https://pixeljourney.xyz) for product status.
+
+1. **PxLanding** — planned central hub
+2. **PxLearn** — planned academy
+3. **PxWallet** — planned wallet
+4. **PxMarket** — planned marketplace
+5. **PxStaking** — planned staking tools
+6. **PxSwap** — planned swap tools
+7. **PxHot** — planned arena
 8. **Px Packages & Px Portals** — The strategic infrastructure for sustainable long-term growth and multi-chain expansion
 
 ## 🔗 Quick Navigation
@@ -71,11 +73,11 @@ We’ve organized PxLabs in a logical order for new users:
 
 We have expanded PxLabs with a major new section: the **PxDev Examples Vault**.
 
-This is our collection of **170+ educational code repositories** that represent the complete, pixel-perfect map for learning to build Web3 the Pixel Journey way — from WAX fundamentals all the way to advanced multi-chain patterns, secure wallet architectures, verifiable game mechanics, and professional engineering standards.
+The vault indexes Pixel Journey educational repositories. On 30 Dec 2026 the GitHub API reported **137 public repositories** in the [pixel-journey](https://github.com/pixel-journey) organization.
 
 In their completed future vision, every repository will be a self-contained, production-grade educational quest with beautiful documentation, runnable examples, deep commentary, and direct connections to our real production systems (PxWallet, PxHot, Pixal tiers, PXJ economy, verifiable TX seeds, etc.).
 
-**All repos are under active development and will soon be publicly available.**
+Some repositories remain private, including the design system. Search the org before you assume a lab is public.
 
 [Explore the full PxDev Examples Vault →](px-dev-examples/README.md)
 

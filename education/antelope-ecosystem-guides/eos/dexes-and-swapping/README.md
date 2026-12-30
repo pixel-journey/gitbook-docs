@@ -15,7 +15,7 @@ Vaulta has several decentralized exchanges and swapping platforms. Options inclu
 - Double-check token contract addresses.
 - Use official sites only (verify URLs).
 - Start with small test swaps when trying new platforms or tokens.
-- Monitor gas/resource costs carefully.
+- Monitor CPU, NET, and RAM. Antelope chains do not use an Ethereum-style gas fee.
 
 ## Security Tips for DEX Usage on Vaulta
 
@@ -28,6 +28,6 @@ Vaulta has several decentralized exchanges and swapping platforms. Options inclu
 ## Pixel Journey Relevance
 Vaulta DEXes can be useful for efficient token movement and DeFi experimentation within the evolving Antelope ecosystem. This complements your WAX activities and will become more valuable as PxPortals expands cross-chain capabilities. However, your primary focus and capital should remain on WAX collections, Pixals, and the PXJ economy. Use Vaulta mainly for understanding broader Antelope developments and low-risk experimentation.
 
-As PxSwap develops, it may offer optimized routing that includes Vaulta pools in the future.
+PxSwap is in development and is not a current swap tool. See https://pixeljourney.xyz for status.
 
 *Educational content only. Always DYOR. Not financial advice.*

@@ -28,6 +28,6 @@ Background Sync can wake the page. It is not permission to sign. A queued vote, 
 
 Chain state wins. The local queue is a reminder. If the reminder and the chain disagree, show both and let the user build a new transaction.
 
-## What is not in this repo
+## What is not published
 
 There is no shared Workbox config and no IndexedDB schema published as `@pxjourney/offline`. Portals may cache their own shells. Do not import a package name this organization has not published.

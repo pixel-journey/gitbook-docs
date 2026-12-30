@@ -20,7 +20,7 @@
 - Service worker caching for the app shell and assets you already loaded
 - Push notification support where the platform allows it
 - Demo / practice mode for trying the interface without a prize pool
-- Anchor and PxWallet sessions for the transactions you do choose to sign
+- Anchor sessions for the transactions you do choose to sign. PxWallet is in development.
 
 ## 🔗 Pixel Journey Connection
 

@@ -1,10 +1,10 @@
 # 💎 PxStaking: NFT, FT & DeFi Yield Engine
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxStaking is in active development. Core NFT and FT staking flows, ingredient development, crafting systems, and integration with WAXDAO farms and various WAX DEX liquidity pools are being built and refined. Some advanced features and cross-dApp state synchronization are still in progress.  
+> PxStaking is in development. It is not a current staking tool. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status. Season 1 staking pages describe the live third-party farms these docs still cover.  
 > **Feedback on staking UX, crafting flows, and DeFi integration is highly appreciated** on Discord.
 
-**PxStaking** is the central yield and progression engine for the Pixel Journey ecosystem. It focuses on **NFT staking, FT (fungible token) staking, ingredient development, crafting of collectibles, and DeFi liquidity provision** across the WAX blockchain — allowing users to earn meaningful rewards while actively participating in the Pixel Journey economy.
+**PxStaking** is the planned Pixel Journey yield and progression engine. It is not available today. Season 1 pages describe the live third-party farms these docs still cover.
 
 ## 🎯 Primary Focus
 

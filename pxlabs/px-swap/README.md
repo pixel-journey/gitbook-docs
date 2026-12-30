@@ -1,10 +1,10 @@
 # 🔄 PxSwap: Decentralized Exchange & Liquidity
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxSwap is in mid-to-late stage development. Core smart routing across major WAX DEXes (Alcor, TacoSwap, Defibox), rate optimization, and basic liquidity tools are functional. Work continues on advanced order types, deeper portfolio integration, and tighter synchronization with PxStaking and PxWallet.  
+> PxSwap is in development. It is not a swap tool you can use today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status. Use Alcor or TacoSwap for current WAX swaps.  
 > **Feedback on swap UX, slippage handling, mobile experience, and yield-optimized routing is welcome** on Discord.
 
-**PxSwap** is the high-performance decentralized exchange interface for the Pixel Journey ecosystem. It finds the best rates across multiple WAX DEXes and provides clean, fast tools for swapping tokens and managing liquidity — essential for active participation in staking, crafting, and the broader economy.
+**PxSwap** is the planned Pixel Journey swap interface. It is not available today. Use Alcor or TacoSwap for current WAX swaps.
 
 ## 💱 Core Experience
 
@@ -26,7 +26,7 @@ PxSwap is a **key utility layer** that supports the main economic activities:
 - **Ecosystem Health**: Providing liquidity on WAX DEXes directly supports the stability and growth of the $PXJ economy.
 - **Future Px Portals**: Will extend efficient swapping and liquidity tools across multiple chains.
 
-**After setting up your wallet, PxSwap becomes an essential daily tool for active users** who want to optimize their participation in staking, crafting, and DeFi yield.
+**PxSwap is not available yet.** Use a live WAX DEX for swaps today.
 
 ## 📈 Role in the Economy
 

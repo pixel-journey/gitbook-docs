@@ -23,12 +23,12 @@ Vaulta has several marketplaces for trading NFTs. Liquidity and features vary ac
 4. Start with a tiny test purchase or listing to confirm everything works.
 5. Review all transaction details carefully before confirming.
 6. Monitor the transaction on explorers.
-7. Revoke approvals regularly after use.
+7. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Pixel Journey Relevance
 While your primary NFT activity and collections remain on WAX (Pixals and related assets), Vaulta can be useful for low-cost experimentation with different NFT mechanics or discovering projects in a more regulated environment. However, keep your main focus and capital on WAX collections and the PXJ economy. Use Vaulta mainly for understanding broader Antelope developments and low-risk experimentation.
 
-As PxMarket matures, it may offer cross-chain features that include Vaulta in the future.
+PxMarket is in development and is not a current marketplace. See https://pixeljourney.xyz for status.
 
 ## Security Tips
 

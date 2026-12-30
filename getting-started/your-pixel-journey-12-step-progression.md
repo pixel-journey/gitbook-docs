@@ -221,7 +221,7 @@ Every step is designed to:
 
 **Builder Bonus:** If you want to go deeper into building, exploring production patterns, or contributing code, check out:
 - **[For Developers Hub](../journey-use-cases/for-developers.md)**
-- **[PxDev Examples Vault](../pxlabs/px-dev-examples/README.md)** (170+ educational code quests inside PxLabs)
+- **[PxDev Examples Vault](../pxlabs/px-dev-examples/README.md)** (public pixel-journey labs; 137 public repositories on 30 Dec 2026)
 - **Developer Guides** across WAX, Solana, and EVM chains
 
 ---

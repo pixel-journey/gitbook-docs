@@ -22,7 +22,7 @@ EOSAuthority is a long-standing and widely used explorer for WAX (and historical
 ## Pixel Journey Relevance
 EOSAuthority has been a reliable tool for many Pixel Journey participants to verify transactions, check resource balances, and monitor on-chain activity related to Pixals and ecosystem interactions. It serves as a solid complement to waxblock.io.
 
-As our own tools (PxWallet, PxMarket, etc.) evolve, we aim to provide seamless built-in analytics, but external explorers like EOSAuthority remain valuable for verification and deeper inspection.
+PxWallet and PxMarket are in development. External explorers such as EOS Authority remain the tools to use for verification and deeper inspection.
 
 ## Security & Best Practices
 

@@ -8,11 +8,13 @@ These are not just tools — they're thoughtfully designed portals that reflect 
 
 ## PxPortals — Your Gateway to the Pixel Journey Universe
 
-A growing collection of focused portals, each optimized for a specific part of the journey:
+These portals are in development. They are not current tools. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
+
+A growing collection of focused portals, each planned for a specific part of the journey:
 
 - **PxLearn** — The ultimate educational hub (this docs site is the foundation; full interactive portal coming soon with visuals, quizzes, progress tracking).
-- **PxWallet** — Smart wallet experiences tailored for Pixel Journey users (passkey-friendly, integrated with our economy).
-- **PxSwap** — Seamless swapping and DeFi interactions within the Pixel ecosystem.
+- **PxWallet** — Planned wallet. Not available today. Use Anchor or My Cloud Wallet.
+- **PxSwap** — Planned swap tools. Not available today. Use Alcor or TacoSwap.
 - **PxMarket** — Our native marketplace experience (coming soon — a true Pixel Journey-first trading hub, complementing AtomicHub).
 - **PxHot** — Trending, discovery, and "what's hot" in the Pixel community and ecosystem.
 - **PxDie** — Fun, game-like experiences and simulations (teaser: think playful on-chain interactions).

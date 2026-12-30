@@ -24,6 +24,6 @@ While your primary focus remains on WAX and Pixel Journey collections, exploring
 ## Getting Started with Creator Tools on Vaulta
 - Start with simpler tools before moving to complex staking or creation mechanics.
 - Always verify current platform status.
-- Combine thoughtfully with PxWallet and other tools for the best experience.
+- Use a live wallet such as Anchor. PxWallet is in development; see https://pixeljourney.xyz for status.
 
 *Educational content only. Always DYOR. Not financial advice.*

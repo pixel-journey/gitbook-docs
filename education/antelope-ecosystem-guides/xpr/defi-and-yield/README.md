@@ -33,13 +33,13 @@ XPR has platforms supporting liquidity provision, farming, and staking with effi
 4. Start with a tiny test position to confirm everything works.
 5. Review all transaction details carefully before confirming.
 6. Monitor your position regularly on explorers and the platform.
-7. Revoke approvals regularly after use.
+7. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 8. Withdraw or rebalance positions thoughtfully when rates change.
 
 ## Pixel Journey Relevance
 XPR can be useful for low-cost swapping, liquidity provision, and yield experimentation. Efficient token movement and DeFi activity on XPR can complement your WAX activities and will become more valuable as PxPortals expands cross-chain capabilities. However, your primary focus and capital should remain on WAX collections, Pixals, and the PXJ economy. Use XPR mainly as a complementary, low-cost testing ground for strategies that can later be applied on WAX or other chains.
 
-As PxSwap and PxStaking mature, they may offer optimized or safer ways to access similar yield opportunities with better integration across chains.
+PxSwap and PxStaking are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Security Tips
 

@@ -73,7 +73,7 @@ This is the kind of architectural foundation that allows a project to thrive acr
 - [Developer Experience & Modularity](developer-experience-and-modularity.md)
 - [Security & Trust Principles](security-and-trust-principles.md)
 
-**Hands-on for Developers**: The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** (inside PxLabs) contains 170+ educational code quests that exemplify the exact patterns, standards, and modularity principles we’re building into Px Packages. It’s the perfect companion resource for anyone wanting to understand or contribute to this foundational layer.
+**Hands-on for Developers**: The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** indexes the public labs. On 30 Dec 2026 the GitHub API reported 137 public repositories in the pixel-journey organization.
 
 ## 🔭 Current Focus & Roadmap Outlook
 

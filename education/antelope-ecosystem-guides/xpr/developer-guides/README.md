@@ -50,7 +50,7 @@ Pixel Journey tools are designed with cross-chain compatibility in mind, and und
 ### 5. Pixel Journey Integration
 
 - When building tools that may interact with Pixel Journey assets or users, follow modern standards for consistency.
-- Consider how your dApp can integrate with PxWallet or future PxPortals for cross-chain experiences.
+- PxWallet is in development. Do not treat it as a wallet users can connect today. See https://pixeljourney.xyz for status.
 - Use efficient, low-cost mechanics that align with XPR's strengths.
 
 ### 6. General Development Recommendations
@@ -184,7 +184,7 @@ const paymentAction = {
     from: session.actor,
     to: receiver,
     quantity: '1.0000 XPR',
-    memo: 'Pixel Journey payment via PxWallet'
+    memo: 'Pixel Journey payment'
   }
 }
 
@@ -206,9 +206,9 @@ console.log('Resources available for efficient operations')
 
 **Best Practice**: Use XPR for high-frequency, low-value operations and testing, while keeping primary holdings and focus on WAX.
 
-### PxWallet & Future PxPortals Integration Patterns
+### Future wallet and PxPortals integration patterns
 
-When building for PxWallet or future PxPortals:
+PxWallet is in development. When building for a future Pixel Journey wallet or PxPortals:
 - Use persistent sessions for seamless multi-chain experiences.
 - Abstract chain-specific logic behind a unified interface.
 - Leverage XPR's efficiency for quick operations and testing.

@@ -26,6 +26,6 @@ While not a core platform for Pixel Journey assets, Uncut represents the diversi
 - Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Recommendation
-Uncut can be interesting for users looking for unique NFT experiences on WAX. For most Pixel Journey trading and collecting, PxMarket (when fully available) and AtomicHub remain the primary recommendations.
+Uncut is not a current tool. For WAX trading and collecting, use AtomicHub or NFTHive. PxMarket is in development; see https://pixeljourney.xyz for status.
 
 *Educational content only. Always DYOR. Not financial advice.*

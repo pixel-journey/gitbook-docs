@@ -52,7 +52,7 @@ Understanding Vaulta development is valuable for grasping the broader evolution 
 ### 5. Pixel Journey Integration
 
 - When building tools that may interact with Pixel Journey users or assets, follow modern standards for consistency and security.
-- Consider how your dApp can integrate with PxWallet or future PxPortals for cross-chain experiences involving Vaulta.
+- PxWallet is in development. Do not treat it as a wallet users can connect today. See https://pixeljourney.xyz for status.
 - Align with Vaulta's focus on security and compliance where relevant.
 
 ### 6. General Development Recommendations
@@ -185,7 +185,7 @@ const transferAction = {
     from: session.actor,
     to: receiver,
     quantity: '1.0000 A',
-    memo: 'Pixel Journey transfer via PxWallet'
+    memo: 'Pixel Journey transfer'
   }
 }
 
@@ -207,9 +207,9 @@ console.log('Resources and permissions available')
 
 **Best Practice**: Prioritize security and compliance patterns. Use Vaulta for understanding regulated environments while keeping primary focus on WAX.
 
-### PxWallet & Future PxPortals Integration Patterns
+### Future wallet and PxPortals integration patterns
 
-When building for PxWallet or future PxPortals:
+PxWallet is in development. When building for a future Pixel Journey wallet or PxPortals:
 - Use persistent sessions for seamless multi-chain experiences.
 - Abstract chain-specific logic behind a unified interface.
 - Emphasize security and compliance where relevant.

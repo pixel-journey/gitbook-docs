@@ -25,7 +25,7 @@ Understanding emerging chains like Wire Network helps build a broader perspectiv
 3. Acquire a very small amount of the native token for testing (start minimal).
 4. Begin with tiny test transactions on any available testnet if possible, then move to mainnet with extreme caution.
 5. Use trusted explorers to monitor all activity and verify transactions.
-6. Revoke any token approvals regularly after use.
+6. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 7. Document your experience, learnings, and any interesting mechanics for future reference.
 8. Keep your primary focus and capital on WAX collections, Pixals, and the PXJ economy.
 

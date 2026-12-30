@@ -32,7 +32,7 @@ XPR Swap is a primary decentralized exchange and swapping platform on XPR Networ
 4. Start with a tiny test swap to confirm everything works.
 5. Review all transaction details (amounts, fees, slippage) before confirming.
 6. Monitor the transaction on explorers.
-7. Revoke approvals regularly after use.
+7. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Security Tips for DEX Usage on XPR
 
@@ -45,7 +45,7 @@ XPR Swap is a primary decentralized exchange and swapping platform on XPR Networ
 ## Pixel Journey Relevance
 XPR DEXes can be useful for efficient token movement and DeFi experimentation at very low cost. This complements your WAX activities and will become more valuable as PxPortals expands cross-chain capabilities. However, your primary focus and capital should remain on WAX collections, Pixals, and the PXJ economy. Use XPR mainly as a complementary, low-cost testing ground for strategies that can later be applied on WAX or other chains.
 
-As PxSwap matures, it may offer optimized routing that includes XPR pools for even better cross-chain experiences.
+PxSwap is in development and is not a current swap tool. See https://pixeljourney.xyz for status.
 
 ## Pro Tips
 

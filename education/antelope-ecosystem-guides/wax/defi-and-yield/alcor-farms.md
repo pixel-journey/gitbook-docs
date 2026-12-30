@@ -33,7 +33,7 @@ Alcor supports many other WAX ecosystem tokens with varying liquidity and reward
 ## Pixel Journey Relevance
 Participating in Alcor farms and liquidity pools can be a way to generate additional yield on tokens while staying within the WAX ecosystem. This complements PxStaking and other Pixel Journey-native yield mechanisms. However, your primary focus should remain on core Pixel Journey activities (collecting, crafting, staking NFTs, etc.).
 
-As PxSwap and PxStaking mature, they may offer optimized or safer ways to access similar yield opportunities with better integration.
+PxSwap and PxStaking are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Best Practices
 

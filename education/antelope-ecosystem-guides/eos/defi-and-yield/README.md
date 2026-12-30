@@ -25,13 +25,13 @@ Vaulta has several platforms supporting token swaps, liquidity provision, and yi
 4. Start with a tiny test position to confirm everything works.
 5. Review all transaction details carefully before confirming.
 6. Monitor your position regularly on explorers and the platform.
-7. Revoke approvals regularly after use.
+7. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 8. Withdraw or rebalance positions thoughtfully when rates or conditions change.
 
 ## Pixel Journey Relevance
 Vaulta can be useful for low-cost swapping, liquidity provision, and yield experimentation within the evolving Antelope ecosystem. Efficient token movement and DeFi activity on Vaulta can complement your WAX activities and will become more valuable as PxPortals expands cross-chain capabilities. However, your primary focus and capital should remain on WAX collections, Pixals, and the PXJ economy. Use Vaulta mainly for understanding broader Antelope developments and low-risk experimentation.
 
-As PxSwap and PxStaking mature, they may offer optimized or safer ways to access similar yield opportunities with better integration across chains.
+PxSwap and PxStaking are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Security Tips
 

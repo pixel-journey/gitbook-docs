@@ -23,7 +23,7 @@ XPR has platforms supporting liquidity provision, farming, and staking with effi
 ## Pixel Journey Relevance
 Participating in XPR farms and liquidity pools can be a way to generate additional yield on tokens while staying within the Antelope ecosystem. This complements PxStaking and other Pixel Journey-native yield mechanisms. However, your primary focus should remain on core Pixel Journey staking and activities.
 
-As PxSwap and PxStaking mature, they may offer optimized or safer ways to access similar yield opportunities with better integration.
+PxSwap and PxStaking are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Best Practices
 

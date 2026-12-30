@@ -57,7 +57,7 @@ This section covers emerging or newer Antelope-based blockchains that are gainin
 3. Acquire a very small amount of the native token for testing.
 4. Start with tiny test transactions to understand fees, speed, and UX.
 5. Use trusted explorers to verify all activity.
-6. Revoke any approvals regularly.
+6. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 7. Keep detailed notes on your experience for future reference.
 8. Keep your primary focus and capital on WAX and Pixel Journey.
 
@@ -76,7 +76,7 @@ As PxPackages and PxPortals mature, support for additional Antelope chains (incl
 - [ ] Acquire a small amount of the native token for testing
 - [ ] Start with tiny test transactions on testnet if available
 - [ ] Use trusted explorers to verify all activity
-- [ ] Revoke approvals regularly
+- [ ] Read every signed action. There is no ERC-20 allowance to revoke later.
 - [ ] Keep primary focus and capital on WAX and Pixel Journey
 - [ ] Document your learnings for future reference
 

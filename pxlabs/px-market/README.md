@@ -1,10 +1,10 @@
 # 🛒 PxMarket: NFT, Resource & Collectible Marketplace
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxMarket is in advanced development. Core NFT listing/bidding, resource trading (especially RAM), and integration with crafting/ingredient flows are functional. Polish on bulk actions, advanced filters, mobile experience, and deeper PxWallet/PxStaking synchronization is ongoing.  
+> PxMarket is in development. It is not a marketplace you can trade on today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status. Use AtomicHub or NFTHive for current WAX NFT trading.  
 > **Feedback on trading UX, search/filter quality, and mobile flows is very welcome** on Discord.
 
-**PxMarket** is the official decentralized marketplace for trading Pixal NFTs, crafted collectibles, ingredients, and ecosystem resources (especially RAM) within the Pixel Journey economy on WAX.
+**PxMarket** is the planned Pixel Journey marketplace for Pixal NFTs, crafted collectibles, ingredients, and ecosystem resources. It is not available today.
 
 ## 🛍️ Core Experience
 
