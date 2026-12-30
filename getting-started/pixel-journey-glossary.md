@@ -84,8 +84,8 @@ An application that runs on the blockchain (like our staking portal, leaderboard
 
 ## Community & Progression
 
-### Discord / Pixel Guild
-Our main community hub. This is where announcements, trading, support, lore discussions, and real friendships happen. Join early!
+### Discord
+Our main community hub for this shared journey. This is where announcements, trading, support, lore discussions, and real friendships happen. Join early!
 
 → Join here: [Pixel Journey Discord](https://discord.gg/WQ59KEBSMp)
 
