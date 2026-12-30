@@ -58,3 +58,11 @@ As PxPortals matures, native or optimized bridging experiences may become availa
 - Stay updated via trusted Pixel Journey channels and official bridge announcements.
 
 *Educational content only. Bridging involves real risks. Always DYOR thoroughly and start extremely small. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-alcor-bridge-memo-and-credit-rules](https://github.com/pixel-journey/px-alcor-bridge-memo-and-credit-rules) — Learning demo. Alcor Bridge memo shape and credit rules. Pure TypeScript. Not a live bridge client.
+
+More public labs are listed on [Open-source examples](../../../../developers/open-source-examples.md).

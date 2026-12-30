@@ -81,3 +81,13 @@ PxWallet is in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for
 - [Start here](../../../getting-started/new-here-start-your-pixel-journey.md)
 - [Anchor on WAX](../../../education/antelope-ecosystem-guides/wax/wallets/anchor.md)
 - [WAX security tips](../../../education/antelope-ecosystem-guides/wax/security-tips/README.md)
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-social-recovery-and-key-backup-tools](https://github.com/pixel-journey/wax-social-recovery-and-key-backup-tools) — Learning demo. Social recovery is a threshold, not a shared seed. Threshold 1 is not recovery.
+- [wax-safe-key-rotation-assistant](https://github.com/pixel-journey/wax-safe-key-rotation-assistant) — Learning demo. Add the new key, verify, then drop the old key. Does not broadcast updateauth.
+- [wax-offline-transaction-queue](https://github.com/pixel-journey/wax-offline-transaction-queue) — Learning demo. Client-side FIFO of action drafts. Plan offline, confirm later. The queue does not broadcast.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

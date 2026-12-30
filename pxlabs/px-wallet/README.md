@@ -47,3 +47,13 @@ Security is not an afterthought — it is a core design principle:
 **We are actively collecting feedback** on security flows, portfolio visualization, and which features matter most to different types of users. Join the Discord to participate in testing.
 
 *Educational overview. All features subject to final security audits and iteration. DYOR. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-wharfkit-session-keys-and-linked-permissions](https://github.com/pixel-journey/wax-wharfkit-session-keys-and-linked-permissions) — Learning demo. Limited dApp session keys as a custom permission plus linkauth. WharfKit is used for install. Unsigned until a wallet confirms.
+- [wax-social-recovery-and-key-backup-tools](https://github.com/pixel-journey/wax-social-recovery-and-key-backup-tools) — Learning demo. Social recovery is a threshold, not a shared seed. Threshold 1 is not recovery.
+- [px-antelope-mpc-threshold-vault](https://github.com/pixel-journey/px-antelope-mpc-threshold-vault) — Unaudited learning demo. Agent permissions, caps, and a simulate step. No threshold signing and no broadcast. Mainnet push stays off in the README.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

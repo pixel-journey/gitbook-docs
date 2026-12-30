@@ -31,3 +31,12 @@ Chain state wins. The local queue is a reminder. If the reminder and the chain d
 ## What is not published
 
 There is no shared Workbox config and no IndexedDB schema published as `@pxjourney/offline`. Portals may cache their own shells. Do not import a package name this organization has not published.
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-offline-transaction-queue](https://github.com/pixel-journey/wax-offline-transaction-queue) — Learning demo. Client-side FIFO of action drafts. Plan offline, confirm later. The queue does not broadcast.
+- [wax-public-endpoint-failover](https://github.com/pixel-journey/wax-public-endpoint-failover) — Learning demo. Walk at most five https origins and stop at the first marked up. Requests are not sent.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

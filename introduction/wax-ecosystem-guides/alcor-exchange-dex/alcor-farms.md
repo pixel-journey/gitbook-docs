@@ -85,3 +85,14 @@ PxSwap and PxStaking are in development and are not current tools. See https://p
 Alcor farms can be a useful part of a diversified WAX DeFi strategy. However, they should be approached with caution and used as a complement to (not a replacement for) core Pixel Journey staking and activities. Always prioritize safety and understanding over chasing high yields.
 
 *Educational content only. DeFi involves significant risk. Always DYOR. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-lp-impermanent-loss-heat-map](https://github.com/pixel-journey/wax-lp-impermanent-loss-heat-map) — Learning demo. Full-range impermanent loss in basis points. Not a live heat map.
+- [wax-lp-fee-lifecycle-auditor](https://github.com/pixel-journey/wax-lp-fee-lifecycle-auditor) — Learning demo. Labels the move after a collect as compound, extract, or idle. Does not read a pool.
+- [wax-alcor-v2-range-efficiency-backtester](https://github.com/pixel-journey/wax-alcor-v2-range-efficiency-backtester) — Learning demo. Truncating product of principal, fee rate, and time in range. Not a live Alcor backtest.
+- [wax-concentrated-liquidity-roi-matrix](https://github.com/pixel-journey/wax-concentrated-liquidity-roi-matrix) — Learning demo. Caller-supplied fees minus full-range impermanent loss. Not concentrated liquidity and not a forecast.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

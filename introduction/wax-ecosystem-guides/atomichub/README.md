@@ -38,7 +38,11 @@ The old [$WOMBAT rewards](usdwombat-rewards.md) page is historical.
 
 ## Examples in our GitHub
 
-These repositories are public. Most are educational labs, not production services.
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
 
-- [wax-atomicassets-v2-action-previews](https://github.com/pixel-journey/wax-atomicassets-v2-action-previews) — Pure previews of AtomicAssets v2 actions. Not compiled and not broadcast.
-- [px-aa-mutable-deserialize-core](https://github.com/pixel-journey/px-aa-mutable-deserialize-core) — Educational AtomicAssets attribute-map codec. Not a chain call.
+- [wax-atomic-markets-and-trading-interface](https://github.com/pixel-journey/wax-atomic-markets-and-trading-interface) — Learning demo. Filters fixture sale rows and writes unsigned list, buy, and cancel actions. Nothing is sent.
+- [wax-atomicassets-v2-action-previews](https://github.com/pixel-journey/wax-atomicassets-v2-action-previews) — Learning demo. Shape and permission rules for AtomicAssets v2 actions. Not compiled and not broadcast.
+- [wax-real-time-royalty-accrual-pie](https://github.com/pixel-journey/wax-real-time-royalty-accrual-pie) — Learning demo. Royalty basis points truncated toward zero. Not a live payout.
+- [wax-atomic-collection-config-visualizer](https://github.com/pixel-journey/wax-atomic-collection-config-visualizer) — Learning demo. Collection fee, auth lists, and notify lists. Lists longer than 24 are refused. Actions are unsigned.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

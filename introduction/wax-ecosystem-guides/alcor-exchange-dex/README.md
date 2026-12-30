@@ -60,8 +60,12 @@ PxSwap and PxWallet are unreleased. Compare quotes with [TacoSwap](../../../educ
 
 ## Examples in our GitHub
 
-These repositories are public. Most are educational labs, not production services.
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
 
-- [alcor-ui](https://github.com/pixel-journey/alcor-ui) — Public Alcor Exchange interface repository.
-- [px-alcor-bridge-memo-and-credit-rules](https://github.com/pixel-journey/px-alcor-bridge-memo-and-credit-rules) — Educational Alcor Bridge memo and credit rules. Not a live bridge client.
-- [wax-alcor-pool-migration-tracker](https://github.com/pixel-journey/wax-alcor-pool-migration-tracker) — Educational moved-share calculation. Does not read a live Alcor pool.
+- [alcor-ui](https://github.com/pixel-journey/alcor-ui) — Public fork of alcorexchange/alcor-ui. The README is Alcor's own exchange README and still lists EOS, WAX, Telos, and Proton. Last push on this fork was 2 Apr 2025. Not a Pixel Journey product.
+- [px-alcor-bridge-memo-and-credit-rules](https://github.com/pixel-journey/px-alcor-bridge-memo-and-credit-rules) — Learning demo. Alcor Bridge memo shape and credit rules. Pure TypeScript. Not a live bridge client.
+- [wax-alcor-orderbook-depth-radar](https://github.com/pixel-journey/wax-alcor-orderbook-depth-radar) — Learning demo. Splits a fixture book around a mid. Not an Alcor depth snapshot. A mid is not a fill.
+- [wax-alcor-pool-migration-tracker](https://github.com/pixel-journey/wax-alcor-pool-migration-tracker) — Learning demo. Moved-share math in basis points. Does not read an Alcor pool.
+- [wax-automated-slippage-tolerance-optimizer](https://github.com/pixel-journey/wax-automated-slippage-tolerance-optimizer) — Learning demo. Walks asks you already have. Not an Alcor quote and not a swap.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

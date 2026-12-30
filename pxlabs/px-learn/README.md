@@ -24,3 +24,13 @@ How to use a lab in a workshop or a course you already teach: [FOR-UNIVERSITY-IN
 **Feedback is welcome** on which topics are missing or unclear.
 
 *Educational content. A multiplier, an airdrop, or a role unlock on this page is design intent until a transaction you can read performs it.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-on-chain-learning-path-visualizer](https://github.com/pixel-journey/wax-on-chain-learning-path-visualizer) — Learning demo. Lessons are done, ready, or locked from lists you pass. Nothing is stored.
+- [wax-on-chain-education-credential-issuer](https://github.com/pixel-journey/wax-on-chain-education-credential-issuer) — Learning demo. Credit a course only after the required lesson is in the completed list. Nothing is minted.
+- [wax-on-chain-quest-log](https://github.com/pixel-journey/wax-on-chain-quest-log) — Learning demo. A quest id is appended once. No quest contract is called.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

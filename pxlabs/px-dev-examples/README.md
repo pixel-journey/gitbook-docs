@@ -82,3 +82,14 @@ Hyperion is a history read. It is not the account. An agent may prepare an actio
 4. Teachers and researchers: [who these repos are for](https://github.com/pixel-journey/pixel-journey-standards/blob/main/standards/educational-blueprints/WHO-THESE-REPOS-ARE-FOR.md). Pixel Journey is not a school and is not affiliated with one.
 
 *Educational labs. A README that says "not a chain write" means it.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Standards codex: entropy levels, dependency denylist, and claim rules. A handbook, not a deployed service.
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Build patterns, scaffolds, and AI collaboration templates. The README calls projects production-ready; treat that as a goal, not an audit.
+- [px-invariant-kit](https://github.com/pixel-journey/px-invariant-kit) — Learning demo. Shared Antelope gates and composition flows. npm test. Not wasm. Auth checks are string equality, not a live permission.
+- [discussions](https://github.com/pixel-journey/discussions) — Written map of Pixel Journey lab discussion topics. The README says it is not a milestone tracker.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

@@ -21,3 +21,13 @@ Values defined for each Attribute of the template are immutable after signing th
 
 
 After selecting the appropriate name, image, the max supply and filling out other template specific attributes, the template is created with a TX. And it's now ready to get minted.
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+- [px-blend-schema-wildcard-recipes](https://github.com/pixel-journey/px-blend-schema-wildcard-recipes) — Learning demo. Exact blend slots match before schema wildcards (template_id -1). No mint or burn.
+- [wax-progressive-nft-metadata-hydration-grid](https://github.com/pixel-journey/wax-progressive-nft-metadata-hydration-grid) — Learning demo. Required metadata keys that are absent or blank. Whitespace counts as missing. Nothing is fetched.
+
+More public labs are listed on [Open-source examples](../../../../../developers/open-source-examples.md).

@@ -83,10 +83,13 @@ const resultTx = await session.transact({
 
 ## Examples in our GitHub
 
-These repositories are public. Most are educational labs, not production services.
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
 
-- [px-antelope-contract-template](https://github.com/pixel-journey/px-antelope-contract-template) — Educational Antelope contract scaffold. C++ is uncompiled and not deployed.
-- [px-ci-cdt-deterministic-compiler](https://github.com/pixel-journey/px-ci-cdt-deterministic-compiler) — Educational CDT workflow notes. Not a verified wasm and not the production compiler.
-- [px-antelope-mpc-threshold-vault](https://github.com/pixel-journey/px-antelope-mpc-threshold-vault) — Educational Antelope MPC course. WharfKit 4.0.2 recovers the vectors. No broadcast.
-- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Public engineering standards, including CI and claim rules.
-- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Public repository templates and scaffolds.
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Standards codex: entropy levels, dependency denylist, and claim rules. A handbook, not a deployed service.
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Build patterns, scaffolds, and AI collaboration templates. The README calls projects production-ready; treat that as a goal, not an audit.
+- [px-antelope-contract-template](https://github.com/pixel-journey/px-antelope-contract-template) — Learning demo. Contract scaffold with TypeScript invariants. The README says nothing in the repo is deployed. The title mentions production mirrors; the C++ is not a deployed contract.
+- [px-ci-cdt-deterministic-compiler](https://github.com/pixel-journey/px-ci-cdt-deterministic-compiler) — Learning demo, not the production compiler. The verification log records matching ping.wasm and ping.abi hashes from digest-pinned CDT compiles. It does not deploy.
+- [px-invariant-kit](https://github.com/pixel-journey/px-invariant-kit) — Learning demo. Shared Antelope gates and composition flows. npm test. Not wasm. Auth checks are string equality, not a live permission.
+- [wax-wharfkit-session-keys-and-linked-permissions](https://github.com/pixel-journey/wax-wharfkit-session-keys-and-linked-permissions) — Learning demo. Limited dApp session keys as a custom permission plus linkauth. WharfKit is used for install. Unsigned until a wallet confirms.
+
+More public labs are listed on [Open-source examples](../../../../developers/open-source-examples.md).

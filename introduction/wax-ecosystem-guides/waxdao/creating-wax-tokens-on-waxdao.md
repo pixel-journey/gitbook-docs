@@ -53,3 +53,15 @@ If you run into problems along the way reach out to WaxDAO directly via their te
 {% embed url="https://t.me/HoodPunks" %}
 [https://t.me/HoodPunks](https://t.me/HoodPunks)
 {% endembed %}
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-token-balance-ledger](https://github.com/pixel-journey/px-token-balance-ledger) — Learning demo. eosio.token-style open, issue, transfer, retire, and close. PXJ is taught at precision 8. No wasm.
+- [px-token-transfer-tax-burn-treasury](https://github.com/pixel-journey/px-token-transfer-tax-burn-treasury) — Learning demo. Transfer tax split into burn and treasury so the legs still equal the gross amount. No wasm.
+- [px-token-pausable-emergency-guard](https://github.com/pixel-journey/px-token-pausable-emergency-guard) — Learning demo. Pause transfers; admin or a stored recovery name can unpause. The recovery name is not a live multisig.
+- [px-treasury-linear-cliff-vesting](https://github.com/pixel-journey/px-treasury-linear-cliff-vesting) — Learning demo. Cliff, then linear unlock. A helper claim still pays the beneficiary. Not deployed.
+- [px-treasury-incoming-fee-splitter](https://github.com/pixel-journey/px-treasury-incoming-fee-splitter) — Learning demo. Fee legs must sum to 10000 bps. Remainder stays on the last leg. Not deployed.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

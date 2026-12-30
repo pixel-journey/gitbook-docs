@@ -41,3 +41,13 @@ For Categories we have:
 Similarly as for Templates, when inspecting the whole category you you will also find the NFTs of the category, the templates of the category, and an ordered list of holders of NFTs from it.
 
 ### Continue reading to learn more about Collection Pages on AH:
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-aa-mutable-deserialize-core](https://github.com/pixel-journey/px-aa-mutable-deserialize-core) — Learning demo. AtomicAssets mutable byte layout: field ids, skipped keys, and the empty-vector byte. Not a chain call.
+- [px-aa-mutable-safe-partial-updater](https://github.com/pixel-journey/px-aa-mutable-safe-partial-updater) — Learning demo. setassetdata replaces the whole mutable map, so a one-key update must copy the previous map. Not a chain write.
+- [wax-progressive-nft-metadata-hydration-grid](https://github.com/pixel-journey/wax-progressive-nft-metadata-hydration-grid) — Learning demo. Required metadata keys that are absent or blank. Whitespace counts as missing. Nothing is fetched.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

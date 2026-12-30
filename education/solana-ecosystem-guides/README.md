@@ -42,3 +42,13 @@ Keep your primary focus and capital on WAX collections, Pixals, and the PXJ econ
 5. Apply the same rigorous security habits used on WAX and other Antelope chains.
 
 *Educational content only. Always DYOR. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-rng-crosschain-solana-pyth](https://github.com/pixel-journey/px-rng-crosschain-solana-pyth) — Learning demo. Unsent Pyth Entropy and Switchboard request bodies. Not a live Solana client.
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Standards codex: entropy levels, dependency denylist, and claim rules. A handbook, not a deployed service.
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Build patterns, scaffolds, and AI collaboration templates. The README calls projects production-ready; treat that as a goal, not an audit.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

@@ -28,3 +28,11 @@ Older Medium post: [Bridging Worlds](https://medium.com/wax-io/bridging-worlds-i
 <figure><img src="../../../.gitbook/assets/image (64).png" alt="Cloud Wallet Bridge homepage showing destination chains"><figcaption><p>Older bridge homepage. Confirm the live chain list on bridge.mycloudwallet.com.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/image (65).png" alt="Cloud Wallet Bridge token, NFT, and collection sections"><figcaption><p>Bridge sections for tokens, NFTs, and collection setup.</p></figcaption></figure>
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-alcor-bridge-memo-and-credit-rules](https://github.com/pixel-journey/px-alcor-bridge-memo-and-credit-rules) — Learning demo. Alcor Bridge memo shape and credit rules. Pure TypeScript. Not a live bridge client.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

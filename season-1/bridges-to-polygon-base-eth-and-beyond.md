@@ -48,3 +48,13 @@ Bridging is a beautiful extension of our flexible, milestone-driven journey. It 
 Check current bridge docs before you move an asset. Snapshot airdrops can be missed while a Pixal is bridged or custodially staked.
 
 *Part of our mission to make every individual section Px Perfect, meaningful, and maximally helpful.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-alcor-bridge-memo-and-credit-rules](https://github.com/pixel-journey/px-alcor-bridge-memo-and-credit-rules) — Learning demo. Alcor Bridge memo shape and credit rules. Pure TypeScript. Not a live bridge client.
+- [px-rng-crosschain-evm-vrf-bridge](https://github.com/pixel-journey/px-rng-crosschain-evm-vrf-bridge) — Learning demo. Unsent orng.wax versus Chainlink VRF request plan. Not a bridge.
+- [px-rng-crosschain-solana-pyth](https://github.com/pixel-journey/px-rng-crosschain-solana-pyth) — Learning demo. Unsent Pyth Entropy and Switchboard request bodies. Not a live Solana client.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

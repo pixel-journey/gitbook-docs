@@ -60,3 +60,13 @@ PxStaking is designed to reward active, meaningful participation in the ecosyste
 **We’re actively seeking feedback** on staking flows, crafting UX, farm visibility, and which features would help users optimize their participation most effectively. Join Discord for testing and input.
 
 *Educational content. Mechanics subject to final audits and iteration. DYOR. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-stake-nft-custodial-masterchef](https://github.com/pixel-journey/px-stake-nft-custodial-masterchef) — Learning demo. MasterChef acc-per-share accounting for custodial NFT stake. No wasm. Not deployed.
+- [px-stake-nft-noncustodial-scanner](https://github.com/pixel-journey/px-stake-nft-noncustodial-scanner) — Learning demo. Stake pointer without moving the NFT. Claim only if the chain owner still matches. No AtomicAssets RPC.
+- [px-stake-ft-single-sided-vault](https://github.com/pixel-journey/px-stake-ft-single-sided-vault) — Learning demo. Single-sided vault share math. First-depositor donation is shown and not fully defended. No wasm.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

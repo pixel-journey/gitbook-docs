@@ -238,3 +238,13 @@ Batch transactions improve UX and support reliable, auditable flows.
 Vaulta provides important lessons in secure, institutional-grade blockchain development. As we expand PxPackages and PxPortals, understanding Vaulta helps us design safer, more robust cross-chain experiences that may one day include regulated environments.
 
 *Educational content only. Development involves real risks and responsibilities. Always DYOR and follow security best practices. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-antelope-contract-template](https://github.com/pixel-journey/px-antelope-contract-template) — Learning demo. Contract scaffold with TypeScript invariants. The README says nothing in the repo is deployed. The title mentions production mirrors; the C++ is not a deployed contract.
+- [px-invariant-kit](https://github.com/pixel-journey/px-invariant-kit) — Learning demo. Shared Antelope gates and composition flows. npm test. Not wasm. Auth checks are string equality, not a live permission.
+- [px-token-balance-ledger](https://github.com/pixel-journey/px-token-balance-ledger) — Learning demo. eosio.token-style open, issue, transfer, retire, and close. PXJ is taught at precision 8. No wasm.
+
+More public labs are listed on [Open-source examples](../../../../developers/open-source-examples.md).

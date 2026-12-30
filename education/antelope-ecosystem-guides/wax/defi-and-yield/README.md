@@ -72,3 +72,14 @@ Mastering DeFi on WAX builds skills that transfer well to other chains as PxPort
 - Stay updated via trusted Pixel Journey channels for any new recommended farms or changes in the DeFi landscape.
 
 *Educational content only. DeFi involves significant risk. Always DYOR. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-lp-impermanent-loss-heat-map](https://github.com/pixel-journey/wax-lp-impermanent-loss-heat-map) — Learning demo. Full-range impermanent loss in basis points. Not a live heat map.
+- [wax-impermanent-loss-insurance-pool-tracker](https://github.com/pixel-journey/wax-impermanent-loss-insurance-pool-tracker) — Learning demo. Full-range hold-versus-pool sketch plus a paper policy. Not Alcor and not financial advice.
+- [wax-defi-protocol-health-dashboard](https://github.com/pixel-journey/wax-defi-protocol-health-dashboard) — Learning demo. Labels from TVL, volume, and LP count you pass. No pool is read.
+- [wax-yield-farming-opportunity-aggregator](https://github.com/pixel-journey/wax-yield-farming-opportunity-aggregator) — Learning demo. Compares two typed rates. The README says the numbers are not yields.
+
+More public labs are listed on [Open-source examples](../../../../developers/open-source-examples.md).

@@ -65,3 +65,13 @@ Stake your Pixel Ingredients on our WaxDAO Farm here:
 {% embed url="https://waxdao.io/v2/farm/pixeljourney" %}
 [https://waxdao.io/v2/farm/pixeljourney](https://waxdao.io/v2/farm/pixeljourney)
 {% endembed %}
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-stake-nft-noncustodial-scanner](https://github.com/pixel-journey/px-stake-nft-noncustodial-scanner) — Learning demo. Stake pointer without moving the NFT. Claim only if the chain owner still matches. No AtomicAssets RPC.
+- [px-stake-nft-custodial-masterchef](https://github.com/pixel-journey/px-stake-nft-custodial-masterchef) — Learning demo. MasterChef acc-per-share accounting for custodial NFT stake. No wasm. Not deployed.
+- [wax-drops-and-pack-opening-experience](https://github.com/pixel-journey/wax-drops-and-pack-opening-experience) — Learning demo. Drop and pack-open notes, including that a transfer is not a reveal. Not a live drop site.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).
