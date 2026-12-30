@@ -110,7 +110,7 @@ Coming from WAX, there are some similarities worth noting:
 |---|---|---|
 | **Speed** | Fast (~0.5 sec blocks) | Very fast (< 0.5 sec finality) |
 | **Fees** | Resources (CPU/NET/RAM staking) | Near-zero SOL fees |
-| **NFT ecosystems** | AtomicHub, NeftyBlocks, NFTHive | Magic Eden, Tensor |
+| **NFT ecosystems** | AtomicHub, NFTHive | Magic Eden, Tensor |
 | **DeFi** | Alcor, TacoSwap | Jupiter, Raydium, Orca |
 | **Wallet** | Account name (e.g. `pixeljourney`) | Base58 address |
 | **Marketcap / Ecosystem size** | Smaller, niche-focused | Much larger, broad |

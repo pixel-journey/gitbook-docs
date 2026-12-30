@@ -32,7 +32,7 @@ These platforms are in development. They are not current tools. Check [pixeljour
 | **PxTD**             | Tower Defense Mini-Game          | In development                        | Planned mini-game                 | Economy, progression            |
 | **PxSim**            | Idle and roguelike 13-color tycoon | In development                     | Virtual PXT, entered with PXJ     | `sim.pxj`                       |
 | **PxHive**           | Idle and roguelike beehive simulator | In development                   | Flagship game                     | `hive.pxj`                      |
-| **PxDie**            | Dice & Chance Mini-Game          | In development                        | Planned mini-game                 | Economy, events                 |
+| **PxDie**            | Dice & Chance Mini-Game          | In development                        | Planned mini-game                 | `dice.pxj`                      |
 
 ## 📋 Recommended Exploration Order
 

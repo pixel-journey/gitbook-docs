@@ -1,5 +1,5 @@
 {% hint style="info" %}
-**Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for NeftyBlocks, WAX DAO, NFTHive, PFPWizard, and F12Key.
+**Status (checked 30 Dec 2026):** NFTHive is active. See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for NeftyBlocks, WAX DAO, PFPWizard, and F12Key.
 {% endhint %}
 
 # 🛠️ Creator Tools on WAX

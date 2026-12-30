@@ -40,11 +40,13 @@ Pixel Ingredient Packs are the next step toward Pixel Collectibles. They bind th
 
 Each pack contains 10 Primary colored Pixel Ingredients (randomly red, blue, or yellow). These can later be combined/blended with $PXJ into secondary colors (green, purple, orange). Specific combinations of colored ingredients will be required for future crafts, upgrades, and special blends.
 
-Initially, Pixel Ingredient Packs are obtained exclusively via Pixal PFP recycling. Older notes say more packs are added after a recycle milestone, but the docs say about 2,000 recycled and another source says about 1,000. Confirm the current cadence before relying on either number. Eventually, up to 20,000 packs will be available through $PXJ in future phases.
+Pixel Ingredient Packs are obtained by recycling Pixal PFPs.
 
 ### PXJ recycling cost
 
-On 30 Dec 2026, on-chain blend `37700` costs **12,000 PXJ**. Its description announces a 50% rise to **18,000 PXJ** as the next step. The older linear schedule that added 2,000 PXJ every 500 recycles is outdated and is not the current cost.
+Each Pixal recycled into a Pixel Ingredient Pack costs PXJ plus the burned Pixal. The PXJ price rises every 500 Pixals burned.
+
+On 30 Dec 2026, AtomicAssets reported **2,515** burned Pixals. Blend `37700` cost **12,000 PXJ**. The blend description says the next step is **18,000 PXJ**, a 50% rise. The next 500-burn mark after 2,515 is 3,000. The older linear schedule that added 2,000 PXJ every 500 recycles is outdated and is not the current cost.
 
 {% hint style="danger" %}
 **Warning: Recycling is a permanent burn and cannot be undone!**

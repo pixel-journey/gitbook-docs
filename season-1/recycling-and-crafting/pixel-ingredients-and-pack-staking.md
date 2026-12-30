@@ -7,7 +7,7 @@ description: >-
 # 🧪 Pixel Ingredients & Pack Staking
 
 {% hint style="warning" %}
-**Status (checked 30 Dec 2026):** waxdao.io returned HTTP 403. NeftyBlocks did not serve a usable page. NFTHive was up. Farm and blend contracts can still run when a website is down. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and [How to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md) before staking or blending. Rates below are historical docs figures, not a live quote.
+**Status (checked 30 Dec 2026):** waxdao.io returned HTTP 403. NeftyBlocks did not serve a usable page. NFTHive is active. Farm and blend contracts can still run when a website is down. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and [How to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md) before staking or blending. Rates below are historical docs figures, not a live quote.
 {% endhint %}
 
 

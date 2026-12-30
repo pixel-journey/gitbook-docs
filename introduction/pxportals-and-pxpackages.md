@@ -17,7 +17,7 @@ A growing collection of focused portals, each planned for a specific part of the
 - **PxSwap** — Planned swap tools. Not available today. Use Alcor or TacoSwap.
 - **PxMarket** — Planned marketplace. Not available today. Use AtomicHub or NFTHive.
 - **PxHot** — Planned community voting and discovery portal. In development.
-- **PxDie** — Planned game-like experiences. In development.
+- **PxDie** — Planned dice game. Named contract account `dice.pxj`. In development.
 - **PxSim** — Planned simulation tools. In development.
 - **PxTD** — Planned tower-defence concept. In development.
 - **PxTools** — Planned collection of smaller utilities. In development.
