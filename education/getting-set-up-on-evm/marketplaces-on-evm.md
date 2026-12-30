@@ -6,7 +6,7 @@ description: >-
 
 # NFT Marketplaces on EVM
 
-EVM chains host the largest NFT ecosystems in Web3. Unlike WAX — where AtomicHub, NeftyBlocks, and NFTHive are the dominant platforms — the EVM landscape has several major marketplaces, each with a different focus and chain presence.
+EVM chains host the largest NFT ecosystems in Web3. Unlike WAX — where AtomicHub and NFTHive are the current marketplaces — the EVM landscape has several major marketplaces, each with a different focus and chain presence.
 
 This page covers the platforms most relevant to Pixel Journey users.
 

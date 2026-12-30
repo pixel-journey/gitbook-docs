@@ -3,7 +3,7 @@
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
 > PxDie is in early-to-mid development. Core dice mechanics, chance systems, reward structures, and economic integration are being designed and prototyped. Many elements are still evolving.
 
-**PxDie** is a planned chance-based mini-game. It is not a live game, and this page is not a randomness implementation.
+**PxDie** is a planned chance-based mini-game. The named contract account is `dice.pxj`. On 30 Dec 2026 that account existed on WAX and had no contract code deployed. This page is not a randomness implementation.
 
 If a mode pays from a pool, the seed is value-bearing. On WAX that is `orng.wax`: request randomness, then take the notify. A transaction id plus a block header is only a social seed. The sender can retry before inclusion. Do not use it to pick a paid outcome. `orng.wax` is a WAX contract. It is not on every Antelope chain.
 

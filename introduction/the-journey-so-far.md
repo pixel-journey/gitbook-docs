@@ -46,7 +46,7 @@ The docs record that the first Pixal WaxDAO farm started on **18 March 2024** at
 
 `$WPIXAL` is documented as launching in **March 2025** as an R-WAX wrap of Pixals. The WPIXAL docs page first appears in this repository on **16 July 2025**. `$KING` of Pixals is documented as created on **12 December**, bonding to Alcor on **7 January 2025**. The KING page first appears here on **19 January 2025**. Market-cap figures on that page are project notes from launch week; they are not re-checked here. ([WPIXAL](../season-1/usdwpixal-via-r-wax.md), [KING](../season-1/usdking-of-pixals.md))
 
-Season 1 also used third-party WAX tools: Alcor and TacoSwap for swaps and farms, Pepperstake for single-token PXJ staking, NFTHive and AtomicHub for NFTs, and WaxDAO for NFT farms and blends. Several of those front ends later closed, moved, or changed hands. The current picture is on the [ecosystem status](../ecosystem-status/ecosystem-status.md) pages.
+Season 1 also used third-party WAX tools: Alcor and TacoSwap for swaps and farms, Pepperstake for single-token PXJ staking, NFTHive and AtomicHub for NFTs, and WaxDAO for NFT farms and blends. NFTHive and AtomicHub were still active marketplaces on 30 Dec 2026. The WaxDAO website returned HTTP 403 that day. The current picture is on the [ecosystem status](../ecosystem-status/ecosystem-status.md) pages.
 
 ## Community
 

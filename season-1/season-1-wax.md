@@ -29,7 +29,7 @@ Season 1 pages in this section describe the mechanics: PXJ, Pixals, recycling, s
 
 The August 2024 docs record a 10,000 mint drop at 35 WAX, with about 323 traits across 10 trait groups. Up to 80% of Pixals were designed to be recycled into PixelPacks. On 30 December 2026, AtomicAssets reported 2,515 burned Pixals and 7,485 remaining.
 
-Recycling is permanent. Check [Recycling and crafting](recycling-and-crafting/README.md) and the current marketplace or contract path before you burn anything.
+Recycling is permanent. Each recycled Pixal costs PXJ plus the burned Pixal, and the PXJ price rises every 500 Pixals burned. On 30 Dec 2026 the burn count was 2,515, blend `37700` cost 12,000 PXJ, and the next step on chain was 18,000 PXJ. Check [Recycling and crafting](recycling-and-crafting/README.md) and the current marketplace or contract path before you burn anything.
 
 ## PXJ
 

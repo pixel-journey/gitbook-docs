@@ -6,7 +6,7 @@ description: >-
 
 # NFT Marketplaces on Solana
 
-The Solana NFT ecosystem is large, fast-moving, and competitive. Unlike WAX — where AtomicHub, NeftyBlocks, and NFTHive are the clear leaders — Solana has two primary marketplaces (Magic Eden and Tensor) and a broader ecosystem of tools for power users and traders.
+The Solana NFT ecosystem is large, fast-moving, and competitive. Unlike WAX — where AtomicHub and NFTHive are the current marketplaces — Solana has two primary marketplaces (Magic Eden and Tensor) and a broader ecosystem of tools for power users and traders.
 
 ---
 
