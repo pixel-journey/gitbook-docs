@@ -8,6 +8,8 @@ description: The goals, visions and first plans for the paths to come
 
 The project started on WAX in 2023. Pixal PFPs were minted in spring 2024. Work has continued from there onto other chains the team actually ships on. This page does not maintain a census of days, NFTs, or fees.
 
+The dated history, including what is still in development, is on [The journey so far](the-journey-so-far.md) and [What's ahead](whats-ahead.md).
+
 ## Why WAX was the start
 
 WAX has account names, AtomicAssets, public marketplaces, and a resource model instead of an Ethereum-style gas field. CPU and NET refill or can be rented with PowerUp. RAM is bought and does not refill. The details, including the planning ranges and the stats this guide will not invent, are in [WAX 101](https://docs.pixeljourney.xyz/education/getting-set-up-on-wax/wax-101).

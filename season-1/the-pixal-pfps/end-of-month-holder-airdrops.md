@@ -22,7 +22,7 @@ Currently you can get a look at the current status of the reward pools at:
 These NFT-reward-pools will also be utilized for occasional Discord or X events/giveaways, and for NFT-reward prizes for our TacoSwap MEALS incentives.
 
 {% hint style="success" %}
-**Did you know you can track** [**pixals.pxj on Waxblock**](https://waxblock.io/account/pixals.pxj) **or WaxOnEdge Analytics?**
+**Did you know you can track** [**pixals.pxj on Waxblock**](https://waxblock.io/account/pixals.pxj)? WaxOnEdge did not serve the product on 30 December 2026. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
 
 Every month to come ~5% PXJ from pixals.pxj is distributed across Pixal Holders.
 
@@ -33,7 +33,7 @@ Via Waxblock, or NFT inventory viewers, you may be able to get some insights int
 
 ## Why These Airdrops Matter for Your Pixel Journey
 
-Monthly airdrops are more than just free stuff — they are a live lesson in sustainable tokenomics, probability, strategic holding, and community rewards. By participating, you learn how incentives work in Web3, how to plan around mechanics (unstaking timing), and how holding early assets can compound value over the long 1050+ day journey. This directly prepares you for future PxPackages-powered experiences and the PxLearn Portal.
+Monthly airdrops are more than just free stuff — they are a live lesson in sustainable tokenomics, probability, strategic holding, and community rewards. By participating, you learn how incentives work in Web3, how to plan around mechanics (unstaking timing), and how holding early assets can compound value over the longer journey. This directly prepares you for future PxPackages-powered experiences and the PxLearn Portal.
 
 ## Airdrops Per Pixal Held
 

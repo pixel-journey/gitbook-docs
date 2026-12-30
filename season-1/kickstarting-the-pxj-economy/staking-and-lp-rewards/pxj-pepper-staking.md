@@ -20,6 +20,8 @@ Do not use the old APR formula from this page. It divided staked tokens by rewar
 
 `APR ≈ (rewards per day × 365 / tokens staked) × 100`
 
-That is only an estimate. The pool page is the source for current rewards, staked total, and any unstaking delay.
+That is only an estimate. The pool page is the source for current rewards, staked total, and any unstaking delay. Older screenshots showed a 72-hour unstake period and a worked example from 3.5 million PXJ locked. Those figures are historical.
+
+Use [pepperstake.online](https://pepperstake.online) only after you confirm the pool page and the `pepperstake` contract. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 
 <figure><img src="../../../.gitbook/assets/image (93).png" alt="Older PXJ Pepperstake pool screenshot"><figcaption><p>Older PXJ Pepperstake screenshot.</p></figcaption></figure>

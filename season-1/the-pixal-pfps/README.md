@@ -4,6 +4,10 @@ description: Our first source of Pixels
 
 # 👽 The Pixal PFPs
 
+{% hint style="info" %}
+**Mint record (AtomicAssets, checked 30 Dec 2026):** Pixal 00001 minted 11 Feb 2024. Pixal 10000 minted 9 May 2024. Issued supply 10,000. Burned 2,515. Remaining 7,485. NFTHive’s site was up on that date; see [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
+
 To kick off Pixel Journey’s first season, we prepared a PFP drop using the NFTHive PFP-Drop tools on the WAX blockchain.
 
 **Link to our sold-out OG Pixal PFP drop:**
@@ -18,7 +22,7 @@ Our Pixal PFPs launched with a total supply of **10,000 mints**. Each was minted
 
 ### Why the Pixal PFPs Matter for Your Pixel Journey
 
-The Pixal PFPs are far more than just collectibles — they are your gateway into the entire Pixel Journey economy, governance, and educational experience. Holding a Pixal gives you direct access to Pixel Ingredients, staking rewards, airdrops, and community roles. This is hands-on Web3 education: learning about traits, utility, probability, and sustainable tokenomics while building something meaningful together. Every Pixal you hold or craft with strengthens your connection to the 1050+ day journey and prepares you for future PxPackages-powered experiences and the PxLearn Portal.
+The Pixal PFPs are far more than just collectibles — they are your gateway into the entire Pixel Journey economy, governance, and educational experience. Holding a Pixal gives you direct access to Pixel Ingredients, staking rewards, airdrops, and community roles. This is hands-on Web3 education: learning about traits, utility, probability, and sustainable tokenomics while building something meaningful together. Every Pixal you hold or craft with is part of the longer history on [The journey so far](../../introduction/the-journey-so-far.md).
 
 ### The 10 Trait Categories
 
@@ -71,6 +75,6 @@ The Pixal PFPs are the foundation of our [Pixel Journey economy](../kickstarting
 - **Connect with Community**: Join discussions in Discord to learn from others and shape future drops.
 - **Document & Share**: Your journey with Pixals can inspire others and contribute to PxLearn content later.
 
-The Pixal PFPs represent the first major step in building a sustainable, rewarding economy for the entire Pixel Journey. We’re excited to see how the community uses and evolves them over these 1050+ days and beyond!
+The Pixal PFPs are the first major collection in the Pixel Journey economy. Current marketplace and staking front ends can change; check [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before you use an old link.
 
 *Part of our mission to create the best, most educational Web3 journey material in the space.*

@@ -10,19 +10,21 @@ The **$PXJ token** is the core utility and governance token of the Pixel Journey
 
 ### Why the PXJ Economy Matters for Your Pixel Journey
 
-The $PXJ economy is your practical classroom for real Web3 economics. By participating in staking, crafting, and governance, you learn how tokens create utility, how burns and mints maintain balance, and how community participation drives value. These lessons directly prepare you for future PxPackages-powered dApps, multi-chain expansions, and the comprehensive educational experiences in our standalone PxLearn Portal. This is not just a token — it’s the connective tissue of our 1050+ day journey.
+The $PXJ economy is your practical classroom for real Web3 economics. By participating in staking, crafting, and governance, you learn how tokens create utility, how burns and mints maintain balance, and how community participation drives value. These lessons directly prepare you for future PxPackages-powered dApps, multi-chain expansions, and the comprehensive educational experiences in our standalone PxLearn Portal. This is not just a token. The dated history is on [The journey so far](../../introduction/the-journey-so-far.md).
 
 ### Token Release Mechanism (Updated Reality)
 
 While we originally envisioned a per-season distribution model, the actual implementation has been a consistent **yearly mint at New Year’s Eve** of approximately **10% of the remaining unminted supply**. These new tokens are allocated across our five core pools:
 
-- **dao.pxj**
-- **team.pxj**
-- **dev.pxj**
-- **defi.pxj**
-- **craft.pxj**
+The 6 January 2026 on-chain PXJ `issue` of 810,000,000 named these five accounts, 162 million each:
 
-This yearly cadence has been our practice for the past two years and will continue, providing predictable and sustainable support for the ecosystem.
+- **defi.pxj**
+- **collect.pxj**
+- **dev.pxj**
+- **team.pxj**
+- **dao.pxj**
+
+Some later docs pages listed `craft.pxj` in this pool set. That name does not appear in the 6 January 2026 memo. On 30 December 2026, `craft.pxj` was not a WAX account. Earlier yearly issues were not returned by the public Hyperion check used here, so this page does not invent those dates.
 
 ### Season 1 Token Allocation Context
 
@@ -61,6 +63,6 @@ The initial Season 1 allocation supported:
 
 The $PXJ economy is designed to be sustainable, with built-in burn/faucet balance and community-driven incentives. It forms the backbone that ties together Pixals, Pixel Ingredients, crafting, and long-term participation.
 
-We’re excited to see how the community continues to build and innovate with $PXJ as we move into future phases — over 1050 days strong and growing!
+Upcoming crafting and governance portals, including PxCraft and PxDAO, are in development. See [What's ahead](../../introduction/whats-ahead.md).
 
 *Part of our mission to create the best, most educational Web3 journey material in the space.*

@@ -1,5 +1,10 @@
 # PXJ Redeemables
 
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** NeftyBlocks and WaxDAO websites did not serve usable pages. NFTHive and AtomicHub were up. Blend contracts may still run. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before using a redeem link.
+{% endhint %}
+
+
 
 
 As part of our initial PXJ distribution, we've decided to distribute 10% of the season 1 supply (1% of total PXJ supply) via our "PXJ Token Coin" redeemable NFTs.

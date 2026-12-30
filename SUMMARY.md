@@ -13,6 +13,8 @@
 
 ## The Pixel Journey story
 
+* [The journey so far](introduction/the-journey-so-far.md)
+* [What's ahead](introduction/whats-ahead.md)
 * [Roadmap](introduction/roadmap-summary.md)
 * [What is the goal?](introduction/what-is-the-goal.md)
 * [The PXJourney Team](introduction/the-pxjourney-team.md)

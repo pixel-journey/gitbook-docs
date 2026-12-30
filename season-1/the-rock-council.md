@@ -68,12 +68,16 @@ This system allows dedicated participants to reach very high voting power throug
 - **Strategic Holdings**: Staking Pixals, ingredients, and other assets boosts your power and earns rewards simultaneously.
 - **Stay Informed**: Follow council discussions in Discord and review proposals carefully.
 - **Contribute Ideas**: Use the contribution channels — great ideas often become votes.
-- **Think Ecosystem-Wide**: Decisions affect the entire 1050+ day journey and future PxPackages tools.
+- **Think Ecosystem-Wide**: Decisions affect the longer journey and later tools.
 - **Learn by Doing**: Governance participation is one of the best ways to truly understand decentralized systems.
 
 ### WaxRocks
 
-With ~400 WaxRocks planned for Season 1, holders gain special Discord access, governance influence, and a 30% XP boost on the leveling system. WaxRocks will eventually be airdropped to trait holders.
+With ~400 WaxRocks planned for Season 1, holders gain special Discord access and governance influence. WaxRocks will eventually be airdropped to trait holders.
+
+{% hint style="warning" %}
+**WaxRocks Discord XP is unresolved.** The August 2024 and current Rock Council docs say a **30%** XP boost. The Discord roles page says **10–30%** boosts that can stack, and also **10–80%** for Honeycomb roles. The live homepage on 30 December 2026 says a **10%** Discord XP boost. No Discord bot config was available for this check. Treat the number as unconfirmed until the project publishes one current figure.
+{% endhint %}
 
 Distribution breakdown:
 - ~25% via Pixal PFP traits (~95 minted)
@@ -104,4 +108,4 @@ The WaxRocks Council controls a 25% share of creator market fees and a portion o
 
 The Council plays a key role in shaping the direction of Pixel Journey while we build toward a more autonomous PixelDAO. This is real governance education in action — preparing you for the decentralized future.
 
-*Part of our ongoing mission to create the best, most educational Web3 journey material in the space — over 1050 days strong and growing.*
+PxDAO governance contracts `dao.pxj` and `council.pxj` are in development. Those accounts existed on 30 December 2026 and had no contract code. See [What's ahead](../introduction/whats-ahead.md).

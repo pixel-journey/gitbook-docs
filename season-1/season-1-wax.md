@@ -1,73 +1,49 @@
 ---
-description: The very beginning of this new grand Pixel Journey 🛸🌱
+description: The very beginning of this new grand Pixel Journey
 icon: '1'
 ---
 
 # Season 1 (WAX)
 
 {% hint style="info" %}
-**New to WAX?** Check out our guides on [Getting Set Up on the WAX Blockchain](../education/getting-set-up-on-wax/).
+**New to WAX?** Start with [Getting set up on WAX](../education/getting-set-up-on-wax/README.md). For tools that closed or changed hands, see [Ecosystem status](../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-## Where It All Begins
+## Where it begins
 
-As we embark on **The Pixel Journey**, our mission is to explore the NFT and crypto space together, creating a shared experience that helps both newcomers and experienced users navigate the vast Web3 landscape — one pixel at a time.
+Season 1 is the WAX foundation of Pixel Journey. The dated history is on [The journey so far](../introduction/the-journey-so-far.md).
 
-### Our Approach to Seasons
+On chain, the `pixeljourney` collection was created on 18 July 2023. Pixal 00001 minted on 11 February 2024. Pixal 10000 minted on 9 May 2024. The template issued 10,000 Pixals.
 
-We structure our journey into flexible, milestone-driven phases (originally called "seasons"), each focusing on different blockchain ecosystems and major achievements. Every phase builds upon the previous one, expanding Pixel Journey’s features, economy, collectibles, and — most importantly — your skills and understanding.
+Season 1 pages in this section describe the mechanics: PXJ, Pixals, recycling, staking experiments, the Rock Council, and bridges. Some of those pages still point at third-party sites that later went down or moved. Status callouts on those pages link to the ecosystem snapshot.
 
-**Season 1** has been our extended foundational phase on the **WAX blockchain** — a deep, thoughtful period of building the core of the project. This phase has naturally taken longer than a single year (now over **1050 days strong** since our 2023 WAX launch and Spring 2024 Pixals mint) as we prioritized quality, sustainability, and proper technical maturation, including the major development of our **PxPackages** framework in late 2025–mid 2026 (Alpha miniDApps experimentation followed by a robust shared functionality rebuild). This sets the stage for the standalone PxLearn Portal and future multi-chain adventures.
+## What Season 1 set out to teach
 
-### What You'll Learn & Master in Season 1
+- WAX accounts, AtomicAssets NFTs, and marketplace basics
+- The $PXJ token, redeemables, and liquidity experiments on Alcor, TacoSwap, and Pepperstake
+- Pixal PFPs, recycling into PixelPacks, and ingredient crafts
+- Discord roles, monthly holder snapshots, and the WaxRocks / Rock Council circle
+- Bridging notes for other chains
 
-Season 1 is designed as a complete onboarding and skill-building experience:
+## Pixal PFPs and recycling
 
-- **Blockchain Basics & WAX Mastery**: Understand wallets, resources (CPU/NET/RAM), transactions, and why WAX excels for NFTs and education.
-- **NFT Mechanics**: Minting, trading, inspecting, and the power of AtomicAssets on WAX.
-- **DeFi Fundamentals**: Liquidity pools, staking, swaps on Alcor, TacoSwap, and more.
-- **Crafting & Economy Systems**: Recycling Pixals into ingredients, blending, and sustainable tokenomics with yearly New Year’s Eve PXJ mints (~10% remaining supply to dao.pxj / team.pxj / dev.pxj / defi.pxj / craft.pxj pools).
-- **Community & Governance**: Discord roles, leaderboards, Rock Council participation, and collective decision-making.
-- **Technical Foundations**: Early exposure to modular development via PxPackages.
+The August 2024 docs record a 10,000 mint drop at 35 WAX, with about 323 traits across 10 trait groups. Up to 80% of Pixals were designed to be recycled into PixelPacks. On 30 December 2026, AtomicAssets reported 2,515 burned Pixals and 7,485 remaining.
 
-Every step teaches real, transferable Web3 skills while being fun and rewarding.
+Recycling is permanent. Check [Recycling and crafting](recycling-and-crafting/README.md) and the current marketplace or contract path before you burn anything.
 
-### Season 1 – The WAX Blockchain Foundation
+## PXJ
 
-Our first phase focused on mastering the WAX ecosystem and laying the groundwork for the Pixel Journey world and economy:
+PXJ is issued by `pixeljourney`. Max supply is 10,000,000,000. On 30 December 2026, current supply was 2,710,000,000. The 6 January 2026 issue of 810,000,000 PXJ named five accounts: `defi.pxj`, `collect.pxj`, `dev.pxj`, `team.pxj`, and `dao.pxj`. Older docs pages that list `craft.pxj` as a yearly mint pool do not match that memo. `craft.pxj` was not a WAX account on 30 December 2026.
 
-- Learning about WAX & AtomicAsset NFTs and their unique advantages
-- Exploring key ecosystem tools (WaxOnEdge, Alcor, NFTHive, NeftyBlocks, WaxDAO, etc.)
-- Introducing the $PXJ token with utility, burn/faucet mechanics, and staking
-- Building community through events, giveaways, and governance (WaxRocks / PixelDAO)
-- Developing core mechanics: Pixal PFPs, Pixel Recycling, crafting, and blending
-- Significant technical work on PxPackages (Alpha miniDApps → full rebuild with shared functionality)
+## Tools and current status
 
-### Bridging to New Frontiers
+Season 1 used Alcor, TacoSwap, Pepperstake, NFTHive, AtomicHub, WaxDAO, NeftyBlocks, and others. Front ends and owners can change. Use [Ecosystem status](../ecosystem-status/ecosystem-status.md) rather than an old screenshot.
 
-Later in Season 1 we began exploring bridges to other chains (starting with Polygon), setting the stage for future expansion and the multi-chain era.
+## After Season 1
 
-### Pixal PFPs & Ingredient System
+Upcoming portals are in development. See [What's ahead](../introduction/whats-ahead.md).
 
-- **10,000 Pixal PFPs** – The first major source of Pixel Ingredients and your gateway into the economy.
-- **Recycling Mechanics** – Up to 80% of Pixals can be burned to generate PixelPacks, which unpack into craftable, stakable single-pixel ingredients.
-
-Each step is designed to empower collectors while keeping the economy sustainable and rewarding.
-
-### How Season 1 Prepares You for the Full Journey & PxLearn Portal
-
-Season 1 gives you hands-on experience with the fundamentals that will power everything that follows. The skills, assets, and community connections you build here directly translate to future phases, PxPackages-powered dApps, and the comprehensive educational experiences in our upcoming standalone PxLearn Portal. This is not just a season — it's the solid pixel foundation for a lifetime of Web3 exploration.
-
-### Pixel Journey Tips for Maximizing Season 1
-
-- Start small: Master wallet setup and one marketplace before diving deep.
-- Participate actively: Stake, craft, and engage in Discord for roles and rewards.
-- Document your journey: Note what you learn — it will help others and prepare you for contributing to PxLearn content.
-- DYOR but lean on our guides: They’re written to be the clearest, most welcoming resources in the space.
-
-Are you ready to explore, craft, and adventure with us? 🚀🎨
-
-<figure><img src="../.gitbook/assets/gm-red-stellar-pixel-pupper-eyess.png"  alt="Illustration from the Pixel Journey docs" width="375"><figcaption><p>A Pixal PFP featuring traits from the "World of Cryptopups" collection on the WAX Blockchain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gm-red-stellar-pixel-pupper-eyess.png" alt="Illustration from the Pixel Journey docs" width="375"><figcaption><p>A Pixal PFP featuring traits from the "World of Cryptopups" collection on the WAX Blockchain</p></figcaption></figure>
 
 ## The Season 1 Plan (Summary)
 
@@ -84,6 +60,4 @@ Are you ready to explore, craft, and adventure with us? 🚀🎨
 - Spreading awareness of Pixel Journey and the ecosystems we explore
 - Becoming a strong learning resource for WAX
 
-Season 1 has been about building a strong, sustainable foundation. We’re incredibly proud of how far we’ve come together over these 1050+ days — and the brightest pixels are still ahead!
-
-*This page is part of our ongoing effort to create the best, most educational Web3 journey material in the space.*
+Season 1 built the WAX foundation. Current tool status lives on [Ecosystem status](../ecosystem-status/ecosystem-status.md).
