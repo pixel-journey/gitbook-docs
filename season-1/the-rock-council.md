@@ -109,3 +109,13 @@ The WaxRocks Council controls a 25% share of creator market fees and a portion o
 The Council plays a key role in shaping the direction of Pixel Journey while we build toward a more autonomous PixelDAO. This is real governance education in action — preparing you for the decentralized future.
 
 PxDAO governance contracts `dao.pxj` and `council.pxj` are in development. Those accounts existed on 30 December 2026 and had no contract code. See [What's ahead](../introduction/whats-ahead.md).
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-multi-sig-proposal-builder-and-simulator](https://github.com/pixel-journey/wax-multi-sig-proposal-builder-and-simulator) — Learning demo. Separates a permission weight from an eosio.msig proposal. Requests are not broadcast.
+- [wax-permission-visualizer-and-editor](https://github.com/pixel-journey/wax-permission-visualizer-and-editor) — Learning demo. Permission tree checks, including refusing linkauth of eosio::updateauth. Tests do not broadcast.
+- [wax-account-permission-auditor](https://github.com/pixel-journey/wax-account-permission-auditor) — Learning demo. Flags risky permission trees, such as owner controlled by the same account's active. Scores are not chain enforcement.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

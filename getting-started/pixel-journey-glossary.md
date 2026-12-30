@@ -116,3 +116,13 @@ The ongoing community adventure that began on **WAX in 2023**, with **Pixal PFPs
 - [Common pitfalls](common-pixel-pitfalls.md)
 - [What are NFTs?](../education/what-are-nfts.md)
 - [Getting set up on WAX](../education/getting-set-up-on-wax/README.md)
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-token-balance-ledger](https://github.com/pixel-journey/px-token-balance-ledger) — Learning demo. eosio.token-style open, issue, transfer, retire, and close. PXJ is taught at precision 8. No wasm.
+- [px-orng-v3-randnotify-starter](https://github.com/pixel-journey/px-orng-v3-randnotify-starter) — Learning demo. Pending ORNG job that resolves once. Does not call orng.wax. Official oracle repo is worldwide-asset-exchange/wax-orng.
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

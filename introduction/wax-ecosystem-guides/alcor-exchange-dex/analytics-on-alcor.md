@@ -20,8 +20,12 @@ Connect a wallet only on `alcor.exchange`. Analytics pages do not need your keys
 
 ## Examples in our GitHub
 
-These repositories are public educational labs. They do not scan a live market.
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
 
-- [wax-nft-wash-trading-pattern-flag](https://github.com/pixel-journey/wax-nft-wash-trading-pattern-flag) — Educational wash-trading flags from holder and flip counts. No market is scanned.
-- [wax-wash-trading-volume-deduplicator](https://github.com/pixel-journey/wax-wash-trading-volume-deduplicator) — Educational wash volume without a clock. No market is scanned.
-- [wax-lp-behavioral-profiler](https://github.com/pixel-journey/wax-lp-behavioral-profiler) — Educational move count for LP behaviour. Not an Alcor history parse.
+- [wax-nft-wash-trading-pattern-flag](https://github.com/pixel-journey/wax-nft-wash-trading-pattern-flag) — Learning demo. Flags a reversed pair inside a time window. Not a market scan.
+- [wax-wash-trading-volume-deduplicator](https://github.com/pixel-journey/wax-wash-trading-volume-deduplicator) — Learning demo. Round-trip volume is separated from organic volume. No market is scanned.
+- [wax-lp-behavioral-profiler](https://github.com/pixel-journey/wax-lp-behavioral-profiler) — Learning demo. Counts add, remove, and hold moves into empty, steady, or churn. Not an Alcor history parse.
+- [wax-market-cap-bubble](https://github.com/pixel-journey/wax-market-cap-bubble) — Learning demo. Supply times price, divided by 10^decimals, with the remainder kept. Not a live market cap.
+- [wax-collection-velocity-scatter-plot](https://github.com/pixel-journey/wax-collection-velocity-scatter-plot) — Learning demo. Hold days and velocity become a quadrant label. No market is scanned. wash_suspect is not a finding.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

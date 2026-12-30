@@ -52,3 +52,13 @@ Many advanced creator tools and games use notify authority for smooth user exper
 - This is different from regular token spending approvals.
 
 *This is educational content. Always DYOR and be cautious when managing collection permissions.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-atomic-collection-config-visualizer](https://github.com/pixel-journey/wax-atomic-collection-config-visualizer) — Learning demo. Collection fee, auth lists, and notify lists. Lists longer than 24 are refused. Actions are unsigned.
+- [wax-atomicassets-v2-action-previews](https://github.com/pixel-journey/wax-atomicassets-v2-action-previews) — Learning demo. Shape and permission rules for AtomicAssets v2 actions. Not compiled and not broadcast.
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

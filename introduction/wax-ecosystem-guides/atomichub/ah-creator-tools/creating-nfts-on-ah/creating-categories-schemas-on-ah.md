@@ -35,3 +35,13 @@ These attributes will then be default/optional for each of the NFTs created with
 Attributes of NFTs are **only** defined in their Categories, and will be present on all templates/NFTs created within it.
 
 A category is required for creating a NFT  Template, which we look into on the next page here.
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+- [px-aa-mutable-deserialize-core](https://github.com/pixel-journey/px-aa-mutable-deserialize-core) — Learning demo. AtomicAssets mutable byte layout: field ids, skipped keys, and the empty-vector byte. Not a chain call.
+- [px-aa-mutable-all-primitive-types](https://github.com/pixel-journey/px-aa-mutable-all-primitive-types) — Learning demo. Mutable scalar kinds; a kind mismatch is refused. Not a chain write.
+
+More public labs are listed on [Open-source examples](../../../../../developers/open-source-examples.md).

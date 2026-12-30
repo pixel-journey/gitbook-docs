@@ -112,3 +112,14 @@ When using these WaxDAO Blends then **make sure** to only select either 1x PXJ T
 
 If you select more or less NFTs than the blend expects/matches, then it will give you an error.
 {% endhint %}
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-token-balance-ledger](https://github.com/pixel-journey/px-token-balance-ledger) — Learning demo. eosio.token-style open, issue, transfer, retire, and close. PXJ is taught at precision 8. No wasm.
+- [px-token-ft-decimal-supply-simulator](https://github.com/pixel-journey/px-token-ft-decimal-supply-simulator) — Learning demo. Precision 0 to 18 issue and retire bounds against MAX_AMOUNT. Pure TypeScript.
+- [px-token-dust-truncation-visualizer](https://github.com/pixel-journey/px-token-dust-truncation-visualizer) — Learning demo. A positive amount can still floor to zero. Not a live tax claim.
+- [wax-market-cap-bubble](https://github.com/pixel-journey/wax-market-cap-bubble) — Learning demo. Supply times price, divided by 10^decimals, with the remainder kept. Not a live market cap.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

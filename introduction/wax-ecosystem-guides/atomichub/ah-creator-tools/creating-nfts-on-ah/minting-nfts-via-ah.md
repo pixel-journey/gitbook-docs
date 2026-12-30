@@ -32,3 +32,13 @@ Each NFT costs/takes up 151 bytes of RAM to create. Depending on how many NFTs a
 
 Once a NFT is burned, the RAM cost of creation is released back to the minter of the NFT (not to the user who burns it!)
 {% endhint %}
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+- [px-aa-mutable-safe-partial-updater](https://github.com/pixel-journey/px-aa-mutable-safe-partial-updater) — Learning demo. setassetdata replaces the whole mutable map, so a one-key update must copy the previous map. Not a chain write.
+- [wax-progressive-nft-metadata-hydration-grid](https://github.com/pixel-journey/wax-progressive-nft-metadata-hydration-grid) — Learning demo. Required metadata keys that are absent or blank. Whitespace counts as missing. Nothing is fetched.
+
+More public labs are listed on [Open-source examples](../../../../../developers/open-source-examples.md).

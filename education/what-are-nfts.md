@@ -35,3 +35,13 @@ We think so! So if you do so too, [please come join us further along on Discord]
 - [Glossary](../getting-started/pixel-journey-glossary.md)
 - [12-step progression path](../getting-started/your-pixel-journey-12-step-progression.md)
 - [Common pitfalls](../getting-started/common-pixel-pitfalls.md)
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+- [wax-progressive-nft-metadata-hydration-grid](https://github.com/pixel-journey/wax-progressive-nft-metadata-hydration-grid) — Learning demo. Required metadata keys that are absent or blank. Whitespace counts as missing. Nothing is fetched.
+- [wax-atomicassets-v2-action-previews](https://github.com/pixel-journey/wax-atomicassets-v2-action-previews) — Learning demo. Shape and permission rules for AtomicAssets v2 actions. Not compiled and not broadcast.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

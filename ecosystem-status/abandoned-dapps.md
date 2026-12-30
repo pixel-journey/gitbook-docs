@@ -83,3 +83,13 @@ If you already typed a key into an unknown page, treat that key as public. From 
 5. Use an explorer only for an action you understand.
 6. Ignore recovery links from strangers.
 7. Never enter keys on an unknown front end.
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-neftyblocks-RAM-sweeper](https://github.com/pixel-journey/wax-neftyblocks-RAM-sweeper) — Recovery documentation, not a new product. Offline page for attempting withdrawals from legacy NeftyBlocks-class contracts. Live table reads and withdraws are marked untested.
+- [wax-ram-cleanup-garbage-collection-assistant](https://github.com/pixel-journey/wax-ram-cleanup-garbage-collection-assistant) — Learning demo. Byte estimate and unsigned RAM buy or sell plan. No table is scanned.
+- [wax-account-permission-auditor](https://github.com/pixel-journey/wax-account-permission-auditor) — Learning demo. Flags risky permission trees, such as owner controlled by the same account's active. Scores are not chain enforcement.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

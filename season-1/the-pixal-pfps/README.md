@@ -78,3 +78,13 @@ The Pixal PFPs are the foundation of our [Pixel Journey economy](../kickstarting
 The Pixal PFPs are the first major collection in the Pixel Journey economy. Current marketplace and staking front ends can change; check [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before you use an old link.
 
 *Part of our mission to create the best, most educational Web3 journey material in the space.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-atomic-template-and-schema-explorer](https://github.com/pixel-journey/wax-atomic-template-and-schema-explorer) — Learning demo. Schema, template, and mint rules, including locktemplate and deltemplate. Unsigned bodies.
+- [px-aa-mutable-rpg-xp-and-leveling](https://github.com/pixel-journey/px-aa-mutable-rpg-xp-and-leveling) — Learning demo. XP, level, and durability update together and keep sibling keys. No wasm. Not deployed.
+- [wax-collection-holder-overlap-cluster](https://github.com/pixel-journey/wax-collection-holder-overlap-cluster) — Learning demo. Jaccard overlap on account lists you supply. A sample page is not the holder set.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

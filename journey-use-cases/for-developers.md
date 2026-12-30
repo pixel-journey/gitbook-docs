@@ -36,8 +36,12 @@ Clone a lab whose README states what it will not do. Run the test it names. Do n
 
 ## Examples in our GitHub
 
-These repositories are public. Most are educational labs, not production services.
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
 
-- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Public standards for what a lab may claim.
-- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Public templates for new repositories.
-- [px-orng-v3-randnotify-starter](https://github.com/pixel-journey/px-orng-v3-randnotify-starter) — Educational ORNG job table. Does not call orng.wax.
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Standards codex: entropy levels, dependency denylist, and claim rules. A handbook, not a deployed service.
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Build patterns, scaffolds, and AI collaboration templates. The README calls projects production-ready; treat that as a goal, not an audit.
+- [px-orng-v3-randnotify-starter](https://github.com/pixel-journey/px-orng-v3-randnotify-starter) — Learning demo. Pending ORNG job that resolves once. Does not call orng.wax. Official oracle repo is worldwide-asset-exchange/wax-orng.
+- [px-memo-action-router](https://github.com/pixel-journey/px-memo-action-router) — Learning demo. Transfer-memo grammar for blend, stake, and claim. A memo is never authorization. Does not broadcast.
+- [discussions](https://github.com/pixel-journey/discussions) — Written map of Pixel Journey lab discussion topics. The README says it is not a milestone tracker.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

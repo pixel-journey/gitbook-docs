@@ -141,3 +141,13 @@ After a suspicious signature, check your account history immediately. If `update
 - The contract can be updated by a single unknown key, and you are about to deposit a large amount.
 
 When the front end is already gone, follow [Abandoned dApps: what to do with your assets](abandoned-dapps.md).
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-account-permission-auditor](https://github.com/pixel-journey/wax-account-permission-auditor) — Learning demo. Flags risky permission trees, such as owner controlled by the same account's active. Scores are not chain enforcement.
+- [wax-permission-visualizer-and-editor](https://github.com/pixel-journey/wax-permission-visualizer-and-editor) — Learning demo. Permission tree checks, including refusing linkauth of eosio::updateauth. Tests do not broadcast.
+- [wax-multi-sig-proposal-builder-and-simulator](https://github.com/pixel-journey/wax-multi-sig-proposal-builder-and-simulator) — Learning demo. Separates a permission weight from an eosio.msig proposal. Requests are not broadcast.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

@@ -54,3 +54,13 @@ We are actively shaping the developer experience and package boundaries. Input f
 **Join our Discord** to share ideas about modularity, tooling, documentation, or anything that would make building on Px Packages more enjoyable.
 
 *High-level strategic overview. Specific implementation details and tooling continue to evolve. DYOR.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Build patterns, scaffolds, and AI collaboration templates. The README calls projects production-ready; treat that as a goal, not an audit.
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Standards codex: entropy levels, dependency denylist, and claim rules. A handbook, not a deployed service.
+- [px-antelope-contract-template](https://github.com/pixel-journey/px-antelope-contract-template) — Learning demo. Contract scaffold with TypeScript invariants. The README says nothing in the repo is deployed. The title mentions production mirrors; the C++ is not a deployed contract.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

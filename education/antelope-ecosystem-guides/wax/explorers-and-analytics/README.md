@@ -75,3 +75,16 @@ As PxPortals and PxPackages expand, having robust explorer skills on WAX will tr
 - Stay updated via trusted Pixel Journey channels for any new recommended tools or changes in explorer reliability.
 
 *Educational content only. Always DYOR. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-temporal-behavior-heatmap](https://github.com/pixel-journey/wax-temporal-behavior-heatmap) — Learning demo. 7 by 24 activity grid from timestamps. A flag is not a ban.
+- [wax-organic-activity-fingerprinter](https://github.com/pixel-journey/wax-organic-activity-fingerprinter) — Learning demo. Interval variance becomes a 0 to 100 index. Not identity verification.
+- [wax-behavioral-anomaly-detector](https://github.com/pixel-journey/wax-behavioral-anomaly-detector) — Learning demo. Anomaly score rises when action intervals are highly regular. Not a bot verdict and not a ban.
+- [wax-player-churn-predictor](https://github.com/pixel-journey/wax-player-churn-predictor) — Learning demo. Retention-risk score from fixed teaching weights. Not a trained model and not Hyperion.
+- [wax-wash-trading-deduplicator](https://github.com/pixel-journey/wax-wash-trading-deduplicator) — Learning demo. Soft wash flags on sales you already have. Does not scan AtomicMarket.
+- [wax-public-endpoint-failover](https://github.com/pixel-journey/wax-public-endpoint-failover) — Learning demo. Walk at most five https origins and stop at the first marked up. Requests are not sent.
+
+More public labs are listed on [Open-source examples](../../../../developers/open-source-examples.md).

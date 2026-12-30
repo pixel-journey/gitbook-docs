@@ -100,3 +100,15 @@ Each pack contains 10 random Pixel Ingredients with the following probabilities:
 This system is the foundation of our sustainable, educational economy. By participating thoughtfully, you're not just collecting — you're mastering Web3 mechanics that will serve you across the entire Pixel Journey and beyond.
 
 *Part of our mission to create the best, most educational Web3 journey material in the space.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-blend-simple-nft-to-nft](https://github.com/pixel-journey/px-blend-simple-nft-to-nft) — Learning demo. Template-exact NFT craft. Ownership comes from chain rows. Unsent actions. Not deployed.
+- [px-blend-hybrid-ft-plus-nft](https://github.com/pixel-journey/px-blend-hybrid-ft-plus-nft) — Learning demo. Hybrid craft using PXJ at precision 8 plus NFT ingredients from chain rows. Unsent actions. Not deployed.
+- [px-blend-schema-wildcard-recipes](https://github.com/pixel-journey/px-blend-schema-wildcard-recipes) — Learning demo. Exact blend slots match before schema wildcards (template_id -1). No mint or burn.
+- [wax-asset-crafting-cost-visualizer](https://github.com/pixel-journey/wax-asset-crafting-cost-visualizer) — Learning demo. Three equal costs are 3333 bps each and sum to 9999. No craft is sent.
+- [wax-blend-economy-simulator](https://github.com/pixel-journey/wax-blend-economy-simulator) — Learning demo. Net-margin sketch from numbers you pass. Does not call a blend contract or price an NFT.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

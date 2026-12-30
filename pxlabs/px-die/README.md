@@ -21,3 +21,14 @@ Chance and reward patterns are in the **[PxDev Examples Vault](https://docs.pixe
 Feedback on risk, reward, and how tightly this should touch the economy is welcome on Discord.
 
 *Design note. Nothing on this page pays anyone until a transaction you can read does.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-orng-v3-randnotify-starter](https://github.com/pixel-journey/px-orng-v3-randnotify-starter) — Learning demo. Pending ORNG job that resolves once. Does not call orng.wax. Official oracle repo is worldwide-asset-exchange/wax-orng.
+- [px-orng-dice-multi-tier-payout](https://github.com/pixel-journey/px-orng-dice-multi-tier-payout) — Learning demo. Under/over dice with a bank reserve before the bet is accepted. No broadcast.
+- [px-rng-fallback-commit-reveal](https://github.com/pixel-journey/px-rng-fallback-commit-reveal) — Learning demo. Commit-reveal fallback. The README says to prefer orng.wax when it is available. No broadcast.
+- [px-orng-byte-slicer-multi-roll](https://github.com/pixel-journey/px-orng-byte-slicer-multi-roll) — Learning demo. Up to 8 uint32 rolls from one checksum, with rejection sampling. Entropy is an argument.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).

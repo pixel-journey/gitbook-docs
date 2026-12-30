@@ -237,3 +237,13 @@ Batch transactions improve UX and take advantage of XPR's efficiency.
 XPR provides valuable lessons in efficient, low-cost chain design. As we expand PxPackages and PxPortals, understanding XPR development helps create better cross-chain experiences for users who want to move seamlessly between WAX (primary focus) and complementary chains like XPR.
 
 *Educational content only. Development involves real risks and responsibilities. Always DYOR and follow security best practices. Not financial advice.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-antelope-contract-template](https://github.com/pixel-journey/px-antelope-contract-template) — Learning demo. Contract scaffold with TypeScript invariants. The README says nothing in the repo is deployed. The title mentions production mirrors; the C++ is not a deployed contract.
+- [px-invariant-kit](https://github.com/pixel-journey/px-invariant-kit) — Learning demo. Shared Antelope gates and composition flows. npm test. Not wasm. Auth checks are string equality, not a live permission.
+- [wax-atomicassets-v2-action-previews](https://github.com/pixel-journey/wax-atomicassets-v2-action-previews) — Learning demo. Shape and permission rules for AtomicAssets v2 actions. Not compiled and not broadcast.
+
+More public labs are listed on [Open-source examples](../../../../developers/open-source-examples.md).

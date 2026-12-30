@@ -21,3 +21,13 @@ Open [alcor.exchange/v/wax/swap](https://alcor.exchange/v/wax/swap). The older `
 <figure><img src="../../../.gitbook/assets/image (4) (1) (1).png" alt="Alcor swap slippage and hop settings"><figcaption><p>Transaction settings for slippage and hops.</p></figcaption></figure>
 
 Slippage is how far the price may move before the swap fails. More hops can use more CPU. If the account is short of CPU or NET, the transaction fails even though WAX has no Ethereum-style gas field.
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-automated-slippage-tolerance-optimizer](https://github.com/pixel-journey/wax-automated-slippage-tolerance-optimizer) — Learning demo. Walks asks you already have. Not an Alcor quote and not a swap.
+- [wax-alcor-orderbook-depth-radar](https://github.com/pixel-journey/wax-alcor-orderbook-depth-radar) — Learning demo. Splits a fixture book around a mid. Not an Alcor depth snapshot. A mid is not a fill.
+- [px-token-dex-differentiated-tax](https://github.com/pixel-journey/px-token-dex-differentiated-tax) — Learning demo. Listed DEX accounts receive the exact amount; wallet transfers shrink. No live DEX.
+
+More public labs are listed on [Open-source examples](../../../developers/open-source-examples.md).

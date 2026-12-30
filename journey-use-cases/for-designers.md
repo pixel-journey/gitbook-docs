@@ -36,3 +36,13 @@ These parts are evolving, and we’re excited to grow the design collaboration s
 Your creativity can help make the Pixel Journey the most pixel-perfect and educational Web3 adventure possible. Let’s design it together! 🖲️🛸🧩
 
 *Part of our mission to make every individual section Px Perfect, meaningful, and maximally helpful.*
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [wax-reduced-motion-dashboard](https://github.com/pixel-journey/wax-reduced-motion-dashboard) — Learning demo. A reduced-motion flag collapses frames and turns autoplay off. The browser is not asked.
+- [wax-seizure-safe-animations](https://github.com/pixel-journey/wax-seizure-safe-animations) — Learning demo. Flash-rate count inspired by WCAG 2.3.1. Nothing flashes, and it is not a medical safety claim.
+- [wax-localized-language-metadata-dictionary](https://github.com/pixel-journey/wax-localized-language-metadata-dictionary) — Learning demo. Locale fallback to English when a string is blank. Nothing is fetched.
+
+More public labs are listed on [Open-source examples](../developers/open-source-examples.md).

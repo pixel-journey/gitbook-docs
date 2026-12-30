@@ -19,3 +19,13 @@ The old page said the staking was non-custodial, so Pixals stayed in the staker�
 [stake.pixeljourney.xyz](https://stake.pixeljourney.xyz) loaded a frameset to the project staking page on 30 December 2026. After Season 1, the docs said it would be up to the [Rock Council](../the-rock-council.md) whether to keep boosting this farm.
 
 Read [how to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md) before you sign a claim or unstake.
+
+## Examples in our GitHub
+
+Public repositories only. These are learning demos unless the line says otherwise. They are not Pixel Journey products. PxMarket, PxWallet, and PxSwap are in development.
+
+- [px-stake-nft-noncustodial-scanner](https://github.com/pixel-journey/px-stake-nft-noncustodial-scanner) — Learning demo. Stake pointer without moving the NFT. Claim only if the chain owner still matches. No AtomicAssets RPC.
+- [px-stake-nft-custodial-masterchef](https://github.com/pixel-journey/px-stake-nft-custodial-masterchef) — Learning demo. MasterChef acc-per-share accounting for custodial NFT stake. No wasm. Not deployed.
+- [px-memo-action-router](https://github.com/pixel-journey/px-memo-action-router) — Learning demo. Transfer-memo grammar for blend, stake, and claim. A memo is never authorization. Does not broadcast.
+
+More public labs are listed on [Open-source examples](../../developers/open-source-examples.md).
