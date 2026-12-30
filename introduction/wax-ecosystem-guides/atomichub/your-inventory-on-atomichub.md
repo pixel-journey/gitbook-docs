@@ -8,7 +8,7 @@ On Atomichub you can get an overview of your collection by entering your "Invent
 
 <figure><img src="../../../.gitbook/assets/image (145).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
-From this menu you can also importantly navigate directly to your listings, or to claim your accumulated $WOMBAT rewards from having traded on Atomichub. Once opened you get an overview of the NFTs held by the logged in Wax account, as well as a total inventory estimated value (calculated from past sales for each NFT/NFT series)
+From this menu you can also navigate directly to your listings. Once opened you get an overview of the NFTs held by the logged in WAX account, as well as a total inventory estimated value (calculated from past sales for each NFT/NFT series). Older AtomicHub screens also showed `$WOMBAT` rewards. That program is historical; see [AtomicHub $WOMBAT rewards](usdwombat-rewards.md).
 
 <figure><img src="../../../.gitbook/assets/image (146).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 

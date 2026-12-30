@@ -15,7 +15,7 @@ Pixel Journey exists to create something meaningful, fun, lasting, and truly edu
 - **New opportunities for creators** — giving artists and projects fresh ways to reach engaged audiences through our collections, pixelated themes, and Pixel economy.
 - **Great collecting experiences** — helping collectors discover neat, epic, and meaningful things to own, stake, craft, and enjoy.
 - **Sustainable, long-term design** — building mechanics and systems that are balanced, stable, and built to stand the test of time. The 6 January 2026 PXJ issue memo named `defi.pxj`, `collect.pxj`, `dev.pxj`, `team.pxj`, and `dao.pxj`.
-- **Preparation for the future** — developing PxPackages as our modular foundation (from late 2025–mid 2026 Alpha miniDApps experimentation to robust shared rebuild) to power future dApps and the standalone PxLearn Portal — the most comprehensive educational hub for Web3 explorers.
+- **Preparation for the future** — developing PxPackages as our modular foundation (from late 2025–mid 2026 Alpha miniDApps experimentation to robust shared rebuild) to power future dApps and the planned PxLearn portal, which is in development. These docs remain the public learning pages.
 
 **TL;DR:** To Pixel and Journey all the things — together! 🥳👾
 

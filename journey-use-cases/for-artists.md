@@ -12,7 +12,7 @@ If you're new to WAX or NFTs, our community is happy to offer feedback and help 
 
 ### Why Artists Matter in Pixel Journey
 
-Art is the soul of our collectibles and economy. By contributing, artists don't just create beautiful pieces — they help build educational experiences, sustainable mechanics, and a vibrant community. Your work can reach new audiences across multiple chains, gain utility through crafting and staking, and become part of the long 1050+ day journey. This collaboration model also supports the broader Web3 education mission as we prepare the standalone PxLearn Portal.
+Art is the soul of our collectibles and economy. By contributing, artists don't just create beautiful pieces — they help build educational experiences, sustainable mechanics, and a vibrant community. Your work can reach new audiences across multiple chains, gain utility through crafting and staking, and become part of the long 1050+ day journey. This collaboration model also supports the broader Web3 education mission. The planned PxLearn portal is in development.
 
 ### Get Your Art Featured in Pixel Journey
 
@@ -31,7 +31,7 @@ As we build the Pixel economy, we regularly incorporate new art into collectible
 - **Embrace Pixel Style**: Our focus on pixel art creates a cohesive, recognizable brand that stands out across chains.
 - **Collaborate Openly**: Reach out with ideas for themed drops, seasonal events, or integrations with PxPackages-powered features.
 - **Learn the Ecosystem**: Understanding WAX tools, bridging, and our mechanics helps you create art that fits naturally into the journey.
-- **Build Long-Term**: Your contributions can grow with the project over many phases and into the PxLearn Portal era.
+- **Build Long-Term**: Your contributions can grow with the project over many phases, including the planned PxLearn portal, which is in development.
 
 If you're interested in collaborating or having your art featured, open a ticket in our Discord or reach out directly. We're always looking for fresh talent to join the journey and help shape the most educational and pixel-perfect Web3 adventure possible.
 

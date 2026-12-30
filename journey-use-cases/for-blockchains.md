@@ -14,7 +14,7 @@ We welcome opportunities to highlight and educate about other blockchains along 
 
 ### Why Blockchains Matter in Your Pixel Journey
 
-Understanding blockchains is foundational to everything we do. By exploring different chains, you learn about unique strengths (speed, cost, security, NFT tooling, DeFi depth), interoperability challenges, and how to navigate the growing Web3 multiverse. This hands-on education directly prepares you for the multi-chain future powered by PxPackages and the comprehensive learning experiences in our standalone PxLearn Portal.
+Understanding blockchains is foundational to everything we do. By exploring different chains, you learn about unique strengths (speed, cost, security, NFT tooling, DeFi depth), interoperability challenges, and how to navigate the growing Web3 multiverse. This hands-on education directly prepares you for the multi-chain future powered by planned PxPackages work and the PxLearn portal, both in development.
 
 ### What You'll Learn About Blockchains
 
@@ -31,7 +31,7 @@ Understanding blockchains is foundational to everything we do. By exploring diff
 - **Compare Ecosystems**: Notice how different chains handle NFTs, DeFi, and community — this builds real comparative understanding.
 - **Stay Curious**: Follow new chain developments and how they might integrate with future Pixel Journey phases.
 - **Contribute Knowledge**: Share what you learn in Discord — helping others is part of the journey.
-- **Connect to the Bigger Picture**: Every blockchain you explore strengthens your ability to participate in PxPackages-powered experiences and the PxLearn Portal.
+- **Connect to the Bigger Picture**: Every blockchain you explore strengthens your ability to participate in planned PxPackages experiences and the PxLearn portal, both in development.
 
 **Get in touch:** Create a ticket in our Discord or email support@pixeljourney.xyz if you'd like to collaborate or be featured.
 

@@ -19,7 +19,7 @@ The **PXJ Writers Program** is Pixel Journey's own content creation initiative. 
 Community members can write articles, tutorials, or explainers on topics relevant to Pixel Journey (crafting, staking, tools, strategies, etc.). Contributions are reviewed and, when accepted, may be featured in our documentation or rewarded through the ecosystem.
 
 ## Pixel Journey Relevance
-This program is directly tied to the Pixel Journey mission of education and community building. It complements our official GitBook docs and PxLearn portal. Contributing to or reading content from the Writers Program is an excellent way to deepen your understanding while helping others on their journey.
+This program is directly tied to the Pixel Journey mission of education and community building. It complements these docs. PxLearn is in development and is not a current learning portal; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. Contributing to or reading content from the Writers Program is an excellent way to deepen your understanding while helping others on their journey.
 
 ## Getting Involved
 - Watch for official calls for writers in our Discord

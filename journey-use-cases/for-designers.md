@@ -12,12 +12,12 @@ While some advanced design collaboration features are still in development (and 
 
 ### Why Design Matters in Pixel Journey
 
-Great design turns mechanics into memorable experiences. Whether it's crafting beautiful pixel art, intuitive interfaces for future tools, or educational visuals for the PxLearn Portal, designers help make Web3 more accessible, enjoyable, and pixelicious. Your work can directly influence how newcomers learn and how the community engages with our sustainable economy, governance, and multi-chain explorations.
+Great design turns mechanics into memorable experiences. Whether it's crafting beautiful pixel art, intuitive interfaces for future tools, or educational visuals for the planned PxLearn portal, which is in development, designers help make Web3 more accessible, enjoyable, and pixelicious. Your work can directly influence how newcomers learn and how the community engages with our sustainable economy, governance, and multi-chain explorations.
 
 ### What Designers Can Expect
 
 - Opportunities to contribute pixel art, UI/UX concepts, and visual systems that integrate with our Pixals, ingredients, and future collectibles
-- Collaboration on educational materials and visuals for guides, the PxLearn Portal, and community resources
+- Collaboration on educational materials and visuals for guides, the planned PxLearn portal, and community resources
 - Input on how PxPackages-powered experiences look and feel (as development progresses)
 - Recognition and potential revenue share models similar to our artist partnerships
 - A supportive community where feedback and ideas are welcomed at all levels

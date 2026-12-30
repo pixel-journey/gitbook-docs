@@ -33,7 +33,7 @@ Via Waxblock, or NFT inventory viewers, you may be able to get some insights int
 
 ## Why These Airdrops Matter for Your Pixel Journey
 
-Monthly airdrops are more than just free stuff — they are a live lesson in sustainable tokenomics, probability, strategic holding, and community rewards. By participating, you learn how incentives work in Web3, how to plan around mechanics (unstaking timing), and how holding early assets can compound value over the longer journey. This directly prepares you for future PxPackages-powered experiences and the PxLearn Portal.
+Monthly airdrops are more than just free stuff — they are a live lesson in sustainable tokenomics, probability, strategic holding, and community rewards. By participating, you learn how incentives work in Web3, how to plan around mechanics (unstaking timing), and how holding early assets can compound value over the longer journey. This directly prepares you for future PxPackages-powered experiences and the planned PxLearn portal, which is in development.
 
 ## Airdrops Per Pixal Held
 

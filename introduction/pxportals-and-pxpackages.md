@@ -12,17 +12,17 @@ These portals are in development. They are not current tools. Check [pixeljourne
 
 A growing collection of focused portals, each planned for a specific part of the journey:
 
-- **PxLearn** — The ultimate educational hub (this docs site is the foundation; full interactive portal coming soon with visuals, quizzes, progress tracking).
+- **PxLearn** — Planned educational hub. These docs remain the public learning pages. PxLearn is in development.
 - **PxWallet** — Planned wallet. Not available today. Use Anchor or My Cloud Wallet.
 - **PxSwap** — Planned swap tools. Not available today. Use Alcor or TacoSwap.
-- **PxMarket** — Our native marketplace experience (coming soon — a true Pixel Journey-first trading hub, complementing AtomicHub).
-- **PxHot** — Trending, discovery, and "what's hot" in the Pixel community and ecosystem.
-- **PxDie** — Fun, game-like experiences and simulations (teaser: think playful on-chain interactions).
-- **PxSim** — Simulation tools for testing strategies, blends, staking, etc.
-- **PxTD** — (Teaser/To Be Revealed — part of the creative/experiential suite).
-- **PxTools** — The Swiss Army knife portal: A collection of smaller, focused tools and mini-portals for Web3/Antelope/Pixel Journey actions. Think single-purpose utilities or grouped toolkits for common tasks (account management, resource tools, analytics snapshots, etc.). Multiple lightweight portals under one roof for maximum usability.
+- **PxMarket** — Planned marketplace. Not available today. Use AtomicHub or NFTHive.
+- **PxHot** — Planned community voting and discovery portal. In development.
+- **PxDie** — Planned game-like experiences. In development.
+- **PxSim** — Planned simulation tools. In development.
+- **PxTD** — Planned tower-defence concept. In development.
+- **PxTools** — Planned collection of smaller utilities. In development.
 
-**Coming Soon**: Refined live sites for all PxPortals with beautiful design, mobile-first UX, and deep Pixel Journey integration. We'll reveal polished versions progressively.
+These portals are not live sites. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 
 ## PxPackages — The Modular Foundation
 
@@ -32,8 +32,8 @@ More details and technical deep-dives will drop as the portals launch. For now, 
 
 ## How This Fits Your Pixel Journey
 
-These tools are designed to make your life easier — whether minting, trading, learning, or just vibing with the community. They complement (and in some cases will surpass) existing ecosystem tools while staying true to WAX's strengths and our unique Pixel flavor.
+When a portal ships, it is meant to sit beside live WAX tools such as Anchor, AtomicHub, and Alcor. Until then, use those live tools. Check [pixeljourney.xyz](https://pixeljourney.xyz) for product status.
 
-Stay tuned in Discord and on X for launch announcements. The future is pixelicious! 🚀
+Stay tuned in Discord and on X for launch announcements.
 
 *Pixel Journey — Understanding the Universe, one pixel (and one beautifully designed portal) at a time.*

@@ -10,7 +10,7 @@ At the heart of this vision sits **Px Portals** — the connectivity and orchest
 
 ## What Are Px Portals?
 
-Px Portals is the intelligent connectivity layer that ties together all Pixel Journey experiences — both the platforms you use today (PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, PxHot) and the ones still coming.
+Px Portals is the planned connectivity layer for Pixel Journey experiences. PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, and PxHot are in development. They are not platforms you can use today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 
 Instead of each dApp operating in isolation, Px Portals enables them to **share context, state, identity, and assets** in a secure, user-friendly way. It is the foundation that turns a collection of great tools into one cohesive, living ecosystem.
 

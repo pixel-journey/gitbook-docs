@@ -8,7 +8,7 @@ One of the most powerful aspects of **Px Packages & Px Portals** is the ability 
 
 ## 🎯 Why Shared State Matters
 
-When users move between PxLanding, PxLearn, PxWallet, PxStaking, PxHot, PxMarket, and future experiences, they should not have to start from scratch every time. Shared state allows the ecosystem to feel cohesive and intelligent:
+When those planned portals exist, moving between PxLanding, PxLearn, PxWallet, PxStaking, PxHot, and PxMarket should not force a user to start from scratch every time. Those products are in development. Shared state allows the ecosystem to feel cohesive and intelligent:
 
 - Your current staking positions, Arena Power, and learning progress can influence what you see and what options are available in other portals.
 - Achievements and badges earned in one place can be recognized across the suite.
