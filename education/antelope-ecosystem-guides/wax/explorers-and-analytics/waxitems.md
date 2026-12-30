@@ -4,6 +4,8 @@
 
 # 🔎 WaxItems.com on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Always use official or well-known explorers. Be cautious of fake sites. Verify data across multiple sources when making important decisions. DYOR.
 

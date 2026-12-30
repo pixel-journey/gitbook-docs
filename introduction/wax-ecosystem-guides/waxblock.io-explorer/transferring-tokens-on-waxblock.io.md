@@ -6,13 +6,15 @@ description: >-
 
 # Transferring tokens on Waxblock.io
 
+Last reviewed: Dec 2026
+
 {% embed url="https://waxblock.io/wallet" %}
 [https://waxblock.io/wallet](https://waxblock.io/wallet)
 {% endembed %}
 
 The first item of our Wallet Navigation is "**Transfer Tokens"** which is the page and tool for transfering tokens via Waxblocks.&#x20;
 
-<figure><img src="../../../.gitbook/assets/image (193).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (193).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 Transfer UI-Form Description:
 

@@ -1,19 +1,23 @@
 ---
-description: Stake PXJ -> Earn PXJ!
+description: PXJ single-token staking on Pepperstake.
 ---
 
 {% hint style="info" %}
-**Status (checked 30 Dec 2026):** pepperstake.com is parked; pepperstake.online loaded; the contract still processed withdrawals. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+**Status (checked 30 Dec 2026):** pepperstake.com is parked; [pepperstake.online](https://pepperstake.online) returned HTTP 200; pool 203 returned HTTP 200; the `pepperstake` contract processed a withdraw on 28 Dec 2026. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# Pepperstake $PXJ Staking Farms
+# Pepperstake PXJ staking farms
 
-<figure><img src="../../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
+Last reviewed: Dec 2026
 
-On Pepperstake we have our PXJ single token staking farm here, where you can stake your tokens and take part in daily token rewards. You don't need to pair your PXJ staked here with any other tokens, however there's a catch: here there's a unstaking period which means that 72 hrs go by from when you decide to unstake till you can withdraw your PXJ position from Pepperstake again once you decide to take it out again 😉👀
+Use [pepperstake.online](https://pepperstake.online), not the parked `pepperstake.com` domain.
 
-Make sure to take a look at the estimated payout per 1k PXJ staked, and the total staked PXJ at the farm page here below, the image from this docs page might be out of date, however 3.5M PXJ locked leaves the daily rewards to around a 350% APR at the time of writing:
+The PXJ pool URL that these docs have used is:
 
-{% embed url="https://pepperstake.online/pool/203" %}
 [https://pepperstake.online/pool/203](https://pepperstake.online/pool/203)
-{% endembed %}
+
+The site is a JavaScript app. This page does not quote a live APR, TVL, or unstaking timer. Read those figures on the pool page after you connect a wallet. Older copies of this page quoted about 3.5 million PXJ locked and a 350% APR. Those figures are not rechecked here.
+
+The older note that unstaking takes 72 hours may still be how this pool works. Confirm the timer on the live pool before you stake.
+
+<figure><img src="../../../.gitbook/assets/image (98).png" alt="Older Pepperstake PXJ pool screenshot"><figcaption><p>Older Pepperstake pool screenshot. Read the live pool for current numbers.</p></figcaption></figure>

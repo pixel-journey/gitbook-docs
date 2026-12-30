@@ -4,6 +4,8 @@
 
 # 💰 DeFi and Yield on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > DeFi on WAX (and everywhere) carries risks including smart contract vulnerabilities, impermanent loss, and rug pulls. Always DYOR thoroughly, start small, and never invest more than you can afford to lose. Be especially cautious with new or high-value projects.
 
@@ -45,7 +47,7 @@ TacoSwap is another popular DEX with strong farming and staking features.
 4. Start with a tiny test position to confirm everything works and understand the mechanics.
 5. Review all transaction details carefully before confirming.
 6. Monitor your position regularly on explorers and the platform dashboard.
-7. Revoke approvals regularly after use.
+7. Read every signed action. WAX has no ERC-20 approval to revoke.
 8. Withdraw or rebalance positions thoughtfully when rates or conditions change.
 
 ## Pixel Journey Relevance

@@ -1,17 +1,24 @@
-# 🏠 WAX Ecosystem Guides — Redirect to Pixel-Perfect Education Hub
+# WAX ecosystem guides
 
-**🚨 Important Update!**
+Last reviewed: Dec 2026
 
-The complete, curated, and fully linked **WAX Ecosystem Guides** have been moved to our **Education section** for better new-user onboarding flow (basics first, then advanced mastery).
+These illustrated guides sit next to the shorter Education pages. Start with [WAX 101](../../education/getting-set-up-on-wax/wax-101.md) and [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
 
-## ➡️ Go to the New Pixel-Perfect Hub:
+## Use now
 
-**[🏠 WAX Ecosystem Guides Hub (Education)](https://github.com/pixel-journey/gitbook-docs/tree/main/education/wax-ecosystem-guides)**
+- Wallets: [Anchor](anchor-wallet/README.md), [My Cloud Wallet](cloud-wallet/README.md)
+- Markets: [AtomicHub](atomichub/README.md), [NFTHive](nfthive/README.md)
+- DEXes: [Alcor](alcor-exchange-dex/README.md), [TacoSwap](tacoswap-dex/README.md), [A-DEX](a-dex/README.md), [wax.fun](wax.fun/README.md)
+- Explorers: [waxblock.io](waxblock.io-explorer/README.md), [WaxItems](waxitems.com-explorer.md), [EOS Authority](eosauthority.com-explorer.md)
+- Bridge: [Cloud Wallet Bridge](cloud-wallet-bridge/README.md)
+- Funding: [WAX Labs](waxlabs.md)
+- FAQ: [WAX Discord FAQ](common-questions-from-the-official-wax-discord-faq/README.md)
 
-(or in the published GitBook docs under Education).
+## Historical
 
-This old location now serves as archive/reference. All subfolder content (alcor-exchange-dex, atomichub, neftyblocks, waxblock.io-explorer, etc.) remains fully intact and linked from the new hub.
+- [NeftyBlocks](neftyblocks/README.md) — front end down on 30 Dec 2026
+- [WAX DAO](waxdao/README.md) — waxdao.io returned 403
+- [wax.bloks.io](wax.bloks.io-explorer.md) — redirects to the XPR explorer
+- [$WOMBAT rewards](atomichub/usdwombat-rewards.md)
 
-**1050+ days strong — navigation now px-perfect!**
-
-*Pixel Journey — One pixel at a time.*
+PFPWizard, Uncut, F12Key, WAX On Edge, and Wombat how-tos stay out of the live navigation. The status page covers those projects.

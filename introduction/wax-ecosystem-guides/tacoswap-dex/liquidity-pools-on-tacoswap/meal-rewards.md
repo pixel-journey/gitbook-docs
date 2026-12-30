@@ -1,5 +1,7 @@
 # MEAL Rewards
 
+Last reviewed: Dec 2026
+
 {% embed url="https://swap.tacocrypto.io/meal" %}
 [https://swap.tacocrypto.io/meal](https://swap.tacocrypto.io/meal)
 {% endembed %}
@@ -10,4 +12,4 @@ Only Token Contract creators/owners can create MEAL rewards with their tokens as
 
 Occasionally there's a few ways to win extraordinary TACO token rewards for MEAL pools as well, either via TACOG Governance votes, or via being a top staked SALSA pool.
 
-<figure><img src="../../../../.gitbook/assets/image (171).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (171).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>

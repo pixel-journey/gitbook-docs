@@ -6,6 +6,8 @@ description: >-
 
 # WAX Account Activity
 
+Last reviewed: Dec 2026
+
 **For My Cloud Wallet users:**
 Visit your dashboard at [https://mycloudwallet.com/dashboard](https://mycloudwallet.com/dashboard) and click on **"Activity"** right below your balance.
 

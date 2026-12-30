@@ -4,8 +4,10 @@
 
 # 📦 Other Projects on WAX
 
+Last reviewed: Dec 2026
+
 {% hint style="warning" %}
-**Status (checked 30 Dec 2026):** [https://uncut.network](https://uncut.network) and [https://f12key.com](https://f12key.com) did not complete a connection. The older Uncut and F12Key guides are not in the current navigation. The WaxLabs guide is also unpublished until its current URL is rechecked.
+**Status (checked 30 Dec 2026):** [https://uncut.network](https://uncut.network) and [https://f12key.com](https://f12key.com) did not complete a connection. The older Uncut and F12Key guides are not in the current navigation. WAX Labs is the funding program at [labs.wax.io](https://labs.wax.io/).
 {% endhint %}
 
 > **⚠️ Important Safety Note**  
@@ -25,10 +27,10 @@ Uncut provides special NFT experiences and unique mechanics on WAX.
 
 The Uncut site could not be loaded on 30 Dec 2026.
 
-### WaxLabs
-A development and testing lab useful for builders and advanced users experimenting with WAX smart contracts and tools.
+### WAX Labs
+WAX Labs funds ecosystem proposals. It is not a testing lab.
 
-The WaxLabs guide stays unpublished until its current URL is rechecked.
+[Read the WAX Labs guide](../../../../introduction/wax-ecosystem-guides/waxlabs.md)
 
 ### WAX Governance
 Understanding Block Producers, OIG, and the RFP system on WAX.

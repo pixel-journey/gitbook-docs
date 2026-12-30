@@ -4,6 +4,8 @@ description: 'Q: Where can I acquire WAXP?'
 
 # Purchasing WAXP on WAX Blockchain
 
+Last reviewed: Dec 2026
+
 **To buy WAXP:**
 
 1. In WAX Cloud Wallet, click the **"Buy WAXP"** buttons on either panel.

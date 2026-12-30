@@ -1,15 +1,20 @@
 ---
-description: >-
-  Bridging a collection to/from Wax is easier than you'd think! Only takes a few
-  minutes and steps.
+description: Enable a collection on the WAX Cloud Wallet Bridge.
 ---
 
 # NFT Collection Bridge Setup
 
-<figure><img src="../../../.gitbook/assets/image (170).png" alt=""><figcaption></figcaption></figure>
+Last reviewed: Dec 2026
 
-First step is selecting the blockchains you want to send from -> to, and selecting a collection that your wallet owns. Once this is done, you are prompted with a TX to sign to start the bridging process.
+Only the collection owner can enable bridging for a collection.
 
-Once the bridging setup for the collection has processed, it becomes claimable on the next tab "Claim Collection" where a TX needs to be signed from the wallet of the blockchain where the collection becomes minted.
+1. Open [bridge.mycloudwallet.com](https://bridge.mycloudwallet.com/).
+2. Choose origin and destination chains and a collection your account owns.
+3. Sign the setup transaction.
+4. Claim the collection on the destination chain from a wallet on that chain.
 
-Once this is completed, the NFT Bridge becomes available for asset owners of the bridged collection in both directions via the MyCloudWallet Bridge.
+After setup, holders can bridge individual assets. Until a holder bridges an asset, that asset is not minted on the destination collection.
+
+Destination-chain setup can require that chain’s native fee.
+
+<figure><img src="../../../.gitbook/assets/image (170).png" alt="Collection bridge setup screen"><figcaption><p>Collection bridge setup.</p></figcaption></figure>

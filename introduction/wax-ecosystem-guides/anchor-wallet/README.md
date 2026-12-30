@@ -11,7 +11,9 @@ It is especially well-suited for collectors managing Pixals, traders, and anyone
 > **Current Recommendation**: Get a free Anchor Wallet easily through the onboarding flow on AtomicHub. This is the smoothest and most recommended path right now.
 
 ## Getting Started
-1. Visit the official site: [greymass.com/anchor](https://greymass.com/anchor)
+Last reviewed: Dec 2026
+
+1. Visit the official site: [anchorwallet.io](https://anchorwallet.io) (`greymass.com/anchor` redirects there)
 2. Download the desktop app (recommended for most users) or mobile app.
 3. Create a new account or import an existing one using your private keys or seed phrase.
 4. Connect to the WAX mainnet.

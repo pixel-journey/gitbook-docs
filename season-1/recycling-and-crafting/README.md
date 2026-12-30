@@ -8,7 +8,7 @@ A core recurring mechanic in Pixel Journey is **recycling** (blending) of NFTs a
 
 The Pixal PFPs serve as the primary key to unlock the Pixel Journey economy in Season 1 through their near-exclusive access to PixelPacks. Our $PXJ token is a core resource required at every step of the recycling and crafting routes.
 
-<figure><img src="../../.gitbook/assets/pixel_journey_pack_002_500x500 (1).gif" alt=""><figcaption><p>Pixel Ingredient Pack</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pixel_journey_pack_002_500x500 (1).gif"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Pixel Ingredient Pack</p></figcaption></figure>
 
 Pixal PFPs can be recycled (blended) into Pixel Ingredient Pack NFTs. These packs can then be unpacked to claim 10 Pixel Ingredient NFTs, starting your crafting journey.
 

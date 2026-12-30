@@ -4,6 +4,8 @@
 
 # 🔄 A-DEX on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Always verify contract addresses and use well-known, audited DEXes. Be cautious of fake tokens and phishing sites. Start with small amounts when testing new liquidity pools or tokens. DYOR.
 
@@ -22,7 +24,7 @@ A-DEX can be useful for efficient token movement and DeFi experimentation on WAX
 
 - Compare rates with Alcor and TacoSwap before large swaps.
 - Be cautious of new or low-liquidity tokens.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Start with small test swaps when exploring new pools.
 - Use hardware wallets for significant holdings when possible.
 

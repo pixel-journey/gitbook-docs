@@ -35,7 +35,7 @@ Breeding, progression, and power/gem systems seen on PFPWizard are conceptually 
 ## Security & Best Practices
 - Start with small positions when exploring any paid features.
 - Carefully review all transaction details.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Monitor for any changes in platform features or reliability.
 
 **For Collection Owners**: When using platforms with advanced collection mechanics, you may encounter requests involving **notify authority** or other collection-level permissions. These are different from regular token approvals and carry specific considerations. See:

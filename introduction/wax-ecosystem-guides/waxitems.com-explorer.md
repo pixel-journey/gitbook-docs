@@ -1,5 +1,7 @@
 # WaxItems.com Explorer & Tools — Lightweight WAX Asset Explorer (2026)
 
+Last reviewed: Dec 2026
+
 **WaxItems.com** is a fast, lightweight explorer and portfolio tool for the WAX blockchain. It serves as an excellent alternative or complement to heavier explorers like Waxblock.io, especially during high traffic periods. It focuses on quick NFT and asset lookups, portfolio tracking, and user-friendly interfaces — ideal for daily use by collectors and traders.
 
 ## Why WaxItems Matters for Pixel Journey Users

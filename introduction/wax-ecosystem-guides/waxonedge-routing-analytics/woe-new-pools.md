@@ -10,4 +10,4 @@ description: >-
 [https://waxonedge.app/analytics/listings](https://waxonedge.app/analytics/listings)
 {% endembed %}
 
-<figure><img src="../../../.gitbook/assets/image (67).png" alt=""><figcaption><p>A feed of the latest token pools being created across the various different WAX Exchange and LP Tool Providers</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (67).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>A feed of the latest token pools being created across the various different WAX Exchange and LP Tool Providers</p></figcaption></figure>

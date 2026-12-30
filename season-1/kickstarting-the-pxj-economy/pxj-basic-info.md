@@ -18,17 +18,16 @@ By following this model each Season along the way will slowly have a lower alloc
 
 ### PXJ Analytic pages:
 
-* Find PXJ onchain (on Wax.bloks.io, an otherwise generally deprecated blocks viewer):
-  * [https://wax.bloks.io/tokens/PXJ-wax-pixeljourney](https://wax.bloks.io/tokens/PXJ-wax-pixeljourney)
+* Find PXJ on chain:
+  * [https://waxblock.io](https://waxblock.io) (search the `pixeljourney` contract and PXJ token)
+  * [Alcor PXJ analytics](https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney)
 * PXJ/WAX Alcor Pools stats and analytics:&#x20;
 
-{% embed url="https://alcor.exchange/analytics/pools/1195" %}
-[https://alcor.exchange/analytics/pools/1195](https://alcor.exchange/analytics/pools/1195)
+{% embed url="https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney" %}
+[https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney](https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney)
 {% endembed %}
 
-* WaxOnEdge PXJ Analytics:&#x20;
-
-{% embed url="https://waxonedge.app/analytics/token/PXJ_pixeljourney" %}
+* WAX On Edge analytics are omitted. `waxonedge.app` did not serve the product on 30 Dec 2026.
 
 
 
@@ -60,16 +59,16 @@ By following this model each Season along the way will slowly have a lower alloc
 
 * Alcor Farm Link:
 
-<figure><img src="../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (165).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
-{% embed url="https://alcor.exchange/farm" %}
-[https://alcor.exchange/farm](https://alcor.exchange/farm)
+{% embed url="https://alcor.exchange/v/wax/swap/farms" %}
+[https://alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms)
 {% endembed %}
 
 {% hint style="info" %}
-* Manage Alcor LP position from [https://alcor.exchange/positions](https://alcor.exchange/positions)
+* Manage Alcor LP position from [https://alcor.exchange/v/wax/swap/positions](https://alcor.exchange/v/wax/swap/positions)
 * **When opening a PXJ/WAX position make sure to pick Fee type: 1% (the other pools are not yet setup)**
-* Your position needs to be actively 'staked' to Alcor Farms from the [https://alcor.exchange/farm](https://alcor.exchange/farm) site before you start generating farming rewards! Click the "stake" button if you see the red "Not Staked" message on the token list
+* Stake the LP position on [https://alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms) if the farm requires it. Confirm the live farm before you add liquidity.
 {% endhint %}
 
 

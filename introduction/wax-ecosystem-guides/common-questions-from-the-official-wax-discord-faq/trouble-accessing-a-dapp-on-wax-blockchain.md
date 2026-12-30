@@ -4,6 +4,8 @@ description: 'Q: I''m having issues opening my preferred dApp page. What should 
 
 # Trouble Accessing a dApp on WAX Blockchain
 
+Last reviewed: Dec 2026
+
 Try these troubleshooting steps in order:
 
 1. Double-check that you’re using the correct URL.

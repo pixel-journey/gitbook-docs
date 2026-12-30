@@ -1,5 +1,7 @@
 # ❓ Common WAX Questions (Official Discord FAQ)
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > This page summarizes commonly asked questions from the official WAX Discord. Always verify the latest official information, as network rules and best practices can evolve. DYOR.
 

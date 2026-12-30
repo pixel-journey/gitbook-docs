@@ -6,6 +6,8 @@ description: >-
 
 # CPU Availability Update on WAX Blockchain
 
+Last reviewed: Dec 2026
+
 Even after 24 hours, your CPU may not have fully refreshed if the network is very busy. High overall activity on WAX means CPU is more scarce, so regeneration can feel slower.
 
 **Tips:**

@@ -1,30 +1,19 @@
 ---
-description: Analytics & Portfolio Tracking on Alcor Exchange
+description: Use Alcor analytics and portfolio pages on the current WAX paths.
 ---
 
-# 📊 Analytics on Alcor — Track Your DeFi Performance Like a Pro
+# Analytics on Alcor
 
-Knowledge is power in Web3! Alcor provides built-in analytics to help you monitor your trades, liquidity positions, farms, and overall portfolio health.
+Last reviewed: Dec 2026
 
-## What Analytics Does Alcor Offer?
-- **Portfolio Overview**: See all your tokens, LP positions, staked assets, and estimated value in one dashboard.
-- **Trade History**: Full history of swaps, spot orders, and transfers.
-- **Farm Performance**: Track rewards earned, APR history, and impermanent loss estimates.
-- **Pool Analytics**: Depth charts, volume, liquidity, and fee data for every market.
-- **ROI Calculators**: Tools to project earnings from providing liquidity or staking.
+On 30 Dec 2026 these paths returned HTTP 200:
 
-## How to Access & Use
-1. Connect your wallet on [alcor.exchange](https://alcor.exchange/)
-2. Go to **Portfolio**, **Analytics**, or **Dashboard** tab
-3. Explore charts, tables, and export options
-4. Use filters for specific time periods or assets (great for tax tracking!)
+- [alcor.exchange/v/wax/analytics](https://alcor.exchange/v/wax/analytics)
+- [alcor.exchange/v/wax/portfolio](https://alcor.exchange/v/wax/portfolio)
+- [PXJ token analytics](https://alcor.exchange/v/wax/analytics/tokens/pxj-pixeljourney)
 
-## Pixel Journey Power Tips
-- Track your $PXJ holdings and LP positions alongside your Pixal collection value.
-- Use analytics before entering new farms to compare real yields vs advertised APR.
-- Combine with our [Waxonedge Routing Analytics](https://github.com/pixel-journey/gitbook-docs/tree/main/introduction/wax-ecosystem-guides/waxonedge-routing-analytics) for even deeper DeFi insights.
-- Export data regularly — perfect for reviewing your 1050+ day journey progress.
+Use analytics to inspect pool liquidity, token pages, and your own positions. Treat displayed APRs and volumes as that site’s figures for that moment.
 
-**Pro Move**: Screenshot your portfolio milestones and share in Discord for community accountability!
+WAX On Edge did not serve its product on 30 Dec 2026, so this page no longer sends you there.
 
-*Data-driven pixeling leads to legendary bags.* 📊🔥
+Connect a wallet only on `alcor.exchange`. Analytics pages do not need your keys.

@@ -36,7 +36,7 @@ You will need a small amount of XPR for transaction fees. You can acquire it on 
 - Begin with well-known dApps and marketplaces on XPR.
 - Use trusted explorers to verify transactions and contracts.
 - Start with tiny test transactions and positions.
-- Revoke token approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ### 4. Security Best Practices on XPR
 

@@ -6,6 +6,8 @@ description: >-
 
 # Fluctuations in Available CPU on WAX Blockchain
 
+Last reviewed: Dec 2026
+
 CPU availability on WAX fluctuates based on overall network activity. When the blockchain is busier, CPU becomes more scarce, so you receive less CPU per staked WAXP.
 
 To check how much CPU a specific transaction will use, you can use any of the block explorers mentioned in other guides.

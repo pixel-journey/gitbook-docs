@@ -36,7 +36,7 @@ _Tip:_ The first league quest grants you 1k PAW for just doing 1 tap!
 
 * **Recruit quests:** Also seasonal quests, that earn you PAW per number of recruits you've invited to the WUFFI Tap Platform.
 
-<figure><img src="../../../.gitbook/assets/image (188).png" alt="" width="188"><figcaption><p>Quests Page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (188).png"  alt="Illustration from the Pixel Journey docs" width="188"><figcaption><p>Quests Page</p></figcaption></figure>
 
 ### Mine:
 
@@ -44,7 +44,7 @@ Where the manually tapping action happens!
 
 <div data-full-width="false">
 
-<figure><img src="../../../.gitbook/assets/image (185).png" alt="" width="188"><figcaption><p>Mining Page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (185).png"  alt="Illustration from the Pixel Journey docs" width="188"><figcaption><p>Mining Page</p></figcaption></figure>
 
 </div>
 
@@ -63,7 +63,7 @@ On the Boosts Page you can find "**daily boosts**", which reset every day at 12p
 * Nitro Taps: Boosting your tapping power by 500% for 20 seconds, with no energy cost per tap
 * Energy Instant Fill: refills your energy to your limit Each of these can be used 3 times a day for free. (Accumulating a good amount of seasonal boost upgrades without the daily boosts of each day, is most advisable)
 
-<figure><img src="../../../.gitbook/assets/image (186).png" alt="" width="375"><figcaption><p>Boosts Page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (186).png"  alt="Illustration from the Pixel Journey docs" width="375"><figcaption><p>Boosts Page</p></figcaption></figure>
 
 PAWs can also be utilized to upgrade your tapping power for the in three different **seasonal lasting boosts:**
 
@@ -81,4 +81,4 @@ The level 1 tapbot only requires PAW, and is most advised to keep running (and k
 
 The PAW accumulated by the TapBot needs to be claimed from it, (so that may also be something worth keeping in mind, if just a few PAW short for an upgrade or so)
 
-<figure><img src="../../../.gitbook/assets/image (187).png" alt=""><figcaption><p>TapBot page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (187).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>TapBot page</p></figcaption></figure>

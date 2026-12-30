@@ -4,7 +4,7 @@ description: 'Updated 2026 Pixel Journey Roadmap - Flexible milestone-driven pha
 
 # 🗺️ Roadmap
 
-<figure><img src="../.gitbook/assets/freemium-microtransaction.gif" alt=""></figure>
+<figure><img src="../.gitbook/assets/freemium-microtransaction.gif"  alt="Illustration from the Pixel Journey docs"></figure>
 
 **Pixel Perfect Update - June 2026**
 

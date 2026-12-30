@@ -13,7 +13,7 @@ Emerging chains may have platforms supporting token creation, staking, farming, 
 - Always verify the latest status and reputation of any platform.
 - Start with very small test positions or actions when exploring new tools.
 - Double-check all transaction details and contracts.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Be extremely cautious of platforms that are new or have undergone recent changes.
 
 ## Pixel Journey Relevance

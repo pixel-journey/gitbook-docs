@@ -4,6 +4,8 @@
 
 # 🏛️ WaxDAO on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > WaxDAO involves staking, farming, and token creation features. Always DYOR thoroughly, start with small amounts, and verify current platform status before committing assets. Some platforms have had ownership changes that affected reliability.
 
@@ -29,7 +31,7 @@ While not a primary marketplace, it offers useful yield and creation tools that 
 - Always verify the latest status and reputation of the platform.
 - Start with small test positions when exploring new farms or pools.
 - Double-check all transaction details and contracts.
-- Revoke approvals regularly.
+- Read every signed action. WAX has no ERC-20 approval to revoke.
 - Be cautious of platforms that have undergone significant ownership or operational changes.
 
 **For Collection Owners & Token Creators**: When using platforms that involve collection or token permissions, be aware of **notify authority** and other collection-level permissions. These differ from regular token approvals. See:
@@ -37,6 +39,6 @@ While not a primary marketplace, it offers useful yield and creation tools that 
 → [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
-WaxDAO can be useful for specific staking and token creation needs. Combine it thoughtfully with PxWallet, PxStaking, and PxMarket for the best Pixel Journey experience. Always prioritize security and understanding over chasing high yields.
+The WAX DAO website returned HTTP 403 on 30 Dec 2026. Treat the how-tos as historical. PxWallet, PxStaking, and PxMarket are unreleased and are not substitutes you can open today.
 
 *Educational content only. Always DYOR. Not financial advice.*

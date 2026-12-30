@@ -1,5 +1,7 @@
 # WAX OIG
 
+Last reviewed: Dec 2026
+
 The Wax OIG (Office of Inspector General) is a core part of the Wax Network governance, designated to reviewing/designing/maintaining:
 
 * Network Guidelines

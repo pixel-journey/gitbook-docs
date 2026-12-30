@@ -1,5 +1,7 @@
 # Personalizing your AH Profile
 
+Last reviewed: Dec 2026
+
 From the top of your inventory profile you can click the big orange "Customize Profile" button to customize your AH profile, allowing you to:
 
 * [Customize your Public Profile](https://atomichub.io/settings#public)

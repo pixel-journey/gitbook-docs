@@ -1,5 +1,7 @@
 # Minting NFTs via AH
 
+Last reviewed: Dec 2026
+
 After the first steps of:
 
 * Creating the collection
@@ -16,7 +18,7 @@ From here you need to select your desired Category and Template (or choose to cr
 
 As all the Attribute Details will automatically be filled out/equal between all your Templates, then there's no more needed, and by clicking "Create" the asset is ready to be minted.
 
-<figure><img src="../../../../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (32).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 The assets will appear nearly instantly in your wallet after creation, but it can take up to a few minutes for the mint numbers to appear on them.
 

@@ -8,7 +8,7 @@ description: The Buy/Sell rewards from PFPWizard PFP Market shopping!
 [https://www.pfpwizard.xyz/gems/](https://www.pfpwizard.xyz/gems/)
 {% endembed %}
 
-<figure><img src="../../../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (39).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 There are 6 different gem tiers going from Astral to Celestral as seen on the img above, where each of them carry increasingly higher Magic Power weight.
 

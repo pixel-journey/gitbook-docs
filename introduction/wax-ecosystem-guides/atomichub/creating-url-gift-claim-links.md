@@ -1,16 +1,18 @@
 # Creating URL Gift Claim-links
 
+Last reviewed: Dec 2026
+
 By creating URL Gift Claim-links on AH you can easily give away/share any NFTs you own to anybody else who has a Wax account they can log into AH to claim the link with.
 
 This is all free of cost, and only takes a few seconds to do, and you begin from [your inventory on Atomichub](your-inventory-on-atomichub.md):
 
 <div>
 
-<figure><img src="../../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (6) (1).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
  
 
-<figure><img src="../../../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (7) (1).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 </div>
 
@@ -21,11 +23,11 @@ You start by one of two options:
 
 Both options bring you to the Gift Link creation interface, where you can see your selected NFTs and/or change your selection.
 
-<figure><img src="../../../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (110).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 You also get the opportunity to write a "Memo" which is a short message stored on the blockchain, and that gets displayed on the gift link claim site for the receiver/opener of the link.
 
-<figure><img src="../../../.gitbook/assets/image (156).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (156).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 Once you're satisfied with your message, and the content of the gift link, click on the "Generate Gift Link" button, which will present you with a QR-code to claim the gift link or an easy to copy URL for you to copy/paste towards the receiver.
 

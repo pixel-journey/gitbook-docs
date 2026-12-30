@@ -1,28 +1,11 @@
-# 👛 PxWallet — The Pixel Journey Wallet
+# PxWallet
 
-> **⚠️ Important Safety Note**  
-> PxWallet is our own non-custodial Web3 wallet built for the Pixel Journey ecosystem. Like any wallet, security depends on how you use it. Never share your seed phrase or private keys. Use hardware wallet features when available for larger holdings.
+Last reviewed: Dec 2026
 
-**PxWallet** is the official wallet developed for the Pixel Journey ecosystem. It is designed to be a powerful, secure, and deeply integrated Web3 wallet that works across WAX (and eventually other chains via PxPortals).
+PxWallet is an **unreleased** Pixel Journey wallet. It is not available to install or use.
 
-## Key Features
+Do not send assets to anyone offering a PxWallet download, and do not treat older pages that called it the top recommended wallet as current advice.
 
-- **Native Pixel Journey Integration**: Seamless connection with PxMarket, PxStaking, PxSwap, and future PxPackages.
-- **PxVault Support**: Built-in support for PxVault — our secure key management and automation layer that unlocks advanced features based on your Pixel Journey ownership and progress.
-- **Multi-Chain Vision**: Designed with future cross-chain and multi-chain support in mind.
-- **Creator & Power User Friendly**: Tools tailored for active participants in the Pixel Journey economy (crafting, staking, trading, etc.).
+Wallets you can use on WAX today include [Anchor](anchor.md) and [My Cloud Wallet](cloud-wallet.md). Check [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) before you connect a wallet to any site.
 
-## PxVault — A Core Part of PxWallet
-PxVault is the secure key and automation layer inside PxWallet. It allows you to safely manage private keys and unlock automation features (such as advanced staking strategies or yield profiles) based on your ownership of Pixel Journey assets and achievements.
-
-This makes PxWallet not just a standard wallet, but a true companion for serious Pixel Journey participants.
-
-## Pixel Journey Recommendation
-**PxWallet is our top recommended wallet** for engaging with the full Pixel Journey ecosystem on WAX. While Anchor remains excellent for general WAX use, PxWallet offers superior integration with our tools and future features.
-
-## Getting Started
-- PxWallet is currently in active development and nearing release.
-- Watch our Discord for alpha/beta testing opportunities.
-- Once available, start with small amounts and explore the PxVault features as you progress in your Pixel Journey.
-
-*Educational content only. Always DYOR. Not financial advice.*
+The longer PxWallet vision page lives under [PxLabs](../../../../pxlabs/px-wallet/README.md). That page describes a planned product, not a live download.

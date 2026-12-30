@@ -24,7 +24,7 @@ Bridges are a key part of the long-term vision for PxPortals and cross-chain exp
 
 - Double-check all bridge URLs and contract addresses.
 - Read every transaction detail carefully before confirming.
-- Revoke approvals after use when possible.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Be extremely cautious during periods of high network activity or known bridge issues.
 
 *Educational content only. Bridging involves real risks. Always DYOR and start small. Not financial advice.*

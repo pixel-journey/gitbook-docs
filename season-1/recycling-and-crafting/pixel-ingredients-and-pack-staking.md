@@ -47,11 +47,11 @@ Ingredient Blends on Neftyblocks (24hr cooldown, requires holding a Pixal PFP)
 Ingredient Blends on WaxDAO (no cooldowns, no ownership requirement .. scroll down till you find the Ingredients)
 {% endembed %}
 
-<div><figure><img src="../../.gitbook/assets/Pixel_blue_gif.gif" alt="" width="200"><figcaption><p>Blue Pixel Ingredient</p></figcaption></figure> <figure><img src="../../.gitbook/assets/pixel_journey_pack_002_500x500.gif" alt="" width="250"><figcaption><p>Pixel Ingredient Pack</p></figcaption></figure> <figure><img src="../../.gitbook/assets/Pixel lvl 1 - Yellow (gif) 25fps 200.gif" alt=""><figcaption><p>Yellow Pixel Ingredient</p></figcaption></figure></div>
+<div><figure><img src="../../.gitbook/assets/Pixel_blue_gif.gif"  alt="Illustration from the Pixel Journey docs" width="200"><figcaption><p>Blue Pixel Ingredient</p></figcaption></figure> <figure><img src="../../.gitbook/assets/pixel_journey_pack_002_500x500.gif"  alt="Illustration from the Pixel Journey docs" width="250"><figcaption><p>Pixel Ingredient Pack</p></figcaption></figure> <figure><img src="../../.gitbook/assets/Pixel lvl 1 - Yellow (gif) 25fps 200.gif"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Yellow Pixel Ingredient</p></figcaption></figure></div>
 
 Further details on these mechanics will be announced on our Discord, so make sure to stay updated there about NFT Farm updates/setups, Pixel Ingredient packs become unpackable and their blends are enabled.
 
-<figure><img src="../../.gitbook/assets/Pixel_red_gif_25fps_200.gif" alt=""><figcaption><p>Red Pixel Ingredient</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Pixel_red_gif_25fps_200.gif"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Red Pixel Ingredient</p></figcaption></figure>
 
 
 

@@ -1,5 +1,7 @@
 # 🏛️ WAX Governance
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Governance participation on WAX involves voting for Block Producers and understanding the OIG/RFP system. Always DYOR on candidates and proposals. Governance decisions can impact the network long-term.
 

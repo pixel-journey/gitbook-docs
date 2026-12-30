@@ -1,5 +1,7 @@
 # A-DEX — Sleek DEX for Fast Swaps & Liquidity on WAX (2026)
 
+Last reviewed: Dec 2026
+
 **A-DEX** is a modern, user-friendly decentralized exchange on the WAX blockchain, known for its clean interface, fast swaps, built-in analytics, and straightforward liquidity provision. It serves as a solid alternative or complement to other WAX DEXes like Alcor or TacoSwap, with a focus on simplicity and efficiency for traders and liquidity providers.
 
 ## Why A-DEX Matters for Pixel Journey Users

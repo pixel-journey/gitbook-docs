@@ -1,24 +1,17 @@
-# Managing Wallet Resources on CloudWallet
+# Managing wallet resources on My Cloud Wallet
 
-From the ⚡ icon in the top right of your Cloud Wallet dashboard, you can quickly check and manage your account's network resources (CPU, NET, and RAM).
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
+WAX uses CPU, NET, and RAM. That is a resource model, not gas. CPU is execution time. NET is bandwidth. RAM is storage you buy and can sell. PowerUp rents CPU and NET. It does not buy RAM.
 
-Clicking **"Stake WAXP"** opens the Resources Management modal where you can easily stake or buy more resources.
+Source: [PowerUp and Resources](https://docs.wax.io/learn/getting-started/powerup-and-resources).
 
-**Note:** You cannot unstake or sell resources directly from this mini-interface. For unstaking, use the dedicated Staking Rewards page or waxblock.io.
+In My Cloud Wallet, open the resources or staking tools and check the account before you send an NFT or sign a busy dApp. Exact button labels can change; if a control is missing, use [waxblock.io](https://waxblock.io) for the same account.
 
-**Quick tips:**
-- **CPU**: Aim for at least 100–300 WAX staked for comfortable daily use (very low CPU can limit you to just a few transactions per day).
-- **NET**: 1–5 WAX staked is usually plenty for most users.
-- **RAM**: Only buy what you need. RAM price tends to decrease over time. Staying around 60–90% usage is sufficient for most activities. Many platforms (like AtomicHub) have easy in-app RAM top-up options.
+Do not treat old “100–300 WAX of CPU” figures as a live quote. RAM price moves. Read the account.
 
-<figure><img src="../../../.gitbook/assets/image (23).png" alt=""><figcaption><p>Network Resources Management Modal</p></figcaption></figure>
+More detail: [WAX 101](../../../education/getting-set-up-on-wax/wax-101.md).
 
-### Staking Rewards Page
+<figure><img src="../../../.gitbook/assets/image (22).png" alt="Cloud Wallet resources icon and balances"><figcaption><p>Older Cloud Wallet resources view.</p></figcaption></figure>
 
-The Staking Rewards section in Cloud Wallet also lets you buy/sell RAM and stake/unstake CPU & NET (for yourself or others). This is often the most convenient place for full resource management.
-
-{% hint style="info" %}
-You can check current and historical RAM prices here: [EOS Authority RAM](https://eosauthority.com/wallet/ram?network=wax)
-{% endhint %}
+<figure><img src="../../../.gitbook/assets/image (23).png" alt="Cloud Wallet resource management modal"><figcaption><p>Network resources management modal.</p></figcaption></figure>

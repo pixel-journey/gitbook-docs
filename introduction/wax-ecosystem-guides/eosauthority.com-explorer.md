@@ -1,22 +1,13 @@
 ---
-description: EOSAuthority WAX Explorer
+description: EOS Authority explorer for WAX accounts, transactions, and RAM.
 ---
 
-# EOSAuthority.com Explorer Guide (2026)
+# EOS Authority explorer
 
-**Overview**: Reliable WAX blockchain explorer for detailed transaction history, account info, and contract data. Useful for advanced users and debugging.
+Last reviewed: Dec 2026
 
-## Features
-- Transaction search by ID or account.
-- Account resource usage.
-- Contract and action details.
-- Network stats.
+[wax.eosauthority.com](https://wax.eosauthority.com) returned HTTP 200 on 30 Dec 2026.
 
-## Use for PXJ
-- Verify Pixal transactions and crafting actions.
-- Check staking and governance votes.
+Use it to inspect a WAX account, transaction, contract, or RAM market. Cross-check important reads on [waxblock.io](https://waxblock.io).
 
-## Tips
-- Combine with waxblock.io for best coverage.
-
-**Link**: [eosauthority.com/?network=wax](https://eosauthority.com/?network=wax)
+Never type a private key or recovery phrase into an explorer.

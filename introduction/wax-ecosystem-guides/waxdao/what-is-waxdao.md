@@ -1,3 +1,9 @@
+{% hint style="warning" %}
+**Historical how-to.** `waxdao.io` returned HTTP 403 on 30 Dec 2026. Contracts such as `farms.waxdao` may still be active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md). These steps are not a current click-path.
+{% endhint %}
+
+Last reviewed: Dec 2026
+
 # What is WaxDAO?
 
 WaxDAO builds tools for users and creators on WAX. And offers a series of tools to help offer easy access to great collect/contract tools for adding utility to any project.

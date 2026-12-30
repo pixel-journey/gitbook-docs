@@ -6,6 +6,8 @@ description: >-
 
 # Unintended Actions on the WAX Blockchain
 
+Last reviewed: Dec 2026
+
 Because WAX is a decentralized blockchain, there are important limitations to what support can do:
 
 - Transactions **cannot** be reversed

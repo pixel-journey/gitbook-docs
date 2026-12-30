@@ -1,3 +1,9 @@
+{% hint style="warning" %}
+**Historical how-to.** The NeftyBlocks front end did not load on 30 Dec 2026. Contracts may still be active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md). These steps are not a current click-path.
+{% endhint %}
+
+Last reviewed: Dec 2026
+
 # How to burn NFTs on Neftyblocks
 
 {% hint style="danger" %}
@@ -16,6 +22,6 @@ When an NFT is burned, the original creator gets their RAM back — **not you** 
 2. Click the three-dot menu on the NFT you want to burn.
 3. Select **"Burn NFT"** and confirm the transaction in your wallet.
 
-<figure><img src="../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (113).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 **Only proceed if you are 100% sure.**

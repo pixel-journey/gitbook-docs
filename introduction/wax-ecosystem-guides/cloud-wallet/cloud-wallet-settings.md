@@ -1,13 +1,13 @@
-# Cloud Wallet Settings
+# My Cloud Wallet settings
 
-The Settings section in Cloud Wallet lets you manage important account options, including:
+Last reviewed: Dec 2026
 
-- Security settings
-- Account claim / key export
-- Notification preferences
-- Linked social accounts
-- General account information
+Open My Cloud Wallet and use the account menu for security, devices, and recovery options. Current docs separate three credentials:
 
-Access it from the menu in your Cloud Wallet dashboard. It's a good idea to review your settings periodically, especially after claiming keys or making changes to your account.
+- Sign-in: email or Google/Apple
+- Passkey: unlocks the wallet and approves transactions
+- 12-word recovery phrase: restores the wallet
 
-For the most up-to-date options, simply log into your Cloud Wallet and explore the Settings area directly.
+A password reset restores sign-in only. It does not recreate the recovery phrase.
+
+See [Understand wallet security](https://docs.mycloudwallet.com/guides/wallet-security) and [Migrate your legacy wallet](https://docs.mycloudwallet.com/guides/migration/).

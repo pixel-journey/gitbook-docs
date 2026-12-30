@@ -4,6 +4,8 @@
 
 # 🔍 Explorers and Analytics on WAX
 
+Last reviewed: Dec 2026
+
 > **⚠️ Important Safety Note**  
 > Always use trusted, well-known explorers. Be cautious of fake explorer sites or phishing attempts. Verify important data across multiple sources when making decisions. DYOR thoroughly.
 
@@ -50,7 +52,7 @@ Various community dashboards and analytics tools exist for DeFi positions, farmi
 3. Use explorers to verify contract addresses and transaction details before interacting with any dApp.
 4. Regularly monitor your own account activity, resource usage, and permissions.
 5. Use analytics features to track staking positions, farming rewards, or marketplace activity related to Pixel Journey assets.
-6. Revoke unnecessary approvals after use.
+6. Read every signed action. Explorers do not need your keys unless you are signing.
 
 ## Pixel Journey Relevance
 Explorers and analytics tools are critical for managing Pixals, tracking staking positions (e.g., WAXDAO farms, ingredient staking), verifying marketplace activity on AtomicHub or PxMarket, and understanding resource usage. Strong familiarity with these tools helps you participate more safely and effectively in the Pixel Journey economy.

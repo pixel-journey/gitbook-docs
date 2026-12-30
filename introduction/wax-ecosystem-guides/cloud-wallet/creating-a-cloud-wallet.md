@@ -1,39 +1,20 @@
-# Creating a Cloud Wallet
+# Creating a My Cloud Wallet
 
-{% embed url="https://www.mycloudwallet.com/register" %}
-[https://www.mycloudwallet.com/register](https://www.mycloudwallet.com/register)
-{% endembed %}
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (17).png" alt=""><figcaption><p>Cloud Wallet Registration Page</p></figcaption></figure>
+Open [www.mycloudwallet.com](https://www.mycloudwallet.com) and choose **Create a wallet**. Current docs list two sign-in methods: Google or Apple, and email with a password. Facebook and Discord are not listed as current signup options.
 
-### Creating a Cloud Wallet
+Then:
 
-You have two main options when creating a Cloud Wallet:
+1. Save the 12 recovery words on paper.
+2. Choose a 12-character WAX account name.
+3. Create a passkey.
+4. Pay the account-creation fee only if the wallet asks for it, using the exact amount, destination, and memo on the payment page.
 
-1. **Social login** (Google, Facebook, or Discord) – Convenient and fast.
-2. **Email + strong password** – Slightly more secure if you use a unique, randomly generated password stored in a password manager.
+AtomicHub also has a create-wallet page at [wax.atomichub.io/create-wallet](https://wax.atomichub.io/create-wallet). Confirm the site before you connect anything.
 
-**Recommendation:** If security is your top priority, go with a fresh email + strong password. If convenience and not forgetting login details is more important, social login is fine.
+Full steps: [Create a wallet](https://docs.mycloudwallet.com/guides/create-a-wallet).
 
-**2026 Note:** Cloud Wallet is no longer always free to create. There is typically a small WAX paywall. However, free or low-cost options are occasionally available via AtomicHub (https://wax.atomichub.io/create-wallet). Check there first or ask in our Discord for current redemption codes.
+If you already have a legacy Cloud Wallet, use [migration](claiming-your-cloud-wallet-account-keys.md) instead of creating a second account.
 
-### Claiming Your Wallet Keys (Optional but Recommended)
-
-You can optionally claim your private keys. This allows you to import your account into other wallets like Anchor if you ever want more control.
-
-There are two levels:
-
-- **Soft Claim**: Get your keys while still being able to use Cloud Wallet normally.
-- **Hard Claim**: Get your keys and remove Cloud Wallet permissions (more advanced).
-
-Learn more on the dedicated page:
-
-{% content-ref url="claiming-your-cloud-wallet-account-keys.md" %}
-[claiming-your-cloud-wallet-account-keys.md](claiming-your-cloud-wallet-account-keys.md)
-{% endcontent-ref %}
-
-### Free Account Creation (Redemption Codes)
-
-New to WAX? Join our Discord, introduce yourself in the welcome channel, and we may be able to provide a redemption code or guide you to current free/low-cost creation options via AtomicHub. 🚀
-
-**Pixel Journey Tip:** Cloud Wallet is great for beginners. Once comfortable, consider claiming keys and moving to Anchor for more control and security as you progress in the journey.
+<figure><img src="../../../.gitbook/assets/image (17).png" alt="Older Cloud Wallet registration page"><figcaption><p>Older Cloud Wallet registration page. Follow the current My Cloud Wallet docs for the live screens.</p></figcaption></figure>

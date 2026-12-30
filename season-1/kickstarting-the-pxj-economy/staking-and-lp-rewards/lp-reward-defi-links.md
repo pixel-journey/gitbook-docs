@@ -30,14 +30,14 @@ Liquidity is central and of highest importance for the Pixel Journey
 
 * Alcor Farm Link:
 
-<figure><img src="../../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (165).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
-{% embed url="https://alcor.exchange/farm" %}
-[https://alcor.exchange/farm](https://alcor.exchange/farm)
+{% embed url="https://alcor.exchange/v/wax/swap/farms" %}
+[https://alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms)
 {% endembed %}
 
 {% hint style="info" %}
-* Manage Alcor LP position from [https://alcor.exchange/positions](https://alcor.exchange/positions)
+* Manage Alcor LP position from [https://alcor.exchange/v/wax/swap/positions](https://alcor.exchange/v/wax/swap/positions)
 * **When opening a PXJ/WAX position make sure to pick Fee type: 1% (the other pools are not yet setup)**
-* Your position needs to be actively 'staked' to Alcor Farms from the [https://alcor.exchange/farm](https://alcor.exchange/farm) site before you start generating farming rewards! Click the "stake" button if you see the red "Not Staked" message on the token list
+* Your position needs to be actively 'staked' to Alcor Farms from the [https://alcor.exchange/v/wax/swap/farms](https://alcor.exchange/v/wax/swap/farms) site before you start generating farming rewards! Click the "stake" button if you see the red "Not Staked" message on the token list
 {% endhint %}

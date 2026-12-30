@@ -2,6 +2,13 @@
 description: Collections on Nefty can unlock special perks by having NEFTY staked to them!
 ---
 
+{% hint style="warning" %}
+**Historical how-to.** The NeftyBlocks front end did not load on 30 Dec 2026. Contracts may still be active. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md) and [Abandoned dApps](../../../ecosystem-status/abandoned-dapps.md). These steps are not a current click-path.
+{% endhint %}
+
+Last reviewed: Dec 2026
+
+
 # Collection/Nefty Staking Levels
 
 ### Tiers on Neftyblocks
@@ -38,7 +45,7 @@ Higher staking collections appear higher on the Nefty Royals list, giving more v
 **Free Banners (Level 3)** 
 Level 3 collections can add a banner to the rotation when no paid banners are booked. These can link to blends, drops, or the collection page.
 
-<figure><img src="../../../.gitbook/assets/image (174).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (174).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 **Priority Support (Level 3)** 
 Level 3 stakers can request a dedicated support channel on the NeftyBlocks Discord for faster help with UI, custom contracts, and more.

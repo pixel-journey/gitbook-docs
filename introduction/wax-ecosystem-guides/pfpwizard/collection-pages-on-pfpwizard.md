@@ -10,7 +10,7 @@ description: Here with the Pixel Journeys Pixals as example
 
 ## Ranking Overview
 
-<figure><img src="../../../.gitbook/assets/image (81).png" alt=""><figcaption><p>The Ranking page for the Pixals on PFPWizard</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (81).png"  alt="Illustration from the Pixel Journey docs"><figcaption><p>The Ranking page for the Pixals on PFPWizard</p></figcaption></figure>
 
 The first page visitors are presented with when checking a collections page, are their PFP Rankings.
 
@@ -26,7 +26,7 @@ It displays 50 PFPs per page, and has a pagition in the bottom of the page to sc
 
 By clicking the "Filter" button you can specify your search either within different traits, or to look up specific wallets rankings which can also often be very useful.
 
-<figure><img src="../../../.gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (82).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 ## Traits Explorer
 
@@ -39,11 +39,11 @@ You can also find a Wallet-text field that when filled helps indicate which trai
 
 <div>
 
-<figure><img src="../../../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (83).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
  
 
-<figure><img src="../../../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (84).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 </div>
 
@@ -55,7 +55,7 @@ You can also find a Wallet-text field that when filled helps indicate which trai
 
 The next two pages are the Buy / Sell pages, from where you can buy/list the PFPWizard listed collectibles directly via the platform, and with interesting possible **gem** rewards as well!
 
-<figure><img src="../../../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (87).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 If Buying or Selling PFP assets via the PFP Wizard platform within the price tiers outlined above, then you can receive instant/automatic bonus rewards in form of NFT Crystals from the PFPWiz-WIzzy project. Read more about those on the gems info page here below:
 
@@ -63,7 +63,7 @@ If Buying or Selling PFP assets via the PFP Wizard platform within the price tie
 [https://www.pfpwizard.xyz/gems/](https://www.pfpwizard.xyz/gems/)
 {% endembed %}
 
-<figure><img src="../../../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (86).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 On the buy page the assets can either be inspected in traits/purchased by clicking directly on them to open their detail-modal popups.\
 \
@@ -71,7 +71,7 @@ Or the Buy interface features a neat "Sweep" functionality where you can easily 
 
 
 
-<figure><img src="../../../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (89).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 For the Sell page users can find their inventory assets for the collection ranked, where it's easy to set/update prices via their individual price fields. Listings/updates are confirmed by clicking the blue **'List' button that pops up in the bottom of the UI if you have made new changes.**
 
@@ -79,6 +79,6 @@ For the Sell page users can find their inventory assets for the collection ranke
 
 ## Owners
 
-<figure><img src="../../../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (90).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 On the last tab for collection pages we find "Owners", which gives an overview and quick inventory filtered PFP Wizard access to each of the collectors of the PFP series.

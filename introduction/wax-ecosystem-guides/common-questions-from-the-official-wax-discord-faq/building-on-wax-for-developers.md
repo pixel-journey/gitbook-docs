@@ -4,6 +4,8 @@ description: 'Q: I''m a developer. How can I build on WAX?'
 
 # Building on WAX for Developers
 
+Last reviewed: Dec 2026
+
 WAX is very developer-friendly and welcomes builders of all experience levels.
 
 **Get started here:**

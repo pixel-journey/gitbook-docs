@@ -12,7 +12,7 @@ Many wallet concepts (hardware support, seed phrase safety, transaction verifica
 - **Use hardware wallets (Ledger, Trezor) for anything beyond play money.**
 - **Always read transaction details before confirming.**
 - **Start small** when trying new dApps or chains.
-- **Revoke approvals regularly** (use tools like revoke.cash).
+- On Antelope chains, read each signed action. revoke.cash is an EVM tool.
 - **Verify URLs and contracts** from official sources.
 - **Backup your wallet** securely (metal backups recommended).
 

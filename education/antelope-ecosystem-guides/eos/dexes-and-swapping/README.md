@@ -19,7 +19,7 @@ Vaulta has several decentralized exchanges and swapping platforms. Options inclu
 
 ## Security Tips for DEX Usage on Vaulta
 
-- Never approve unlimited token spending unless necessary (revoke regularly).
+- Read the token contracts and amounts in the swap you sign.
 - Be extremely cautious of new or low-liquidity tokens (higher scam risk).
 - Use hardware wallets for large holdings when possible.
 - Start small when interacting with new pools or tokens on Vaulta.

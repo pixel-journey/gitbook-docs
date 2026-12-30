@@ -1,36 +1,17 @@
 ---
-description: Alcor, the leading Spot Market DEX on the Wax Blockchain
+description: Place limit and market orders on Alcor WAX spot books.
 ---
 
 # Alcor Spot Markets
 
-On Alcor Exchange you can find Spot Markets for all/most the most popular tokens in Wax Defi.
+Last reviewed: Dec 2026
 
-Compared to the instant Swap-options, that simply makes the trade at the pool rates the token is paired up with in LP-DeFi; then Spot Markets offer you the opportunity to make buy/sell orders to prepare liquidity at certain defined price rates. This can be useful for preparing to catch a dip, or to sell tokens at a desired higher rate.
+Spot markets are order books. You can place a limit order at a chosen price, or take an existing order. That is different from an AMM swap, which fills against a pool.
 
-{% hint style="info" %}
-Where many LP Swaps take at minimum 0.05-1% in fees from Swaps, most Alcor Spot Markets are feeless for makers/takers of orders on them.\
-\
-A  few Spot Markets for pairs such as: WUF, TLM, VOID and a few others have Spot Order fees of 0.2%.
-{% endhint %}
+On 30 Dec 2026, an old `/trade/...` URL redirected to a `/v/wax/spot/...` path. Open markets from [alcor.exchange](https://alcor.exchange) and confirm the pair, including the token contract.
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1).png" alt=""><figcaption><p><a href="https://alcor.exchange/trade/pxj-pixeljourney_wax-eosio.token">Our PXJ/WAX Alcor Spot Market on Alcor Exchange</a></p></figcaption></figure>
+Older notes about maker/taker fees and 0.2% markets may be stale. Read the fee shown on the market you are using.
 
-### Spot Market Tradeview Chart
+<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1).png" alt="Alcor PXJ and WAX spot market chart"><figcaption><p>PXJ/WAX spot market on Alcor. Confirm the live pair before you trade.</p></figcaption></figure>
 
-
-
-### Orderbook / Depth Chart
-
-
-
-### Open Orders / Trade History / Funds
-
-
-
-### Limit & Market Trades
-
-
-
-### Latest Market Trades
-
+Connect a wallet, check open orders after you sign, and cancel orders you no longer want. A cancelled order is a new signed action.

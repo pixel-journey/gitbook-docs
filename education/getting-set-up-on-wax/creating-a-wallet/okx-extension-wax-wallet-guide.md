@@ -1,5 +1,7 @@
 # OKX Extension (Wax Wallet Guide)
 
+Last reviewed: Dec 2026
+
 Via the OKX Extention browser plugin, you can set up wallets for a multitude of blockchains, with Wax being one of them too!
 
 To begin: Visit their Web3/Wallet site here to download their app:
@@ -31,11 +33,11 @@ Once installed, and a new wallet is created:
 
 <div>
 
-<figure><img src="../../../.gitbook/assets/044b134e7423e68d0c6a4e88e521b2f5 (1).gif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/044b134e7423e68d0c6a4e88e521b2f5 (1).gif"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
  
 
-<figure><img src="../../../.gitbook/assets/image (8) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (8) (1).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 </div>
 

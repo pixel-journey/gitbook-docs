@@ -1,15 +1,29 @@
 # Anchor Wallet 101
 
-The Third option is [Anchor Wallet by Greymass](https://www.greymass.com/anchor).
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (134).png" alt=""><figcaption></figcaption></figure>
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** Anchor is active at [anchorwallet.io](https://anchorwallet.io). See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
+{% endhint %}
 
-Anchor comes in both Desktop and Mobile App versions available for MacOS, iOS, Windows, Linux and Android. [Download Anchor from here](https://www.greymass.com/anchor#download)
+Anchor is a **self-custody key manager** from Greymass. The keys stay with you. Anchor is not a custodial wallet: Greymass does not hold the private keys that control your WAX account.
 
-The Anchor Wallet is a fully private & custodial wallet. Where you can either import existing accounts with the private keys, or it can help you create new Blockchain accounts for any Antelope-based blockchain (such as Wax, EOS, Proton or Telos), for a $1 account creation cost.&#x20;
+The public site is [anchorwallet.io](https://anchorwallet.io). `greymass.com/anchor` redirects there. Desktop release 1.4.0 was published on 18 Sep 2026. The current site also describes a browser Anchor that signs with a passkey, plus iPhone and Android apps that hold keys on the phone.
 
-Anchor accounts on Wax are only started with a 0.2 Wax stake to CPU/NET, and 4000 bytes of RAM, and it does unlike [CloudWallet](cloudwallet-101.md) and [Wombat Wallet](wombat-wallet-101.md), NOT come with any daily free transaction limits. So you will definitely need to increase it's Wallet Resource stakes to be able to send transactions on the blockchain.
+## Create or import an account
 
-We recommend to at least have 10-20wax worth of NET, 50-200 Wax staked to CPU, and 10-50wax worth of RAM available at all times to ensure a smooth experience in using the Wax Blockchain.&#x20;
+1. Open [anchorwallet.io](https://anchorwallet.io) or install the desktop or mobile app from that site.
+2. Create a new WAX account, or import an account you already control with its private key.
+3. Write down the backup the wallet shows you. Do not store it in a screenshot or a chat.
+4. After the account exists, buy RAM and make sure the account has CPU and NET. A new account can fail its first transactions if those resources were never added.
 
-In total this comes down around $10 worth of Wax at current rates, to setup a usable account to be able to do hundreds of actions a day on the Wax Blockchain.
+WAX does not charge an Ethereum-style gas fee. Transactions still fail without CPU, NET, and RAM. See [WAX 101](../wax-101.md).
+
+## Related guides
+
+- [Anchor overview](../../../introduction/wax-ecosystem-guides/anchor-wallet/README.md)
+- [Anchor desktop](../../../introduction/wax-ecosystem-guides/anchor-wallet/anchor-desktop-app.md)
+- [Anchor mobile](../../../introduction/wax-ecosystem-guides/anchor-wallet/anchor-mobile.md)
+- [My Cloud Wallet 101](cloudwallet-101.md)
+
+<figure><img src="../../../.gitbook/assets/image (134).png" alt="Anchor Wallet download or setup screen"><figcaption></figcaption></figure>

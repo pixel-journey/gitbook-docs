@@ -6,6 +6,8 @@ description: >-
 
 # Wax Guilds & Block Producers
 
+Last reviewed: Dec 2026
+
 ## Wax Guilds
 
 **What Are WAX Guilds?**

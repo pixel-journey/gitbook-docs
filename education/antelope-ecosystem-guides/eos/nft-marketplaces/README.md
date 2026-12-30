@@ -35,7 +35,7 @@ As PxMarket matures, it may offer cross-chain features that include Vaulta in th
 - Double-check all marketplace URLs and contract addresses every time.
 - Be extremely cautious of new or unverified collections.
 - Read every transaction detail before confirming.
-- Revoke approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Never buy or list more than you can afford to lose on experimental collections.
 
 ## Pro Tips

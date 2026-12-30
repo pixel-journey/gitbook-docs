@@ -31,7 +31,7 @@ Most emerging Antelope chains are compatible with standard Antelope tooling, so 
 - Use hardware wallets (Ledger) for significant holdings when possible.
 - Never share your seed phrase or private keys.
 - Double-check all dApp URLs and contract addresses.
-- Revoke token approvals regularly.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Start with small amounts when trying new dApps or tokens on emerging chains.
 - Be extra cautious of new or low-liquidity tokens and projects.
 

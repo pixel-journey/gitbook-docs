@@ -7,6 +7,8 @@ description: >-
 
 # Common Questions From The Official WAX Discord FAQ
 
+Last reviewed: Dec 2026
+
 This section contains helpful answers to the most frequently asked questions in the official WAX community.
 
 These are direct, practical answers pulled from the official WAX Discord support channels. They cover common issues with accounts, transactions, resources (CPU/NET), wallets, NFTs, and general WAX usage.

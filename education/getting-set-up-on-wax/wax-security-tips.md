@@ -8,7 +8,11 @@ description: What to read before you approve a WAX transaction, and what a signa
 
 # WAX security tips
 
-One approval can move the tokens, the NFTs, or the permission that controls both. Read the transaction. The memo is the least important line.
+Last reviewed: Dec 2026
+
+One signature can move the tokens, the NFTs, or the permission that controls both. Read the transaction. The memo is the least important line.
+
+WAX does not use EVM-style ERC-20 approvals. There is no infinite token allowance to revoke later. The risk is the actions in the prompt you sign, plus permission changes such as `updateauth` and `linkauth`, and AtomicAssets notify authority.
 
 ## What the wallet is asking you to sign
 
@@ -24,7 +28,7 @@ PowerUp and `delegatebw` rent or stake CPU and NET. They are not a gift, and the
 ## Keys and accounts
 
 - Do not paste a private key or a seed into a website, a bot, or a support chat. Nobody on the Pixel Journey team needs it.
-- A Cloud Wallet or a social login is only as safe as the email or social account that can recover it. Turn on the second factor there.
+- My Cloud Wallet sign-in is only as safe as the email or Google/Apple account that can open it. The recovery phrase and passkey are separate. A password reset does not recreate the phrase. Turn on two-factor authentication where the wallet offers it.
 - Keep daily-use NFTs on an account you are willing to connect to sites. Keep the rest on an account you do not connect to strangers. Moving them is a real `atomicassets` transfer, with a RAM cost the first time the receiving account holds that collection.
 - A session in a dApp is not the key. Logging out of the site does not undo a transaction that already landed.
 

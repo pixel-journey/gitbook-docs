@@ -14,7 +14,7 @@ Our OG sold-out Pixal PFP drop on NFTHive
 
 Our Pixal PFPs launched with a total supply of **10,000 mints**. Each was minted for 35 WAX (~$2 at the time) in WAXP or other accepted secondary tokens. The collection features ~323 different traits across 10 trait groups.
 
-<figure><img src="../../.gitbook/assets/pixelgrey-noisebg4-gold-pet-rock.png" alt="" width="375"><figcaption><p>An example of a Pixal with a green BG, a stone WaxRock and an Ice Elemental Pet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pixelgrey-noisebg4-gold-pet-rock.png"  alt="Illustration from the Pixel Journey docs" width="375"><figcaption><p>An example of a Pixal with a green BG, a stone WaxRock and an Ice Elemental Pet</p></figcaption></figure>
 
 ### Why the Pixal PFPs Matter for Your Pixel Journey
 
@@ -33,7 +33,7 @@ The Pixal PFPs are far more than just collectibles — they are your gateway int
 - [WaxRock](../the-rock-council.md) *
 - [PixelPet](rock-pixelpet-trait-airdrops/) **
 
-<figure><img src="../../.gitbook/assets/pixels-ninja (1).png" alt="" width="563"><figcaption><p>A possible Pixal combination at minting</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pixels-ninja (1).png"  alt="Illustration from the Pixel Journey docs" width="563"><figcaption><p>A possible Pixal combination at minting</p></figcaption></figure>
 
 Among the traits we included references, tributes, and easter eggs to ~42 projects active in the Web3 space around the time of creation (Autumn 2023). The example above shows a headband/gold-necklace combo referencing the PocketPeople universe and their early Pixel PFPs.
 
@@ -41,7 +41,7 @@ You can find many of the featured ecosystem projects in our Ecosystem Partners s
 
 Certain trait groups (especially WaxRocks and PixelPets) make holders eligible for special airdrops. The WaxRocks trait in particular grants access to our first phase of PixelDAO governance.
 
-<figure><img src="../../.gitbook/assets/pixel_journey_pack_002_500x500 (2).gif" alt=""><figcaption><p>Our first Single Pixel packs. 3D animated by Fried 😍</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pixel_journey_pack_002_500x500 (2).gif"  alt="Illustration from the Pixel Journey docs"><figcaption><p>Our first Single Pixel packs. 3D animated by Fried 😍</p></figcaption></figure>
 
 The Pixal PFPs are the foundation of our [Pixel Journey economy](../kickstarting-the-pxj-economy/). Up to 80% (8,000) of the Pixals are designed to be recycled into PixelPacks. These can be staked for $PXJ or unpacked into single-pixel ingredients used for future crafting, upgrades, and special blends.
 

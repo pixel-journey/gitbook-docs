@@ -4,7 +4,7 @@
 
 As part of our initial PXJ distribution, we've decided to distribute 10% of the season 1 supply (1% of total PXJ supply) via our "PXJ Token Coin" redeemable NFTs.
 
-<figure><img src="../../.gitbook/assets/pixels-PXJ-token3 (1).png" alt="" width="188"><figcaption><p>What the redeemable PXJ Token Coin NFT looks like</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pixels-PXJ-token3 (1).png"  alt="Illustration from the Pixel Journey docs" width="188"><figcaption><p>What the redeemable PXJ Token Coin NFT looks like</p></figcaption></figure>
 
 These NFTs will be obtainable via giveaways on our various platforms, in events, and via possible ecosystem collaborations.
 
@@ -12,7 +12,7 @@ These NFTs will be obtainable via giveaways on our various platforms, in events,
 
 When unpacked each of the two types will unpack into a random amount of PXJ. For the coins it ranges from 2000 PXJ to 100k PXJ, and for chests it ranges from 10k PXJ to 750k PXJ.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (142).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (142).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 They will come in two versions; Coins and Chests, with chests being 5 times more powerful in average.&#x20;
 

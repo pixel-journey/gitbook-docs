@@ -60,54 +60,39 @@ Pixel Journey tools are designed with cross-chain compatibility in mind, and und
 - Follow official XPR and Antelope documentation.
 - Stay active in trusted developer communities.
 
-## Wharf Kit Integration Patterns
+## WharfKit Integration Patterns
 
-**Wharf Kit** is the modern standard for building dApps on XPR and other Antelope chains. The patterns below are adapted for XPR's fast, low-cost, and payments/identity-focused environment.
+Use the same SessionKit API as the [WAX developer guide](../../wax/developer-guides/README.md). `@wharfkit/core` and `@wharfkit/react` are not on npm. There is no `Session.restore()` in `@wharfkit/session` 4.0.2. Read `chain_id` from that chain's `get_info`.
 
 ### Installation
 
 ```bash
-npm install @wharfkit/core @wharfkit/session @wharfkit/wallet-plugin-anchor
-```
-
-For React/Next.js projects:
-```bash
-npm install @wharfkit/react
+npm install @wharfkit/session @wharfkit/web-renderer @wharfkit/wallet-plugin-anchor
 ```
 
 ### 1. Basic Wallet Connection Pattern
 
 ```ts
-import { Session } from '@wharfkit/session'
+import { SessionKit } from '@wharfkit/session'
+import { WebRenderer } from '@wharfkit/web-renderer'
 import { WalletPluginAnchor } from '@wharfkit/wallet-plugin-anchor'
 
-const session = new Session({
-  chain: {
-    id: 'XPR_CHAIN_ID_HERE', // Replace with actual XPR chain ID
-    url: 'https://xpr.greymass.com'
-  },
-  walletPlugin: new WalletPluginAnchor()
+const kit = new SessionKit({
+  appName: 'Pixel Journey lab',
+  chains: [{ id: 'XPR_CHAIN_ID_FROM_GET_INFO', url: 'https://xpr.greymass.com' }],
+  ui: new WebRenderer(),
+  walletPlugins: [new WalletPluginAnchor()],
 })
 
-const result = await session.login()
-console.log('Connected account:', result.session.actor)
+const { session } = await kit.login()
+console.log('Connected account:', session?.actor)
 ```
 
 ### 2. Persistent Session Management (Recommended)
 
 ```ts
-import { Session } from '@wharfkit/session'
-
-let session = Session.restore()
-
-if (!session) {
-  session = new Session({
-    chain: { id: '...', url: '...' },
-    walletPlugin: new WalletPluginAnchor()
-  })
-  await session.login()
-  session.store()
-}
+const restored = await kit.restore()
+const session = restored ?? (await kit.login()).session
 ```
 
 ### 3. Signing Efficient Transactions on XPR
@@ -140,10 +125,7 @@ const chains = {
   vaulta: { id: '...', url: 'https://vaulta.greymass.com' }
 }
 
-session = new Session({
-  chain: chains.xpr,
-  walletPlugin: new WalletPluginAnchor()
-})
+const { session } = await kit.login({ chain: chains.xpr.id })
 ```
 
 This pattern is ideal for future **PxPortals** cross-chain experiences.
@@ -165,21 +147,7 @@ try {
 ### 6. React Integration
 
 ```tsx
-import { useSession } from '@wharfkit/react'
-
-function XPRDapp() {
-  const { session, login, logout } = useSession()
-
-  return (
-    <div>
-      {session ? (
-        <p>Connected on XPR: {session.actor}</p>
-      ) : (
-        <button onClick={login}>Connect with Anchor</button>
-      )}
-    </div>
-  )
-}
+// @wharfkit/react is not on npm. Call SessionKit.login() from your UI instead.
 ```
 
 ### Best Practices for XPR dApps

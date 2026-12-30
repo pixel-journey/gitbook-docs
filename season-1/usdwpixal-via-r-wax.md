@@ -1,53 +1,25 @@
 {% hint style="info" %}
-**Status (checked 30 Dec 2026):** rwax.io did not load; r-wax.io loaded; the rwax contract still processed redeems. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
+**Status (checked 30 Dec 2026):** `rwax.io` did not load; [r-wax.io](https://r-wax.io) loaded; the token page returned HTTP 200; the `rwax` contract processed a redeem on 26 Dec 2026. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# 👾 $WPIXAL via R-WAX
+# $WPIXAL via R-WAX
 
-### $WPIXAL: Your Gateway to Pixal PFP Power! 🚀
+Last reviewed: Dec 2026
 
-{% embed url="https://r-wax.io/token/pixeljourney/WPIXAL" %}
+Use [r-wax.io](https://r-wax.io/token/pixeljourney/WPIXAL). Do not use `rwax.io`.
 
-So you have a Pixal PFP — now what? **$WPIXAL** is the utility token that unlocks a new layer of DeFi and liquidity for your Pixal PFPs within the Pixel Journey ecosystem. Launched in March 2025, it lets you tokenize your PFP into a liquid asset.
+$WPIXAL is the R-WAX token that represents a tokenized Pixal. Tokenizing sends the NFT into the R-WAX contract. Redeeming returns an NFT according to that contract’s rules. Older notes said redemption is random. Confirm the live redeem screen before you tokenize a rare Pixal.
 
-### What is $WPIXAL?
+The older payout table said:
 
-$WPIXAL represents a tokenized version of your Pixal PFP. By tokenizing, you can participate in DeFi while keeping the option to redeem back into an NFT later.
+- Regular Pixal: 1 $WPIXAL
+- PixelPet trait: 1.1 $WPIXAL
+- WaxRock trait: 25 $WPIXAL
 
-**How it works:**
+Those rates were not re-read from the JavaScript app in this check. Confirm them on the live token page.
 
-1. Go to [r-wax.io](https://r-wax.io/token/pixeljourney/WPIXAL) and tokenize your Pixal PFP (small 1 WAX fee).
-2. Receive $WPIXAL based on your Pixal type:
-   - Regular Pixal: 1 $WPIXAL
-   - PixelPet trait: 1.1 $WPIXAL
-   - WaxRock trait: 25 $WPIXAL (big bonus!)
-3. Use $WPIXAL in DeFi:
-   - Provide liquidity on pools like WPIXAL/PXJ, WPIXAL/WAX, WPIXAL/KING, or WPIXAL/WUF
-   - Stake/farm on Alcor or TacoSwap for additional rewards
+R-WAX links to NFTHive. `rwax` owner and active keys matched `nft.hive` on 30 Dec 2026. That is an explorer observation, not a guarantee about who holds the keys.
 
-### Why $WPIXAL Matters
+WAX On Edge analytics links are removed. That front end was down on 30 Dec 2026.
 
-- **Liquidity**: Turns illiquid NFTs into tradable tokens.
-- **DeFi Access**: Earn rewards through liquidity provision and farming.
-- **Price Discovery**: Helps establish clearer value for Pixal PFPs.
-- **Rarity Rewards**: Bonus $WPIXAL for rare traits (PixelPet & WaxRock) incentivizes collecting special Pixals.
-
-### Pro Tips for $WPIXAL
-
-- Hunt for WaxRock Pixals on marketplaces like AtomicHub — they give the highest $WPIXAL payout.
-- Watch for arbitrage between NFT floor prices and $WPIXAL pools.
-- Stake and farm to earn passive $PXJ and other rewards.
-- Redeem rare PFPs using $WPIXAL when opportunities appear (note: redemption is random).
-
-### Key Integrations
-
-- **Tokenize/Redeem**: [r-wax.io](https://r-wax.io/token/pixeljourney/WPIXAL)
-- **NFT Trading**: NFTHive & AtomicHub
-- **Liquidity & Farming**: Alcor Exchange & TacoSwap
-- **Analytics**: WaxOnEdge
-
-### The Future of $WPIXAL
-
-Expect more utility over time, including potential governance participation, exclusive access, and cross-chain expansion. $WPIXAL is your ticket to deeper engagement with your Pixal PFPs and the broader Pixel Journey economy.
-
-Tokenize your PFP and start exploring the $WPIXAL ecosystem today!
+Liquidity, if you use it, is on live DEXes such as [Alcor](https://alcor.exchange) and [TacoSwap](https://swap.tacocrypto.io). This page is not a promise of future governance or cross-chain utility.

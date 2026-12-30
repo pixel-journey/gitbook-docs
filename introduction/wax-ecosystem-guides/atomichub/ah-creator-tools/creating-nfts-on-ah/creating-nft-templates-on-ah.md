@@ -1,8 +1,10 @@
 # Creating NFT-Templates on AH
 
+Last reviewed: Dec 2026
+
 Once you have a Category created for your collection, you can enter the Create Templates interface, and create a Template within the select Category/Schema:
 
-<figure><img src="../../../../../.gitbook/assets/image (31).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/image (31).png"  alt="Illustration from the Pixel Journey docs"><figcaption></figcaption></figure>
 
 When selecting a Max supply in the template, then that maximum becomes impossible to increase further in the future. However, a Max Supply can be **Locked** at any point before its reached as well, at which point it'll be fixed to the number of mints at the time of locking.
 

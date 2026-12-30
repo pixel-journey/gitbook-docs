@@ -22,9 +22,9 @@ Security practices on XPR follow standard Antelope principles with some chain-sp
 - Never commit large sums to anything you haven't thoroughly researched.
 
 ### 4. Manage Approvals
-- Regularly revoke token approvals using trusted tools.
+- Read every signed action. WAX and other Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 - Avoid unlimited approvals when possible.
-- Revoke access for dApps you no longer use.
+- Disconnect unused wallet sessions. A session is not an ERC-20 approval.
 
 ### 5. Be Scam Aware
 - Watch out for fake airdrops, giveaways, and "support" accounts.

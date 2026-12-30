@@ -1,19 +1,15 @@
 ---
-description: >-
-  From the Cloud Wallet Menu you'll find "NFT", leading to your wallets NFT
-  inventory
+description: View WAX NFTs held by the selected My Cloud Wallet account.
 ---
 
-# NFT-Inventory on Cloud Wallet
+# NFT inventory on My Cloud Wallet
 
-{% embed url="https://www.mycloudwallet.com/nfts" %}
-[https://www.mycloudwallet.com/nfts](https://www.mycloudwallet.com/nfts)
-{% endembed %}
+Last reviewed: Dec 2026
 
-<figure><img src="../../../.gitbook/assets/image (21).png" alt=""><figcaption><p>NFT Inventory searching for Pixals</p></figcaption></figure>
+[https://www.mycloudwallet.com/nfts](https://www.mycloudwallet.com/nfts) returned HTTP 200 on 30 Dec 2026.
 
-Your NFT inventory in Cloud Wallet lets you easily view, search, filter, and manage all your WAX NFTs in one place.
+Select the correct WAX account name first. A new account created with the same email has its own inventory.
 
-This is especially useful for tracking your Pixal collection, checking traits, and preparing for blending, crafting, or trading.
+NFT data lives on chain under AtomicAssets rules. Whether an asset can be transferred, burned, or mutated depends on the collection and schema, and holding it uses RAM. An NFT is not automatically permanent just because it was minted.
 
-Use the search and filter options to quickly find specific assets. It's one of the most convenient ways to stay on top of your collection while on the go.
+<figure><img src="../../../.gitbook/assets/image (21).png" alt="Cloud Wallet NFT inventory filtered for Pixals"><figcaption><p>NFT inventory searching for Pixals.</p></figcaption></figure>

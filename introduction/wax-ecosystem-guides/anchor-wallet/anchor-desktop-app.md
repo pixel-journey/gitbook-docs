@@ -1,5 +1,7 @@
 # Anchor Desktop App
 
+Last reviewed: Dec 2026
+
 **Anchor Desktop App** is the full-featured desktop version of Anchor Wallet.
 
 It is widely used by WAX power users, developers, and collectors who want maximum control and security.
