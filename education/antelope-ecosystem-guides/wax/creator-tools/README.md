@@ -84,7 +84,7 @@ For a detailed explanation of the risks and best practices, see:
 ## Pixel Journey Relevance
 Creator tools are fundamental for building and sustaining value in the Pixel Journey ecosystem. Many of our future PxPackages and mini-games will rely on these kinds of mechanics for crafting, staking, progression, and collectibles. Mastering them now gives you a strong advantage as we expand.
 
-As PxMarket, PxStaking, and other Px Portals mature, integration with these creator tools will become even more seamless, allowing for more powerful and user-friendly experiences.
+PxMarket, PxStaking, and the other Px Portals are in development. They are not current tools. See https://pixeljourney.xyz for status.
 
 ## Security Tips
 

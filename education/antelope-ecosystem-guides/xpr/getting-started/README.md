@@ -25,9 +25,9 @@ XPR Network (formerly Proton) is a high-performance Antelope blockchain optimize
 - Enable hardware wallet integration (Ledger) for larger holdings.
 - Add the XPR Network to your wallet (official RPC details available on the XPR website).
 
-### 2. Acquire XPR (for gas)
+### 2. Acquire XPR for resources and activity
 
-You will need a small amount of XPR for transaction fees. You can acquire it on supported exchanges or bridges.
+You will need a small amount of XPR for account resources and activity. XPR is an Antelope chain, so this is CPU, NET, and RAM, not an Ethereum-style gas fee. You can acquire XPR on supported exchanges or bridges.
 
 **Tip**: Start with a very small amount (e.g., $5–10 worth) for testing.
 
@@ -57,7 +57,7 @@ Skills and habits learned on XPR transfer well and will become more valuable as 
 - [ ] Acquire a small amount of XPR
 - [ ] Start with tiny test transactions
 - [ ] Use trusted explorers to verify activity
-- [ ] Revoke approvals regularly
+- [ ] Read every signed action. There is no ERC-20 allowance to revoke later.
 - [ ] Keep primary focus on WAX and Pixel Journey
 
 *Educational content only. Always DYOR. Not financial advice.*

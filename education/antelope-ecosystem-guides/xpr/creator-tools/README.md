@@ -24,7 +24,7 @@ XPR has platforms supporting token creation, staking, farming, and project tools
 4. Start with very small test actions or positions to confirm everything works.
 5. Review all transaction details carefully before confirming.
 6. Monitor activity on explorers and the platform.
-7. Revoke approvals regularly after use.
+7. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Pixel Journey Relevance
 Creator tools on XPR can provide useful insights into alternative mechanics for token creation, staking, and project building. As we expand PxPackages and PxPortals, understanding these tools across different Antelope chains helps us design better cross-chain experiences.

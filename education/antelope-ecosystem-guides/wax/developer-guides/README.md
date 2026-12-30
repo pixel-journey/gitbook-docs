@@ -15,7 +15,7 @@ Checked against the npm registry on 2026-12-16. Run `npm view` again before you 
 | `@wharfkit/web-renderer` | 4.0.2 | The UI object `SessionKit` requires |
 | `@wharfkit/wallet-plugin-anchor` | 4.0.2 | Anchor as one wallet plugin |
 
-`@wharfkit/core` and `@wharfkit/react` are not on the npm registry. Do not import them. Older guides in this folder did. That was wrong.
+`@wharfkit/core` and `@wharfkit/react` are not on the npm registry. Do not import them.
 
 Do not start a new app on `eosjs`, Anchor Link, or the Universal Authenticator Library.
 

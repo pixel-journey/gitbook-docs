@@ -20,7 +20,7 @@ This guide will walk you through the process of voting for guilds and claiming y
 #### Step 2: Log In to Your WAX Account
 
 * Click the "Login" button in the top right corner.
-* Select your preferred wallet (e.g., Anchor, Wombat, Cloud Wallet) and follow the prompts to log in.
+* Select a current wallet, such as Anchor or My Cloud Wallet, and follow the prompts to log in. Wombat is no longer available; see [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 
 #### Step 3: Access the Voting Page
 

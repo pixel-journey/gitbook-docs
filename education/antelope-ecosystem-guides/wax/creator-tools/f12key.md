@@ -38,6 +38,6 @@ F12Key-style quick access tools can be very useful when managing large numbers o
 → [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
-F12Key is excellent for advanced users and creators who frequently set up drops, blends, or perform batch actions. For general trading, PxMarket (when fully available) or AtomicHub are usually better primary choices.
+F12Key is not a current tool. For general WAX trading, use AtomicHub or NFTHive. PxMarket is in development; see https://pixeljourney.xyz for status.
 
 *Educational content only. Always DYOR. Not financial advice.*

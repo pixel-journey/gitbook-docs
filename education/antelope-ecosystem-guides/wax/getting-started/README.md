@@ -13,4 +13,4 @@ This hub points at the same current setup pages as [Getting set up on WAX](../..
 - [Anchor](../wallets/anchor.md) — self-custody key manager
 - Canonical [WAX security tips](../../../getting-set-up-on-wax/wax-security-tips.md)
 
-The duplicate WAX 101 file in this folder now points at the canonical page.
+Use the canonical WAX 101 page linked above.

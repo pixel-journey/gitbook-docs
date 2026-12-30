@@ -15,7 +15,7 @@ We run a few different 'aspects/levels' of collaborations and partnerships:
 
 ### Why Partnerships Matter in Pixel Journey
 
-Partnerships help us showcase the best of Web3, connect communities, and provide real educational value. By collaborating, we introduce our community to new tools, art, and mechanics while helping partners reach engaged explorers. This directly supports our mission of building the best Web3 journey material and prepares the ground for PxPackages-powered experiences and the standalone PxLearn Portal.
+Partnerships help us showcase the best of Web3, connect communities, and provide real educational value. By collaborating, we introduce our community to new tools, art, and mechanics while helping partners reach engaged explorers. This directly supports our mission of building the best Web3 journey material and prepares the ground for planned PxPackages experiences and the PxLearn portal, both in development.
 
 ### What Can the Pixel Journey Do for You?
 

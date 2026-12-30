@@ -1,10 +1,10 @@
 # 👛 PxWallet: Institutional-Grade Vault & Portfolio
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxWallet is in advanced development. Core portfolio management, multisig/offline vault features, and deep WAX integration are functional in current builds. Polish on advanced security flows, cross-dApp state sync, and final UI refinements is ongoing.  
+> PxWallet is in development. It is not a wallet you can install or use today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status. Use Anchor or My Cloud Wallet for current WAX accounts.  
 > **Feedback on security UX, portfolio visualization, and mobile experience is very welcome** on Discord.
 
-**PxWallet** is the secure, powerful, and user-friendly vault for managing your Pixel Journey assets. It goes beyond a standard wallet by offering institutional-grade security features, deep ecosystem integration, and portfolio intelligence tailored to the WAX and future multi-chain experience.
+**PxWallet** is the planned Pixel Journey vault for managing assets. It is not available today. Use Anchor or My Cloud Wallet for current WAX accounts.
 
 ## 🔐 Core Experience
 
@@ -25,7 +25,7 @@ PxWallet is the **secure foundation** that powers everything else:
 - Future Px Portals will extend portfolio visibility and control across chains.
 - Learning achievements from PxLearn can unlock enhanced security features or display in your profile.
 
-**After setting up your first wallet, PxWallet quickly becomes the central place where you monitor and control your entire Pixel Journey position.**
+**PxWallet is not available yet.** Until it ships, monitor the account in Anchor, My Cloud Wallet, or a WAX explorer.
 
 ## 🛡️ Security Philosophy
 

@@ -18,7 +18,7 @@ Here you will find clear, helpful, and inspiring guides covering:
 - Safe onboarding to WAX and other ecosystems
 - NFT collecting, staking, crafting, governance, and DeFi opportunities
 - Multi-chain bridging and future seasons vision
-- PxLabs innovation (PxWallet, PxMarket, PxLearn, PxStaking, etc.)
+- PxLabs innovation in development (PxWallet, PxMarket, PxLearn, PxStaking, and related products). Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 - **Developer patterns, best practices, production code examples, and contribution paths** (including our growing PxDev Examples Vault)
 
 **Our philosophy**: Build together, learn together, explore together. Long-term thinking, self-custody, community power, and genuine enjoyment are at the heart of everything we do. We’ve been on this journey for **over 1,050 days** since our 2023 WAX genesis and the Spring 2024 Pixal PFP mint — and we’re just getting started.
@@ -42,7 +42,7 @@ Whether you are brand new to Web3 or a seasoned explorer or builder, these docs 
 
 **Already have a wallet?** Jump straight into [WAX 101](education/getting-set-up-on-wax/wax-101.md) or explore the full [Wax Ecosystem Guides](education/wax-ecosystem-guides/README.md).
 
-**Developer or builder?** Head straight to the **[For Developers hub](journey-use-cases/for-developers.md)**, the **[PxDev Examples Vault](pxlabs/px-dev-examples/README.md)** (170+ production-grade educational code quests inside PxLabs), the [WAX Developer Guides](education/antelope-ecosystem-guides/wax/developer-guides/README.md), or our [standards & templates repos](https://github.com/pixel-journey/pixel-journey-standards) on GitHub. Everything is designed from our real 1,050+ day production experience.
+**Developer or builder?** Head straight to the **[For Developers hub](journey-use-cases/for-developers.md)**, the **[PxDev Examples Vault](pxlabs/px-dev-examples/README.md)**, the [WAX Developer Guides](education/antelope-ecosystem-guides/wax/developer-guides/README.md), or our [standards & templates repos](https://github.com/pixel-journey/pixel-journey-standards) on GitHub. On 30 Dec 2026 the GitHub API reported 137 public repositories in the pixel-journey organization.
 
 ---
 
@@ -54,7 +54,7 @@ This hub is organized for both new explorers and power users:
 - **Introduction** — Vision, roadmap, team, Discord roles, ecosystem partners, WAX guides, and dedicated developer pathways.
 - **Season 1 (WAX)** — Pixal PFPs, PXJ economy, staking/LP rewards, crafting, airdrops, governance (Rock Council), bridging, future seasons.
 - **Education** — Deep WAX + multi-chain ecosystem guides (wallets, DEXes, marketplaces, DeFi, security, developer tools) across Antelope (WAX, XPR, Vaulta), Solana, EVM chains, and more.
-- **PxLabs** — Innovation lab vision: PxLanding, PxLearn (Web3 Academy), PxWallet, PxMarket, PxStaking, PxSwap, PxHot, **Px Packages & Portals**, and the **PxDev Examples Vault** (170+ educational code quests).
+- **PxLabs** — Innovation lab for products still in development: PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, PxHot, **Px Packages & Portals**, and the **PxDev Examples Vault**. On 30 Dec 2026 the GitHub API reported 137 public repositories in the pixel-journey organization. Check [pixeljourney.xyz](https://pixeljourney.xyz) for product status.
 - **Journey Use Cases** — Tailored guidance for collectors, artists, developers, projects, partners, and you.
 - **Important Links** — Official site, staking portal, leaderboards, Discord, X, blog, collection pages.
 
@@ -68,8 +68,8 @@ Use the left sidebar (GitBook) or [SUMMARY.md](SUMMARY.md) for full navigation. 
 
 New to WAX or want to deepen your knowledge? We maintain comprehensive, up-to-date (as of 2026) guides covering:
 
-- Wallets (Anchor, Cloud Wallet, Wombat, etc.)
-- Marketplaces (AtomicHub, NFTHive, PxMarket, Neftyblocks, etc.)
+- Wallets (Anchor, My Cloud Wallet). Wombat is no longer available; see [Ecosystem status](ecosystem-status/ecosystem-status.md).
+- Marketplaces (AtomicHub, NFTHive). PxMarket is in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. NeftyBlocks front end was down on 30 Dec 2026.
 - DEXes & Swapping (Alcor, TacoSwap, etc.)
 - DeFi, yield, staking, and LP rewards
 - NFT creation, drops, crafting, and trading

@@ -10,7 +10,7 @@ The **$PXJ token** is the core utility and governance token of the Pixel Journey
 
 ### Why the PXJ Economy Matters for Your Pixel Journey
 
-The $PXJ economy is your practical classroom for real Web3 economics. By participating in staking, crafting, and governance, you learn how tokens create utility, how burns and mints maintain balance, and how community participation drives value. These lessons directly prepare you for future PxPackages-powered dApps, multi-chain expansions, and the comprehensive educational experiences in our standalone PxLearn Portal. This is not just a token. The dated history is on [The journey so far](../../introduction/the-journey-so-far.md).
+The $PXJ economy is your practical classroom for real Web3 economics. By participating in staking, crafting, and governance, you learn how tokens create utility, how burns and mints maintain balance, and how community participation drives value. These lessons directly prepare you for future PxPackages-powered dApps, multi-chain expansions, and the planned PxLearn portal, which is in development. This is not just a token. The dated history is on [The journey so far](../../introduction/the-journey-so-far.md).
 
 ### Token Release Mechanism (Updated Reality)
 
@@ -44,7 +44,7 @@ The initial Season 1 allocation supported:
 - **Utility Design**: Real examples of tokens powering crafting, staking, and governance.
 - **Incentive Alignment**: How rewards encourage participation and long-term holding.
 - **Community Governance**: The role of tokens in decentralized decision-making.
-- **Preparation for the Future**: Direct ties to PxPackages modular tools and the PxLearn Portal.
+- **Preparation for the Future**: Direct ties to planned PxPackages tools and the PxLearn portal, both in development.
 
 ### $PXJ Token Utility
 

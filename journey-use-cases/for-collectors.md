@@ -10,7 +10,7 @@ Collecting is at the heart of Pixel Journey. We aim to offer beautiful art, fun 
 
 ### Why Collecting in Pixel Journey Matters
 
-Collecting here isn't just about owning JPEGs — it's about participating in a living, evolving economy and learning real Web3 skills along the way. Every Pixal you hold, every ingredient you craft, and every stake you make teaches you about utility, sustainability, probability, and community-driven value. This experience directly prepares you for future **PxPackages**-powered dApps and the standalone **PxLearn Portal**.
+Collecting here isn't just about owning JPEGs — it's about participating in a living, evolving economy and learning real Web3 skills along the way. Every Pixal you hold, every ingredient you craft, and every stake you make teaches you about utility, sustainability, probability, and community-driven value. This experience directly prepares you for future **PxPackages**-powered dApps and the planned **PxLearn** portal, which is in development.
 
 Our journey began on WAX in 2023, with Pixal PFPs minted in Spring 2024. Over **1050+ days** we've built flexible milestone-driven Seasons, a sustainable economy powered by yearly New Year’s Eve PXJ mints (~10% of remaining supply to **dao.pxj / team.pxj / dev.pxj / defi.pxj / craft.pxj** pools), and the modular foundation of PxPackages.
 

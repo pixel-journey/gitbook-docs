@@ -18,7 +18,7 @@ Sources: [Create a wallet](https://docs.mycloudwallet.com/guides/create-a-wallet
 - Optional private-key import for an account you already control
 - Legacy migration for older Cloud Wallet accounts
 
-Older pages that said social login was removed, or that the wallet was custodial, do not match these docs.
+Google or Apple sign-in is still offered, together with email and password.
 
 ## Setup
 

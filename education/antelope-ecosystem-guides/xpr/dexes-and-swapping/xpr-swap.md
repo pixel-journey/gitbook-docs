@@ -23,6 +23,6 @@ XPR Swap can be useful for efficient token movement and DeFi experimentation at 
 - Start small when interacting with new pools or tokens on XPR.
 
 ## Recommendation
-XPR Swap is a core tool for swapping and liquidity on XPR. For general trading and Pixel Journey asset management, established WAX DEXes (Alcor, TacoSwap) and PxSwap (when available) remain the recommended primary options, but XPR Swap is useful for XPR-specific exploration.
+XPR Swap is a core tool for swapping and liquidity on XPR. For WAX trading, use Alcor or TacoSwap. PxSwap is in development and is not a current tool; see https://pixeljourney.xyz for status.
 
 *Educational content only. Always DYOR. Not financial advice.*

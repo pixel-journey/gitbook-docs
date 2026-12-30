@@ -31,12 +31,12 @@ XPR Market is the primary NFT marketplace on XPR Network, offering a user-friend
 4. Start with a tiny test purchase or listing to confirm everything works.
 5. Review all transaction details carefully before confirming.
 6. Monitor the transaction on explorers.
-7. Revoke approvals regularly after use.
+7. Read every signed action. Antelope chains do not use ERC-20 token approvals, so there is no allowance to revoke later.
 
 ## Pixel Journey Relevance
 While your primary NFT activity and collections remain on WAX (Pixals and related assets), XPR Market can be useful for low-cost experimentation with different NFT mechanics or discovering projects on XPR. However, keep your main focus and capital on WAX collections and the PXJ economy. Use XPR mainly as a complementary, low-cost testing environment for strategies that can later be applied on WAX or other chains.
 
-As PxMarket matures, it may offer optimized or cross-chain features that include XPR in the future.
+PxMarket is in development and is not a current marketplace. See https://pixeljourney.xyz for status.
 
 ## Security Tips
 

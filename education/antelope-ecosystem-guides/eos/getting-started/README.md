@@ -24,9 +24,9 @@ Vaulta is the rebranded and evolved version of the EOS blockchain, with a strong
 - Enable hardware wallet integration (Ledger) for larger holdings.
 - Add the Vaulta network to your wallet (official RPC details available on the Vaulta website).
 
-### 2. Acquire $A (for gas and activity)
+### 2. Acquire $A for resources and activity
 
-You will need a small amount of the native token (previously EOS, now evolving to $A) for transaction fees and staking. You can acquire it on supported exchanges or bridges.
+You will need a small amount of the native token (previously EOS, now $A) for account resources and staking. Vaulta is an Antelope chain, so this is CPU, NET, and RAM, not an Ethereum-style gas fee. You can acquire it on supported exchanges or bridges.
 
 **Tip**: Start with a very small amount for testing.
 
@@ -56,7 +56,7 @@ Skills and habits learned here transfer well within the Antelope family.
 - [ ] Acquire a small amount of the native token
 - [ ] Start with tiny test transactions
 - [ ] Use trusted explorers to verify activity
-- [ ] Revoke approvals regularly
+- [ ] Read every signed action. There is no ERC-20 allowance to revoke later.
 - [ ] Keep primary focus on WAX and Pixel Journey
 
 *Educational content only. Always DYOR. Not financial advice.*

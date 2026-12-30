@@ -10,7 +10,7 @@ At the heart of this vision sits **Px Portals** — the connectivity and orchest
 
 ## What Are Px Portals?
 
-Px Portals is the intelligent connectivity layer that ties together all Pixel Journey experiences — both the platforms you use today (PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, PxHot) and the ones still coming.
+Px Portals is the planned connectivity layer for Pixel Journey experiences. PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, and PxHot are in development. They are not platforms you can use today. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 
 Instead of each dApp operating in isolation, Px Portals enables them to **share context, state, identity, and assets** in a secure, user-friendly way. It is the foundation that turns a collection of great tools into one cohesive, living ecosystem.
 
@@ -73,7 +73,7 @@ This is the kind of architectural foundation that allows a project to thrive acr
 - [Developer Experience & Modularity](developer-experience-and-modularity.md)
 - [Security & Trust Principles](security-and-trust-principles.md)
 
-**Hands-on for Developers**: The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** (inside PxLabs) contains 170+ educational code quests that exemplify the exact patterns, standards, and modularity principles we’re building into Px Packages. It’s the perfect companion resource for anyone wanting to understand or contribute to this foundational layer.
+**Hands-on for Developers**: The **[PxDev Examples Vault](https://docs.pixeljourney.xyz/pxlabs/px-dev-examples/)** indexes the public labs. On 30 Dec 2026 the GitHub API reported 137 public repositories in the pixel-journey organization.
 
 ## 🔭 Current Focus & Roadmap Outlook
 

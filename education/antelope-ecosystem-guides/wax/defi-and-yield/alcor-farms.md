@@ -31,9 +31,9 @@ Alcor has historically hosted important liquidity pools and farms for $PXJ and e
 Alcor supports many other WAX ecosystem tokens with varying liquidity and reward structures.
 
 ## Pixel Journey Relevance
-Participating in Alcor farms and liquidity pools can be a way to generate additional yield on tokens while staying within the WAX ecosystem. This complements PxStaking and other Pixel Journey-native yield mechanisms. However, your primary focus should remain on core Pixel Journey activities (collecting, crafting, staking NFTs, etc.).
+Participating in Alcor farms and liquidity pools can be a way to generate additional yield on tokens while staying within the WAX ecosystem. Your primary focus should remain on core Pixel Journey activities (collecting, crafting, staking NFTs, etc.).
 
-As PxSwap and PxStaking mature, they may offer optimized or safer ways to access similar yield opportunities with better integration.
+PxSwap and PxStaking are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Best Practices
 
@@ -48,7 +48,7 @@ As PxSwap and PxStaking mature, they may offer optimized or safer ways to access
 
 - Always verify you are interacting with the official Alcor contracts.
 - Be extremely cautious of new or very high-APY farms (often higher risk).
-- Never approve contracts you don’t fully understand.
+- Read every signed action before you confirm. WAX has no ERC-20 allowance to approve or revoke.
 - Keep some WAX available for RAM, staking, or PowerUp. WAX does not use an Ethereum-style gas fee.
 
 ## Recommendation

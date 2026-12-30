@@ -32,7 +32,7 @@ Recycling and crafting are not just mechanics — they are the heart of our sust
 - **NFT Utility & Blending**: How traits, probabilities, and combinations create rarity and value.
 - **Staking & Rewards**: How to put assets to work earning PXJ.
 - **Strategic Participation**: Timing, risk management, and community coordination.
-- **Foundation for PxPackages**: Early exposure to modular crafting logic that will power future miniDApps and the PxLearn Portal.
+- **Foundation for PxPackages**: Early exposure to modular crafting logic that will power future miniDApps and the planned PxLearn portal, which is in development.
 
 ### What are Pixel Ingredient Packs?
 

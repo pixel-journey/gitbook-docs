@@ -37,6 +37,6 @@ NFTHive-style crafting and reward mechanics align well with the Pixel Journey fo
 → [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
-NFTHive can be a useful complement for specific crafting and collection needs. Combine it thoughtfully with PxMarket and PxWallet for the best Pixel Journey experience.
+NFTHive can be a useful complement for specific crafting and collection needs. Use live WAX tools such as NFTHive, AtomicHub, and Anchor. PxMarket and PxWallet are in development; see https://pixeljourney.xyz for status.
 
 *Educational content only. Always DYOR. Not financial advice.*

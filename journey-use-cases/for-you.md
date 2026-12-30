@@ -12,7 +12,7 @@ Your voice, ideas, feedback, and participation matter deeply. This isn't just a 
 
 ### Why Your Participation Matters
 
-Every suggestion, every question, every piece of feedback helps shape a better, more educational, and more welcoming experience. The **1050+ days** of this journey have been enriched by community input. As we move into **PxPackages**-powered phases and the standalone **PxLearn Portal**, your involvement will help make this the best Web3 educational resource possible.
+Every suggestion, every question, every piece of feedback helps shape a better, more educational, and more welcoming experience. The **1050+ days** of this journey have been enriched by community input. As we move into planned **PxPackages** work and the **PxLearn** portal, both in development, your involvement will help make this the best Web3 educational resource possible.
 
 ### How to Get Involved and Share Feedback
 - **Discord Suggestion Channels** — Share ideas, report issues, or propose features.

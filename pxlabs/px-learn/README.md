@@ -1,7 +1,7 @@
 # 📚 PxLearn — Interactive Web3 Academy & Glossary
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> PxLearn is in a mature, production-ready state. The core learning engine, quiz system, glossary, and voice synthesis features are stable. Ongoing work focuses on expanding the adaptive path engine, new seasonal content, and deeper on-chain achievement integration.  
+> PxLearn is in development. It is not a current learning portal. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status. These docs remain the public learning pages.  
 > **We welcome feedback** on lesson clarity, quiz difficulty, and which topics new users need most. Join Discord for early access to new modules.
 
 **PxLearn** is the interactive academy for the Pixel Journey ecosystem. It teaches WAX fundamentals, resource management, NFT mechanics, and Pixel Journey-specific flows, with quizzes and a glossary.

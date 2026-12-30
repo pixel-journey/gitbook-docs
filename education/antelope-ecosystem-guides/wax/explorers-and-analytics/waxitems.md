@@ -21,7 +21,7 @@ WaxItems.com is a useful explorer and inventory tool on WAX, focused on helping 
 ## Pixel Journey Relevance
 WaxItems.com has been a practical tool for many Pixel Journey participants to view and manage their Pixals and related assets. While not a primary trading platform, it serves as a helpful companion for understanding what you hold and navigating the WAX ecosystem efficiently.
 
-As PxWallet and PxMarket mature, they may incorporate similar inventory and asset viewing features with deeper integration into the Pixel Journey experience.
+PxWallet and PxMarket are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Security & Best Practices
 - Always verify you are on the official WaxItems.com site.

@@ -2,7 +2,7 @@
 
 The index of Pixel Journey's educational repositories.
 
-On 16 December 2026 a GitHub search of `org:pixel-journey is:public` returned **136 public repositories**. More remain private, including the design system. If a paragraph below still tells you to request access before you can read standards or templates, that paragraph is stale. Those two repositories are public.
+On 30 December 2026 the GitHub API reported **137 public repositories** in the pixel-journey organization (`GET /orgs/pixel-journey`, `public_repos`). More remain private, including the design system. If a paragraph below still tells you to request access before you can read standards or templates, that paragraph is stale. Those two repositories are public.
 
 **https://github.com/pixel-journey**
 

@@ -1,6 +1,6 @@
 # 🏠 WAX Ecosystem Guides — Pixel Journey's Ultimate WAX Handbook
 
-> **Important Update**: The WAX ecosystem guides have been reorganized into a cleaner, more consistent structure. The content below is preserved for reference, but we strongly recommend using the new standardized sections for the best experience.
+> Use the current WAX guides linked below.
 
 Ahoy there, fellow Pixel Pioneers and Web3 Explorers! 🚀
 
@@ -20,18 +20,7 @@ For the best organized and up-to-date experience, please use the new sections:
 - [Explorers and Analytics](https://docs.pixeljourney.xyz/education/antelope-ecosystem-guides/wax/explorers-and-analytics/)
 - [Other projects](https://docs.pixeljourney.xyz/education/antelope-ecosystem-guides/wax/other-projects/)
 
-## Legacy Content (Preserved for Reference)
-
-The original deep-dive guides are still available in this folder for historical reference. Many have been migrated or expanded in the new structure above.
-
-### Quick Navigation to Legacy Pages
-- Wallets & Access Points (Anchor, Cloud Wallet)
-- Marketplaces & DEXes (AtomicHub, Alcor, TacoSwap, A-DEX)
-- Creator Tools & Platforms (Neftyblocks, NFTHive, PFPWizard, WaxDAO)
-- Explorers, Analytics & Tools (Waxblock.io, WaxItems.com, F12Key, WaxLabs)
-- Governance, Bridges & Special Features
-
-For the most current and best-organized content, please use the new standardized guides linked above.
+Illustrated how-tos also live under [WAX ecosystem guides](../../introduction/wax-ecosystem-guides/README.md). Check [Ecosystem status](../../ecosystem-status/ecosystem-status.md) before using an older tool.
 
 **1050+ days strong and still going pixelicious!** 🔥🚀
 

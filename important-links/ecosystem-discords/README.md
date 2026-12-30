@@ -8,7 +8,7 @@ Our Pixel Journey thrives in vibrant communities across the WAX ecosystem and be
 
 - Real-time support for wallets, trades, and crafting
 - Announcements on drops, airdrops, and PXJ distributions (including yearly New Year’s mints to our core pools)
-- Collaborative learning that aligns perfectly with our educational mission and PxLearn Portal
+- Collaborative learning that aligns with these docs. The planned PxLearn portal is in development.
 - Networking opportunities that have powered our 1050+ day journey
 
 ## Key Discords to Join:

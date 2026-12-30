@@ -17,7 +17,7 @@ This section compiles answers to frequent questions from the official WAX commun
 - Common errors and how to resolve them
 
 ## Pixel Journey Relevance
-Many new Pixel Journey participants encounter the same questions when getting started on WAX. Having quick access to clear answers helps onboard users faster and reduces friction. This complements our own Getting Started guides and PxLearn content.
+Many new Pixel Journey participants encounter the same questions when getting started on WAX. Having quick access to clear answers helps onboard users faster and reduces friction. This complements our Getting Started guides. PxLearn is in development; these docs remain the public learning pages.
 
 As our ecosystem grows, we aim to provide even more tailored guidance while still pointing users to official WAX resources when needed.
 

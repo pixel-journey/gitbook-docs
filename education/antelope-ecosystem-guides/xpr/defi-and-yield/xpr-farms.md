@@ -21,9 +21,9 @@ These opportunities let users earn yield on their tokens while contributing to l
 XPR has platforms supporting liquidity provision, farming, and staking with efficient mechanics.
 
 ## Pixel Journey Relevance
-Participating in XPR farms and liquidity pools can be a way to generate additional yield on tokens while staying within the Antelope ecosystem. This complements PxStaking and other Pixel Journey-native yield mechanisms. However, your primary focus should remain on core Pixel Journey staking and activities.
+Participating in XPR farms and liquidity pools can be a way to generate additional yield on tokens while staying within the Antelope ecosystem. Your primary focus should remain on core Pixel Journey staking and activities.
 
-As PxSwap and PxStaking mature, they may offer optimized or safer ways to access similar yield opportunities with better integration.
+PxSwap and PxStaking are in development and are not current tools. See https://pixeljourney.xyz for status.
 
 ## Best Practices
 
@@ -38,8 +38,8 @@ As PxSwap and PxStaking mature, they may offer optimized or safer ways to access
 
 - Always verify you are interacting with official contracts.
 - Be extremely cautious of new or very high-APY farms (often higher risk).
-- Never approve contracts you don’t fully understand.
-- Keep some XPR liquid for transaction fees.
+- Read every signed action before you confirm. XPR is an Antelope chain, so there is no ERC-20 allowance to approve or revoke.
+- Keep some XPR available for CPU, NET, and RAM. XPR does not use an Ethereum-style gas fee.
 
 ## Recommendation
 XPR farms can be a useful part of a diversified Antelope DeFi strategy. However, they should be approached with caution and used as a complement to (not a replacement for) core Pixel Journey staking and activities. Always prioritize safety and understanding over chasing high yields.

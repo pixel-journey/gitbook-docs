@@ -23,7 +23,7 @@ Future phases will continue expanding bridging options as new opportunities aris
 
 ### Why Bridging Matters for Your Pixel Journey
 
-Bridging is one of the most important skills in modern Web3. It teaches you about cross-chain interoperability, asset portability, different ecosystem strengths, and how to navigate multiple blockchains safely. By bridging your Pixals and collectibles, you’re not just moving assets — you’re expanding your understanding of the full Web3 multiverse. This directly prepares you for the multi-chain future powered by PxPackages and the comprehensive educational experiences in our standalone PxLearn Portal.
+Bridging is one of the most important skills in modern Web3. It teaches you about cross-chain interoperability, asset portability, different ecosystem strengths, and how to navigate multiple blockchains safely. By bridging your Pixals and collectibles, you’re not just moving assets — you’re expanding your understanding of the full Web3 multiverse. This directly prepares you for the multi-chain future powered by planned PxPackages work and the PxLearn portal, both in development.
 
 ### What You'll Learn Through Bridging
 

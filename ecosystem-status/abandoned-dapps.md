@@ -70,7 +70,7 @@ If you already typed a key into an unknown page, treat that key as public. From 
 
 **Wombat.** If you created a WAX account in Wombat and later claimed or exported the keys, those keys still control the account. Import them only into a wallet you already trust, such as Anchor, and only from your own backup. Do not recover them through a current wombat.app page.
 
-**My Cloud Wallet.** Use [www.mycloudwallet.com](https://www.mycloudwallet.com). Current docs describe sign-in, a passkey, and a 12-word recovery phrase. Older Cloud Wallet pages in this repo may still use outdated “custodial” wording.
+**My Cloud Wallet.** Use [www.mycloudwallet.com](https://www.mycloudwallet.com). Current docs describe sign-in, a passkey, and a 12-word recovery phrase.
 
 **Packs and drops.** If a pack site is down, the pack NFT is usually still in your account or already transferred to a pack contract. Identify the contract from the pack’s transfer history (`neftyblocksp` or `atomicpacksx` are common). Do not send a pack to a contract name from a random guide unless you have matched it to that pack’s own history.
 

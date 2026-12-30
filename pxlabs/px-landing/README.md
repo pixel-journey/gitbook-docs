@@ -1,7 +1,7 @@
 # 🌐 PxLanding — The Central Pixel Journey Hub
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> The hub, the installable shell, and the links into the other portals are the stable part. Onboarding polish and live widgets are still being finished. A number on the hub is only as fresh as the read that produced it.
+> PxLanding is in development. It is not a current hub you should treat as the live Pixel Journey front door. Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 
 **PxLanding** is the front door: progress, announcements, and a way into staking, battling, trading, and learning.
 
