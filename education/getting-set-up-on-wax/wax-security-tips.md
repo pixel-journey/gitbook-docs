@@ -28,7 +28,7 @@ PowerUp and `delegatebw` rent or stake CPU and NET. They are not a gift, and the
 ## Keys and accounts
 
 - Do not paste a private key or a seed into a website, a bot, or a support chat. Nobody on the Pixel Journey team needs it.
-- My Cloud Wallet sign-in is only as safe as the email or Google/Apple account that can open it. The recovery phrase and passkey are separate. A password reset does not recreate the phrase. Turn on two-factor authentication where the wallet offers it.
+- My Cloud Wallet sign-in is only as safe as the email or Google/Apple account that can open it. The current wallet still needs the passkey to sign, and the 12-word recovery phrase can set up a new passkey. A password reset does not recreate the phrase. Protect the sign-in account, the passkey device, and the recovery words.
 - Keep daily-use NFTs on an account you are willing to connect to sites. Keep the rest on an account you do not connect to strangers. Moving them is a real `atomicassets` transfer, with a RAM cost the first time the receiving account holds that collection.
 - A session in a dApp is not the key. Logging out of the site does not undo a transaction that already landed.
 

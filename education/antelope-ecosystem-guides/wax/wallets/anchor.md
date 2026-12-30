@@ -15,6 +15,10 @@ Anchor is a self-custody key manager from Greymass. You hold the keys. The offic
 - Managing more than one account
 - Hardware support where the installed Anchor build offers it
 
+## Pixel Journey relevance
+
+Anchor is a live wallet for Pixel Journey on WAX. PxWallet and PxMarket are in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status.
+
 ## Setup
 
 Follow [Anchor Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md), then the [desktop](../../../../introduction/wax-ecosystem-guides/anchor-wallet/anchor-desktop-app.md) and [mobile](../../../../introduction/wax-ecosystem-guides/anchor-wallet/anchor-mobile.md) notes.
@@ -26,4 +30,10 @@ Follow [Anchor Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/anch
 - Read the contract account and action name in every prompt.
 - WAX has no EVM-style token approval to revoke. A signed transfer or permission change is already done.
 
-PxWallet is unreleased. Anchor is a wallet you can use today.
+PxWallet is in development. Anchor is a wallet you can use today.
+
+## Where to go next
+
+- [My Cloud Wallet](cloud-wallet.md)
+- [Start here](../../../../getting-started/new-here-start-your-pixel-journey.md)
+- [Getting set up on WAX](../../../getting-set-up-on-wax/README.md)

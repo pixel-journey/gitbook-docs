@@ -25,5 +25,7 @@ WAX does not charge an Ethereum-style gas fee. Transactions still fail without C
 - [Anchor desktop](../../../introduction/wax-ecosystem-guides/anchor-wallet/anchor-desktop-app.md)
 - [Anchor mobile](../../../introduction/wax-ecosystem-guides/anchor-wallet/anchor-mobile.md)
 - [My Cloud Wallet 101](cloudwallet-101.md)
+- [Start here](../../../getting-started/new-here-start-your-pixel-journey.md)
+- [12-step progression path](../../../getting-started/your-pixel-journey-12-step-progression.md)
 
 <figure><img src="../../../.gitbook/assets/image (134).png" alt="Anchor Wallet download or setup screen"><figcaption></figcaption></figure>

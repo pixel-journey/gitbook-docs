@@ -31,4 +31,10 @@ Follow [My Cloud Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/cl
 - Read every action in a signing prompt. A login page that also includes a transfer is not a login.
 - Antelope accounts do not use EVM-style token approvals. Review the actions you sign, plus any `linkauth` or notify-authority change.
 
-PxWallet is an unreleased Pixel Journey product. It is not a wallet you can use today. For a self-custody desktop or mobile key manager, use [Anchor](anchor.md).
+PxWallet is in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. It is not a wallet you can use today. For a self-custody desktop or mobile key manager, use [Anchor](anchor.md).
+
+## Where to go next
+
+- [Start here](../../../../getting-started/new-here-start-your-pixel-journey.md)
+- [Anchor on WAX](anchor.md)
+- [WAX security tips](../security-tips/README.md)

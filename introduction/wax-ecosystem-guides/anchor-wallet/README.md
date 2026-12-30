@@ -42,10 +42,15 @@ Last reviewed: Dec 2026
 
 ## Common Questions
 - **Can I use Anchor alongside Cloud Wallet?** Yes — many users keep both. Anchor for primary control and important actions; Cloud Wallet for quick browser-based interactions where convenient.
-- **Is it free?** Yes, the wallet itself is free. You only pay standard WAX network fees for transactions.
+- **Is it free?** The wallet software is free. Creating a WAX account can still cost a one-time payment, and actions still need CPU, NET, and RAM. See [WAX 101](../../../education/getting-set-up-on-wax/wax-101.md).
 
 **Pro Tip**: Anchor pairs beautifully with AtomicHub as your primary marketplace. Together they form a reliable, actively maintained foundation for your WAX activities in 2026.
 
-Stay safe, stay in control, and enjoy building your Pixel collection! 🚀
+## Where to go next
+
+- [My Cloud Wallet](../cloud-wallet/README.md)
+- [Getting set up on WAX](../../../education/getting-set-up-on-wax/README.md)
+- [Start here](../../../getting-started/new-here-start-your-pixel-journey.md)
+- [12-step progression path](../../../getting-started/your-pixel-journey-12-step-progression.md)
 
 *Pixel Journey — Professional tools for serious explorers.*

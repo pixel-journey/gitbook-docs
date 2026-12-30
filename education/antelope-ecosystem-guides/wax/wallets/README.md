@@ -31,10 +31,16 @@ OKX offers a WAX wallet in its extension and apps. Confirm you are on the offici
 ## Not available
 
 - **Wombat.** Front ends did not serve the wallet on 30 Dec 2026. See [Wombat Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/wombat-wallet-101.md).
-- **PxWallet.** Unreleased Pixel Journey product. Do not treat it as a wallet you can install today.
+- **PxWallet.** In development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. Do not treat it as a wallet you can install today.
 
 ## Safety
 
 - Never paste a private key or recovery phrase into a website, bot, or support chat.
 - Bookmark the wallet site.
 - On WAX, review the contract account, action name, and data in each prompt. There is no ERC-20 infinite approval to revoke later.
+
+## Where to go next
+
+- [Start here](../../../../getting-started/new-here-start-your-pixel-journey.md)
+- [Getting set up on WAX](../../../getting-set-up-on-wax/README.md)
+- [WAX security tips](../security-tips/README.md)

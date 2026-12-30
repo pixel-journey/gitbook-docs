@@ -41,5 +41,7 @@ A new account still needs CPU, NET, and RAM. WAX uses that resource model, not a
 - [Cloud Wallet guides](../../../introduction/wax-ecosystem-guides/cloud-wallet/README.md)
 - [Anchor Wallet 101](anchor-wallet-101.md)
 - [WAX security tips](../wax-security-tips.md)
+- [Start here](../../../getting-started/new-here-start-your-pixel-journey.md)
+- [12-step progression path](../../../getting-started/your-pixel-journey-12-step-progression.md)
 
 <figure><img src="../../../.gitbook/assets/image (17).png" alt="Older Cloud Wallet registration screen, kept as a historical screenshot"><figcaption><p>Older Cloud Wallet registration screen. Current setup uses the steps in the My Cloud Wallet docs.</p></figcaption></figure>

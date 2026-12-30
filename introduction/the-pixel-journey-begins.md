@@ -24,7 +24,15 @@ Teachers, researchers, and people showcasing a pattern can use the same labs. Pi
 
 ## A first session
 
-1. Create a WAX wallet and back up the key offline. The guides are under Getting Set Up on WAX.
+1. Create a WAX wallet and back up the key offline. Start with [My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md) or [Anchor](../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md). The hub is [Getting set up on WAX](../education/getting-set-up-on-wax/README.md).
 2. Read what an action will do before you sign it.
 3. If you want a Pixal, use a marketplace you looked up yourself. This page does not promise a drop.
 4. Discord and [@PxJourney](https://x.com/PxJourney) are where announcements actually land.
+
+## Where to go next
+
+- [Start here](../getting-started/new-here-start-your-pixel-journey.md) — the short newcomer path.
+- [12-step progression path](../getting-started/your-pixel-journey-12-step-progression.md)
+- [Glossary](../getting-started/pixel-journey-glossary.md)
+- [Common pitfalls](../getting-started/common-pixel-pitfalls.md)
+- [What are NFTs?](../education/what-are-nfts.md)

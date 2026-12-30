@@ -7,7 +7,7 @@ We’ve seen them all. Here’s your friendly guide to avoiding the most common 
 
 ## 🚫 1. Never Share Your Seed Phrase (The #1 Rule)
 
-Your **seed phrase** (the 12 or 24 words) is the master key to your wallet and everything in it.
+Your **seed phrase** or **recovery phrase** (often 12 or 24 words) is the master backup for the wallet. A passkey unlocks some wallets. It does not replace that backup.
 
 **The Mistake:** Screenshotting it, typing it into websites, sending it to "support", or sharing it with anyone.
 
@@ -27,7 +27,7 @@ Your **seed phrase** (the 12 or 24 words) is the master key to your wallet and e
 
 **The Fix:**
 - Start small. Get one Pixal. Learn the basics.
-- Use the **Getting Started Checklist** and **12-Step Path**
+- Use **[Start here](new-here-start-your-pixel-journey.md)** and the **[12-step path](your-pixel-journey-12-step-progression.md)**
 - Treat your first week as a learning adventure, not an investment sprint
 
 Remember: Pixel Journey is designed to be played over months and years. There’s no rush.
@@ -94,7 +94,7 @@ The best tips, trades, and support happen in Discord.
 **The Fix:**
 - Pixel Journey moves at its own healthy, sustainable pace
 - We prioritize quality and education over rushing
-- Trust the process — our 1,050+ day journey proves we’re in it for the long haul
+- The project started on WAX in 2023. Longevity is not a reason to skip reading a transaction.
 
 ---
 
@@ -123,9 +123,11 @@ Knowledge = power (and safer pixels).
 
 ## Where to Go Next?
 
-- Go back to the **[New Here? Start Here](new-here-start-your-pixel-journey.md)** hub
-- Follow the **[12-Step Legend Path](your-pixel-journey-12-step-progression.md)** step by step
-- Explore **[Season 1 Mechanics](../season-1/season-1-wax.md)** once you have your first Pixal
+- Go back to **[Start here](new-here-start-your-pixel-journey.md)**
+- Follow the **[12-step progression path](your-pixel-journey-12-step-progression.md)**
+- Read the **[Glossary](pixel-journey-glossary.md)** if a term is new
+- Check **[Ecosystem status](../ecosystem-status/ecosystem-status.md)** before you use a marketplace or farm
+- Explore **[Season 1](../season-1/season-1-wax.md)** once the wallet is ready
 
 You’ve got this, Pioneer.  
 The pixels are on your side. 🟦

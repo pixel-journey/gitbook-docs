@@ -55,3 +55,10 @@ A third option is buying WAXE on your preferred Ethereum Exchange (for example u
 Or via EOS tokens, which is explained in the guide by dionix here:
 
 [How to convert EOS to WAXP](https://medium.com/@di0nix/how-to-convert-eos-to-waxp-e5290797187c)
+
+## Where to go next
+
+- [WAX 101](wax-101.md) — what to do with WAX after it arrives
+- [WAX security tips](wax-security-tips.md)
+- [Start here](../../getting-started/new-here-start-your-pixel-journey.md)
+- [12-step progression path](../../getting-started/your-pixel-journey-12-step-progression.md)

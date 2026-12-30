@@ -6,7 +6,7 @@
 
 Last reviewed: Dec 2026
 
-This is the starting hub for a WAX account used with Pixel Journey.
+This is the starting hub for a WAX account used with Pixel Journey. If you are new to the project, begin with [Start here](../../getting-started/new-here-start-your-pixel-journey.md).
 
 ## Current recommendations
 
@@ -15,7 +15,7 @@ This is the starting hub for a WAX account used with Pixel Journey.
 - **Wombat:** front ends did not serve the wallet. See [Wombat Wallet 101](creating-a-wallet/wombat-wallet-101.md).
 - **NeftyBlocks:** front end down; contracts still active. Historical guides only.
 
-PxMarket and PxWallet are unreleased. They are not tools you can use today.
+PxMarket and PxWallet are in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. They are not tools you can use today.
 
 ## Pages
 
@@ -24,3 +24,10 @@ PxMarket and PxWallet are unreleased. They are not tools you can use today.
 - [OKX wallet](creating-a-wallet/okx-extension-wax-wallet-guide.md)
 - [WAX security tips](wax-security-tips.md)
 - [WAX Discord FAQ](../../introduction/wax-ecosystem-guides/common-questions-from-the-official-wax-discord-faq/README.md)
+
+## Where to go next
+
+- [Start here](../../getting-started/new-here-start-your-pixel-journey.md)
+- [12-step progression path](../../getting-started/your-pixel-journey-12-step-progression.md)
+- [The Pixal PFPs](../../season-1/the-pixal-pfps/README.md)
+- [Common pitfalls](../../getting-started/common-pixel-pitfalls.md)

@@ -4,7 +4,7 @@
 
 ## Start here
 
-* [New here](getting-started/new-here-start-your-pixel-journey.md)
+* [Start here](getting-started/new-here-start-your-pixel-journey.md)
 * [What is Pixel Journey?](introduction/the-pixel-journey-begins.md)
 * [12-step progression path](getting-started/your-pixel-journey-12-step-progression.md)
 * [Glossary](getting-started/pixel-journey-glossary.md)
