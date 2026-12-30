@@ -2,7 +2,7 @@
 description: 'Q: What steps should I take if I can''t access my 2FA app?'
 ---
 
-# Two-Factor Authentication
+# 🔐 Two-Factor Authentication
 
 Last reviewed: Dec 2026
 

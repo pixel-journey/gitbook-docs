@@ -1,4 +1,4 @@
-# Creating a token farm on WAX DAO (historical)
+# 🆕 Creating a token farm on WAX DAO (historical)
 
 Last reviewed: Dec 2026
 

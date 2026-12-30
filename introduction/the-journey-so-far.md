@@ -2,7 +2,7 @@
 description: A sourced history of Pixel Journey on WAX, the community, the hard parts, and what is still in development.
 ---
 
-# The journey so far
+# 📜 The journey so far
 
 Pixel Journey is a long community project on WAX. Collecting pixel NFTs is part of it. Teaching people how the tools actually work is the other part.
 

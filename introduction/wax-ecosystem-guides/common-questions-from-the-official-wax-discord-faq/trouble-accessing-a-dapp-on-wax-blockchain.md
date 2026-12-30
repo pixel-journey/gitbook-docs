@@ -2,7 +2,7 @@
 description: 'Q: I''m having issues opening my preferred dApp page. What should I do?'
 ---
 
-# Trouble Accessing a dApp on WAX Blockchain
+# 🚧 Trouble Accessing a dApp on WAX Blockchain
 
 Last reviewed: Dec 2026
 

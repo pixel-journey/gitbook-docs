@@ -5,7 +5,7 @@ description: >-
   directly, or the other guide sections here.
 ---
 
-# Common Questions From The Official WAX Discord FAQ
+# 💬 Common Questions From The Official WAX Discord FAQ
 
 Last reviewed: Dec 2026
 

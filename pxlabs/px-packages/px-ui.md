@@ -1,4 +1,4 @@
-# PxUI
+# 🎨 PxUI
 
 PxUI is the name for the shared components and themes across Pixel Journey portals.
 

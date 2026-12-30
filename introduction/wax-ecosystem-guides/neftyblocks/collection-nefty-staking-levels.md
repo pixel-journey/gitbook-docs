@@ -9,7 +9,7 @@ description: Collections on Nefty can unlock special perks by having NEFTY stake
 Last reviewed: Dec 2026
 
 
-# Collection/Nefty Staking Levels
+# 📶 Collection/Nefty Staking Levels
 
 ### Tiers on Neftyblocks
 

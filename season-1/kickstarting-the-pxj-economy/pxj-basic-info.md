@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** waxonedge.app did not serve the product. See [Ecosystem status](../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# PXJ Basic Info
+# 📘 PXJ Basic Info
 
 Token ticker: $PXJ
 

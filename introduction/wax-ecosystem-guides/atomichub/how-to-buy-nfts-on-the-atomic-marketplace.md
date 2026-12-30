@@ -1,4 +1,4 @@
-# How to buy NFTs on the Atomic Marketplace
+# 🛍️ How to buy NFTs on the Atomic Marketplace
 
 Last reviewed: Dec 2026
 

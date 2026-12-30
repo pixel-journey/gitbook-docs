@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# WaxDAO NFT Farms
+# 🖼️ WaxDAO NFT Farms
 
 On WaxDAO there are 2 different versions of NFT Farms, with a few different setting options.
 

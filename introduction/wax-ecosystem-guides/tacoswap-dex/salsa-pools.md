@@ -1,4 +1,4 @@
-# SALSA Pools
+# 🌶️ SALSA Pools
 
 Last reviewed: Dec 2026
 

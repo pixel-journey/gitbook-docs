@@ -1,4 +1,4 @@
-# Staking and unstaking on WAX DAO token farms (historical)
+# 🔄 Staking and unstaking on WAX DAO token farms (historical)
 
 Last reviewed: Dec 2026
 

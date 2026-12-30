@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# The Gutter (real-time market/auto-buying tool)
+# 🕳️ The Gutter (real-time market/auto-buying tool)
 
 The Gutter is a powerful real-time market tool on Neftyblocks that helps you automatically snipe or buy NFTs based on custom rules and filters.
 

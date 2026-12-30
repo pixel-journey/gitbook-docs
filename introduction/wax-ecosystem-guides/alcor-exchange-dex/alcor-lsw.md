@@ -2,7 +2,7 @@
 description: Alcor liquid staking on WAX, checked against the live staking page.
 ---
 
-# Alcor liquid staking (LSW)
+# 💧 Alcor liquid staking (LSW)
 
 Last reviewed: Dec 2026
 

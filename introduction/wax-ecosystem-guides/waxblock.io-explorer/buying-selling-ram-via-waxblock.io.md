@@ -1,4 +1,4 @@
-# Buying and selling RAM on waxblock.io
+# 💾 Buying and selling RAM on waxblock.io
 
 Last reviewed: Dec 2026
 

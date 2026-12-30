@@ -6,7 +6,7 @@ description: Stake PXJ on Pepperstake without pairing it with another token.
 **Status (checked 30 Dec 2026):** pepperstake.com is parked; [pepperstake.online](https://pepperstake.online) loaded. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# PXJ Pepper staking
+# 🌶️ PXJ Pepper staking
 
 Last reviewed: Dec 2026
 

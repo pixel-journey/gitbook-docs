@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** `rwax.io` did not load; [r-wax.io](https://r-wax.io) loaded; the token page returned HTTP 200; the `rwax` contract processed a redeem on 26 Dec 2026. See [Ecosystem status](../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# $WPIXAL via R-WAX
+# 👾 $WPIXAL via R-WAX
 
 Last reviewed: Dec 2026
 

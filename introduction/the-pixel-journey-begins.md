@@ -2,7 +2,7 @@
 description: The goals, visions and first plans for the paths to come
 ---
 
-# Pixel Journey begins
+# 💡 Pixel Journey begins
 
 **Pixel Journey** is a long-running community project. Collecting pixel NFTs is part of it. Teaching people how the tools actually work is the other part.
 

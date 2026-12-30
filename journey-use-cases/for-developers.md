@@ -4,7 +4,7 @@ description: >-
   spaces as well!
 ---
 
-# For developers
+# 🖥️ For developers
 
 Whether you are opening your first Antelope account or you already ship dApps, the public labs are the place to start.
 
@@ -33,3 +33,11 @@ Clone a lab whose README states what it will not do. Run the test it names. Do n
 - Follow [@PxJourney](https://x.com/PxJourney) for what shipped.
 
 *These pages are educational. A lab that says it does not broadcast does not broadcast.*
+
+## Examples in our GitHub
+
+These repositories are public. Most are educational labs, not production services.
+
+- [pixel-journey-standards](https://github.com/pixel-journey/pixel-journey-standards) — Public standards for what a lab may claim.
+- [pixel-journey-templates](https://github.com/pixel-journey/pixel-journey-templates) — Public templates for new repositories.
+- [px-orng-v3-randnotify-starter](https://github.com/pixel-journey/px-orng-v3-randnotify-starter) — Educational ORNG job table. Does not call orng.wax.

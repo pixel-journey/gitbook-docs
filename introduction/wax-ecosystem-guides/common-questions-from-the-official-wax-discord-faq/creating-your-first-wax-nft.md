@@ -2,7 +2,7 @@
 description: 'Q: How do I create my first NFT on WAX?'
 ---
 
-# Creating Your First WAX NFT
+# ✨ Creating Your First WAX NFT
 
 Last reviewed: Dec 2026
 

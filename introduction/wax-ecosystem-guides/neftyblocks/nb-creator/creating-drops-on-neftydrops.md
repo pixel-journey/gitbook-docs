@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Creating Drops on NeftyDrops
+# 🚀 Creating Drops on NeftyDrops
 
 NeftyDrops is Neftyblocks’ tool for launching NFT drops.
 

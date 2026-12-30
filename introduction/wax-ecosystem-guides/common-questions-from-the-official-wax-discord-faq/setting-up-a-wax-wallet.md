@@ -2,7 +2,7 @@
 description: Set up a WAX wallet with My Cloud Wallet or Anchor.
 ---
 
-# Setting Up a WAX Wallet
+# 👛 Setting Up a WAX Wallet
 
 Last reviewed: Dec 2026
 

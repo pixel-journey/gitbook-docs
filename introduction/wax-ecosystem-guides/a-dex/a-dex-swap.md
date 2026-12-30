@@ -1,4 +1,4 @@
-# A-DEX swap
+# 🔁 A-DEX swap
 
 Last reviewed: Dec 2026
 

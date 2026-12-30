@@ -1,4 +1,4 @@
-# Your wallet on Alcor
+# 👛 Your wallet on Alcor
 
 Last reviewed: Dec 2026
 

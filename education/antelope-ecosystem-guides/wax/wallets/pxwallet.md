@@ -1,4 +1,4 @@
-# PxWallet
+# 🔐 PxWallet
 
 Last reviewed: Dec 2026
 

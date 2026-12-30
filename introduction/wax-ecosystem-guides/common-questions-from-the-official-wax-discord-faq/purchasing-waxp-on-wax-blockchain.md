@@ -2,7 +2,7 @@
 description: 'Q: Where can I acquire WAXP?'
 ---
 
-# Purchasing WAXP on WAX Blockchain
+# 💵 Purchasing WAXP on WAX Blockchain
 
 Last reviewed: Dec 2026
 

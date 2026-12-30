@@ -4,7 +4,7 @@ description: >-
   that?
 ---
 
-# CPU Availability Update on WAX Blockchain
+# 📈 CPU Availability Update on WAX Blockchain
 
 Last reviewed: Dec 2026
 

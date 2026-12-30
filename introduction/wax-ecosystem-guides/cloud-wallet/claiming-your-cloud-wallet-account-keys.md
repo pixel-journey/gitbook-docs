@@ -2,7 +2,7 @@
 description: Migrate a legacy Cloud Wallet, or move the account to another wallet.
 ---
 
-# Migrating a legacy Cloud Wallet
+# 🔑 Migrating a legacy Cloud Wallet
 
 Last reviewed: Dec 2026
 

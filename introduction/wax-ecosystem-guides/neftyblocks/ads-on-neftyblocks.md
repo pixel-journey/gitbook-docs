@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Ads on Neftyblocks
+# 📢 Ads on Neftyblocks
 
 For the most up-to-date information, always check the official NeftyBlocks documentation:
 

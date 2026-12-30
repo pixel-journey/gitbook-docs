@@ -2,7 +2,7 @@
 description: Get information about Holders, Buyers or Crafters via NFTHive
 ---
 
-# NFTHive Snapshot Tools
+# 📸 NFTHive Snapshot Tools
 
 Last reviewed: Dec 2026
 

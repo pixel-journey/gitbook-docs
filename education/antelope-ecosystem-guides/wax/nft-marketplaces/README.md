@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** See [Ecosystem status](../../../../ecosystem-status/ecosystem-status.md) for AtomicHub, NFTHive, and other marketplaces.
 {% endhint %}
 
-# NFT marketplaces on WAX
+# 🖼️ NFT marketplaces on WAX
 
 Last reviewed: Dec 2026
 

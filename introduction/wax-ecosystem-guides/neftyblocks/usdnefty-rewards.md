@@ -9,7 +9,7 @@ description: Earn NEFTY Tokens by trading on NeftyBlocks Markets!
 Last reviewed: Dec 2026
 
 
-# $NEFTY Rewards
+# 💰 $NEFTY Rewards
 
 ### NEFTY Basics
 

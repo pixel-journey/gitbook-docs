@@ -2,7 +2,7 @@
 description: Upcoming Pixel Journey portals are in development. This page is a reality check, not a launch list.
 ---
 
-# What’s ahead
+# 🔮 What’s ahead
 
 Upcoming portals are **in development**. They are not available to use as finished products. Watch [pixeljourney.xyz](https://pixeljourney.xyz) for updates.
 

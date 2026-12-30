@@ -2,7 +2,7 @@
 description: WAX uses CPU, NET, and RAM. It does not use an Ethereum-style gas fee.
 ---
 
-# WAX blockchain resources
+# ⛽ WAX blockchain resources
 
 Last reviewed: Dec 2026
 

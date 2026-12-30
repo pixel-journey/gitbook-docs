@@ -4,7 +4,7 @@ description: >-
   findAccount TX Histories
 ---
 
-# TX history on Waxblock.io
+# 📜 TX history on Waxblock.io
 
 Last reviewed: Dec 2026
 

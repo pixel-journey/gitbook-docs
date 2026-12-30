@@ -2,7 +2,7 @@
 description: Creating a collection/project on Wax doesn't take more than a few minutes!
 ---
 
-# Creating Collections on AH
+# 🗂️ Creating Collections on AH
 
 Last reviewed: Dec 2026
 

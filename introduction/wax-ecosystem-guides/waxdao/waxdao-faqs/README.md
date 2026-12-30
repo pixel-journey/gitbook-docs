@@ -1,4 +1,4 @@
-# WAX DAO FAQs (historical)
+# 💬 WAX DAO FAQs (historical)
 
 Last reviewed: Dec 2026
 

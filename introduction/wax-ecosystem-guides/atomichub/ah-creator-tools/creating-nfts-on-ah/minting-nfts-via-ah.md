@@ -1,4 +1,4 @@
-# Minting NFTs via AH
+# 🪙 Minting NFTs via AH
 
 Last reviewed: Dec 2026
 

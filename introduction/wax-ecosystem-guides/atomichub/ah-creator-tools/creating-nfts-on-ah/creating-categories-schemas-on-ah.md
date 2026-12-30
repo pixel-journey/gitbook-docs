@@ -4,7 +4,7 @@ description: >-
   projects assets
 ---
 
-# Creating Categories(Schemas) on AH
+# 📐 Creating Categories(Schemas) on AH
 
 Last reviewed: Dec 2026
 

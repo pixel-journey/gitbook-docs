@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Bulk listing NFTs
+# 📚 Bulk listing NFTs
 
 Neftyblocks supports bulk listing, which is very useful when selling multiple Pixals or other assets at once.
 

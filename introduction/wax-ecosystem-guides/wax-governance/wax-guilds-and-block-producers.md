@@ -4,7 +4,7 @@ description: >-
   performance and security.
 ---
 
-# Wax Guilds & Block Producers
+# 🐝 Wax Guilds & Block Producers
 
 Last reviewed: Dec 2026
 

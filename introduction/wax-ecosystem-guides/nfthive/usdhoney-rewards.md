@@ -1,4 +1,4 @@
-# $HONEY Rewards
+# 🍯 $HONEY Rewards
 
 Last reviewed: Dec 2026
 

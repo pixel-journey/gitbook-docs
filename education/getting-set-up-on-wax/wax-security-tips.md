@@ -6,7 +6,7 @@ description: What to read before you approve a WAX transaction, and what a signa
 **Status (checked 30 Dec 2026):** Check a project on [Ecosystem status](../../ecosystem-status/ecosystem-status.md) and read [how to check who controls a contract](../../ecosystem-status/check-who-controls-a-contract.md).
 {% endhint %}
 
-# WAX security tips
+# 🛡️ WAX security tips
 
 Last reviewed: Dec 2026
 
@@ -45,3 +45,11 @@ The screenshot in the older version of this page showed a prompt that tried to t
 It will not list a price you "might miss" by being careful. It will not tell you a transaction id is a fair raffle. If a site pays a prize from a pool, the randomness on WAX is `orng.wax`, and you should still read the transfer that follows.
 
 More on resources: [WAX 101](wax-101.md). More on how a real login is built: [the developer guide](https://docs.pixeljourney.xyz/education/antelope-ecosystem-guides/wax/developer-guides/).
+
+## Examples in our GitHub
+
+These repositories are public educational labs. They do not broadcast transactions.
+
+- [px-orng-v3-randnotify-starter](https://github.com/pixel-journey/px-orng-v3-randnotify-starter) — Educational ORNG job table. Does not call orng.wax.
+- [wax-wharfkit-session-keys-and-linked-permissions](https://github.com/pixel-journey/wax-wharfkit-session-keys-and-linked-permissions) — Educational custom permission and linkauth plans. Unsigned until a wallet confirms.
+- [wax-seizure-safe-animations](https://github.com/pixel-journey/wax-seizure-safe-animations) — Educational flash-count clamp. Nothing is animated. Not a WCAG audit.

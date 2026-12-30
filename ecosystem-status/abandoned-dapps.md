@@ -1,4 +1,4 @@
-# Abandoned dApps: what to do with your assets
+# 🏚️ Abandoned dApps: what to do with your assets
 
 A WAX dApp can lose its website, its company, or its domain while the contract account still holds deposits. Work from the chain and from keys you already control.
 

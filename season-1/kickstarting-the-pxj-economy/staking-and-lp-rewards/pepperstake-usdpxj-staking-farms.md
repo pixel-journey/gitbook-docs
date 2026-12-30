@@ -6,7 +6,7 @@ description: PXJ single-token staking on Pepperstake.
 **Status (checked 30 Dec 2026):** pepperstake.com is parked; [pepperstake.online](https://pepperstake.online) returned HTTP 200; pool 203 returned HTTP 200; the `pepperstake` contract processed a withdraw on 28 Dec 2026. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# Pepperstake PXJ staking farms
+# 🫑 Pepperstake PXJ staking farms
 
 Last reviewed: Dec 2026
 

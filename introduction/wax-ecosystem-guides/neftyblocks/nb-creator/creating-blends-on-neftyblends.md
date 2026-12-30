@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Creating Blends on NeftyBlends
+# 🧪 Creating Blends on NeftyBlends
 
 NeftyBlends lets you create advanced blending recipes on Neftyblocks.
 

@@ -1,4 +1,4 @@
-# A-DEX analytics
+# 📊 A-DEX analytics
 
 Last reviewed: Dec 2026
 

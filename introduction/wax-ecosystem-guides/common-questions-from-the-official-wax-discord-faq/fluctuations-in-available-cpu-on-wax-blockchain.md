@@ -4,7 +4,7 @@ description: >-
   a transaction?
 ---
 
-# Fluctuations in Available CPU on WAX Blockchain
+# 📉 Fluctuations in Available CPU on WAX Blockchain
 
 Last reviewed: Dec 2026
 

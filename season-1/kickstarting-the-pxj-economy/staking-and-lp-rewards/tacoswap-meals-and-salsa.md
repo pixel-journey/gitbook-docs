@@ -2,7 +2,7 @@
 **Status (checked 30 Dec 2026):** TacoSwap is active at swap.tacocrypto.io. See [Ecosystem status](../../../ecosystem-status/ecosystem-status.md).
 {% endhint %}
 
-# TacoSwap (MEALS & SALSA)
+# 🌮 TacoSwap (MEALS & SALSA)
 
 
 

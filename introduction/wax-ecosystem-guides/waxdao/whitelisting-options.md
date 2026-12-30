@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Whitelisting options
+# ✅ Whitelisting options
 
 Certain tools on WaxDAO requires to be unlocked for usage(s) via whitelisting on the platform.&#x20;
 

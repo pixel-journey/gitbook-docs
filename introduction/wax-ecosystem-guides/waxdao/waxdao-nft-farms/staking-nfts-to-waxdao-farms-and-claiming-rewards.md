@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Staking NFTs to WaxDAO Farms (and claiming rewards)
+# 🔒 Staking NFTs to WaxDAO Farms (and claiming rewards)
 
 On WaxDAO there are 2 different versions of NFT Farms, with a few different setting options.
 

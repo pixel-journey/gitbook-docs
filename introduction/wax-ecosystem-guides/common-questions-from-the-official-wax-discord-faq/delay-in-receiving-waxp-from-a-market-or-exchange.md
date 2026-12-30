@@ -4,7 +4,7 @@ description: >-
   steps should I take?
 ---
 
-# Delay in Receiving WAXP from a Market or Exchange
+# 🏦 Delay in Receiving WAXP from a Market or Exchange
 
 Last reviewed: Dec 2026
 

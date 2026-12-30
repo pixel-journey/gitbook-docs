@@ -1,4 +1,4 @@
-# WAX Governance Guide
+# 📘 WAX Governance Guide
 
 Last reviewed: Dec 2026
 

@@ -4,7 +4,7 @@
 
 Last reviewed: Dec 2026
 
-# Creating Wax tokens on WaxDAO
+# 🪙 Creating Wax tokens on WaxDAO
 
 WaxDAO has a brilliant tool available for projects/creators to help them create their own secondary tokens on the Wax network, without the need of installing or compiling anything.
 

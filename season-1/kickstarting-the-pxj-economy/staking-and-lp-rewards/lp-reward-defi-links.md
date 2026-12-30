@@ -2,7 +2,7 @@
 description: Where ~25% of our Season 1 PXJ token distribution has already been allocated!
 ---
 
-# LP Reward DeFi Links
+# 🔗 LP Reward DeFi Links
 
 Liquidity is central and of highest importance for the Pixel Journey
 

@@ -1,4 +1,4 @@
-# Listing single NFTs on AH
+# 1️⃣ Listing single NFTs on AH
 
 Last reviewed: Dec 2026
 

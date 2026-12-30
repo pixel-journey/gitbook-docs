@@ -1,4 +1,4 @@
-# Your Wallet on Waxblock.io
+# 👛 Your Wallet on Waxblock.io
 
 Last reviewed: Dec 2026
 

@@ -1,4 +1,4 @@
-# Using contract actions from waxblock.io
+# ⚙️ Using contract actions from waxblock.io
 
 Last reviewed: Dec 2026
 

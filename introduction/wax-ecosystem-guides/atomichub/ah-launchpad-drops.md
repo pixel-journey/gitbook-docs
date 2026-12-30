@@ -1,4 +1,4 @@
-# AH Launchpad / Drops
+# 🚀 AH Launchpad / Drops
 
 Last reviewed: Dec 2026
 

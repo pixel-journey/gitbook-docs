@@ -1,4 +1,4 @@
-# Anchor Mobile
+# 📱 Anchor Mobile
 
 Last reviewed: Dec 2026
 

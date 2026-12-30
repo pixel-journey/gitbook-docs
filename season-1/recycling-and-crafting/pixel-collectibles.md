@@ -4,7 +4,7 @@ description: >-
   along our Pixel Journey
 ---
 
-# Pixel Collectibles
+# 🖼️ Pixel Collectibles
 
 Most of the collectibles further along in the journey will be obtainable in the various ways:
 

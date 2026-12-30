@@ -2,7 +2,7 @@
 description: Swap tokens on Alcor using the current WAX swap path.
 ---
 
-# Alcor Swaps
+# 🔁 Alcor Swaps
 
 Last reviewed: Dec 2026
 

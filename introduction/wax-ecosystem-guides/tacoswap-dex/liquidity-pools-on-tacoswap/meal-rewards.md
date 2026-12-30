@@ -1,4 +1,4 @@
-# MEAL Rewards
+# 🍽️ MEAL Rewards
 
 Last reviewed: Dec 2026
 
