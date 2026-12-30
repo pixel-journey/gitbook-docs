@@ -6,7 +6,7 @@ description: >-
 
 # 🖥️ For developers
 
-Whether you are opening your first Antelope account or you already ship dApps, the public labs are the place to start.
+Start with the [developer path](../developers/README.md): contracts, the pinned CDT toolchain, local testing, deploy and permissions, AtomicAssets, WharfKit, CI, then the open-source examples.
 
 Pixel Journey has been building on WAX since 2023. The labs are how that work is shared: one rule, a test or a clearly labeled non-claim, and a link to the contract or the library that rule depends on.
 

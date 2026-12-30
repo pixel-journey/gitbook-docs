@@ -7,7 +7,7 @@ Good explorers and analytics tools are essential for safely navigating Vaulta an
 
 ## Key Explorers and Analytics Tools on Vaulta
 
-Vaulta has its own block explorers and analytics tools for transaction monitoring, account activity, and ecosystem metrics. These are similar in function to WAX explorers but specific to the Vaulta chain.
+On 30 Dec 2026, [eosauthority.com](https://eosauthority.com) returned HTTP 200. [bloks.io](https://bloks.io) redirected to the XPR explorer, so it is not a Vaulta explorer. Confirm a Vaulta explorer URL on [docs.vaulta.com](https://docs.vaulta.com/) before you bookmark it. The native token is A, not EOS. See [Vaulta getting started](../getting-started/README.md).
 
 **Best Practices**
 - Bookmark trusted Vaulta explorer URLs.

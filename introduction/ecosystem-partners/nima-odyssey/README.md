@@ -2,6 +2,10 @@
 description: By our OG Community member Captain NIMA!
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: the Discord invite still resolved as NIMA Odyssey. nima.enterprises redirected to nimalabs.xyz. Whether that is the same project is unverified.
+{% endhint %}
+
 # NIMA Odyssey
 
 Find all the latest news in our Ecosystem DYOR! The introduction there:

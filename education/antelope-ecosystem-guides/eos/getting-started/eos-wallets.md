@@ -22,7 +22,7 @@
 - Use hardware wallets for significant assets.
 - Regularly review and revoke permissions.
 - Never share seed phrases or private keys.
-- Verify all dApps and contracts through official explorers (eosauthority.com, bloks.io).
+- Verify all dApps and contracts through official explorers (eosauthority.com. bloks.io redirected to the XPR explorer on 30 Dec 2026).
 
 ## Pixel Journey Relevance
 

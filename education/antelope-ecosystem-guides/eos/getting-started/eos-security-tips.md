@@ -33,7 +33,7 @@
 
 ## Useful Tools
 - Official wallet security features.
-- Explorers for transaction verification (eosauthority.com, bloks.io).
+- Explorers for transaction verification (eosauthority.com. bloks.io redirected to the XPR explorer on 30 Dec 2026).
 - Community resources in EOS Discord/Telegram for scam reports.
 
 ## Pixel Journey Best Practices

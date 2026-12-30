@@ -5,17 +5,13 @@ Last reviewed: Dec 2026
 > **⚠️ Important Safety Note**  
 > Bridges carry significant risks (smart contract exploits, bridge-specific hacks, liquidity issues, etc.). Always use official or well-audited bridges, start with tiny test transfers, and never bridge more than you can afford to lose. DYOR thoroughly before any bridge transaction. Be especially cautious with new or high-value projects.
 
-WAX has bridge support to several other chains (Polygon, Base, Ethereum, and others via various bridge providers). Bridging is an important skill for future multi-chain expansion via PxPortals and cross-chain experiences.
+The WAX NFT and token bridge documented here is [bridge.mycloudwallet.com](https://bridge.mycloudwallet.com/). On 30 Dec 2026 the site title was "The WAX NFT & Token Bridge" and the homepage returned HTTP 200. The destination list is rendered by the live app. Confirm the chains on that page before you bridge. An older docs list is not the current source of truth.
+
+See the illustrated guide: [Cloud Wallet Bridge](../../../../introduction/wax-ecosystem-guides/cloud-wallet-bridge/README.md).
 
 ## Key Bridges from WAX
 
-WAX supports bridges to major EVM chains and other ecosystems. Common options include official WAX bridges and third-party solutions that have gained community trust.
-
-**Popular Bridge Destinations**
-- Polygon
-- Base
-- Ethereum
-- Other EVM-compatible chains
+Use the live bridge UI for the destination list. Do not assume a chain is supported because an older Pixel Journey page named it.
 
 **Best Practices**
 - Only use official or community-verified bridges (double-check URLs and contracts).

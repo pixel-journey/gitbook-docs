@@ -4,6 +4,10 @@ description: >-
   there to keep up on! Here's a list of WUF ecosystem utility:
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: wuffi.io redirected to giphy.com/wuffi. This page is historical.
+{% endhint %}
+
 # Pawtner Utility Integrations
 
 ## Pixel Journey

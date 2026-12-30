@@ -2,6 +2,10 @@
 description: Trade Anytime, Anywhere The A-DEX dApp allow you to start trading with ease.
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: a-dex.io and wax.a-dex.io returned HTTP 200. The Introduction line that says Coming soon is stale. See the partner index.
+{% endhint %}
+
 # A-DEX
 
 {% embed url="https://wax.a-dex.io/" %}
@@ -10,7 +14,7 @@ description: Trade Anytime, Anywhere The A-DEX dApp allow you to start trading w
 
 ### Introduction:
 
-Coming soon ..!
+The A-DEX site loaded on 30 Dec 2026. Use the current A-DEX guides in the WAX section for swap steps.
 
 
 

@@ -4,6 +4,10 @@ description: >-
   the Wax (and Polygon) ecosystems!
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: bountyblok.io returned HTTP 403. Current operator unverified.
+{% endhint %}
+
 # Bountyblok
 
 {% embed url="https://www.bountyblok.io/" %}

@@ -7,7 +7,7 @@ Good explorers and analytics tools are essential for safely navigating XPR and m
 
 ## Key Explorers and Analytics Tools on XPR
 
-XPR has its own block explorers and analytics tools for transaction monitoring, account activity, and ecosystem metrics. These are similar in function to WAX explorers but specific to the XPR chain.
+On 30 Dec 2026, [explorer.xprnetwork.org](https://explorer.xprnetwork.org/) loaded as the XPR explorer. [bloks.io](https://bloks.io) redirected there. `www.protonscan.io` failed the TLS certificate check in this environment, so this page does not recommend it.
 
 **Best Practices**
 - Bookmark trusted XPR explorer URLs.

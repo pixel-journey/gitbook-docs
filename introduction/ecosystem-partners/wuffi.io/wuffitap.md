@@ -4,6 +4,10 @@ cover: ../../../.gitbook/assets/L1whU8z_-_Imgur_1.png
 coverY: 0
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: wuffi.io redirected to giphy.com/wuffi. This page is historical.
+{% endhint %}
+
 # WUFFITap
 
 A Telegram powered WUFFI Tapper app, where you can accumulate "PAWs" by tapping (or by completing various daily \~SoMe quests made available there)

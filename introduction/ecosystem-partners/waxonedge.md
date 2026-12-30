@@ -2,6 +2,10 @@
 description: Experience the Future of DeFi Trading
 ---
 
+{% hint style="warning" %}
+Status checked 30 Dec 2026: waxonedge.app did not serve the product. See Ecosystem status.
+{% endhint %}
+
 # WaxOnEdge
 
 > Discover the power of our WAX DEX aggregator - the ultimate tool to simplify and optimize your token swaps. Access all the top decentralized exchanges in one place and unlock the best trading paths for maximum returns.
