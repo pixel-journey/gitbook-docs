@@ -12,7 +12,7 @@ Collecting is at the heart of Pixel Journey. We aim to offer beautiful art, fun 
 
 Collecting here isn't just about owning JPEGs — it's about participating in a living, evolving economy and learning real Web3 skills along the way. Every Pixal you hold, every ingredient you craft, and every stake you make teaches you about utility, sustainability, probability, and community-driven value. This experience directly prepares you for future **PxPackages**-powered dApps and the planned **PxLearn** portal, which is in development.
 
-Our journey began on WAX in 2023, with Pixal PFPs minted in Spring 2024. Over **1050+ days** we've built flexible milestone-driven Seasons, a sustainable economy powered by yearly New Year’s Eve PXJ mints (~10% of remaining supply to **dao.pxj / team.pxj / dev.pxj / defi.pxj / craft.pxj** pools), and the modular foundation of PxPackages.
+Our journey began on WAX in 2023, with Pixal PFPs minted in Spring 2024. Since the 2023 WAX launch and the Spring 2024 Pixal mint we've built flexible milestone-driven Seasons, a sustainable economy powered by yearly New Year’s Eve PXJ mints (~10% of remaining supply to **defi.pxj / collect.pxj / dev.pxj / team.pxj / dao.pxj** pools), and the modular foundation of PxPackages.
 
 ### What Collectors Can Expect
 
@@ -30,7 +30,7 @@ Our journey began on WAX in 2023, with Pixal PFPs minted in Spring 2024. Over **
 - **Engage with the Economy**: Recycle strategically, stake your assets, and participate in monthly airdrops to maximize value and learning.
 - **Explore Across Chains**: Bridge your collectibles to discover new markets and communities.
 - **Build Community**: Connect in Discord, share your collection, and contribute ideas — collectors help shape the future.
-- **Think Long-Term**: The 1050+ day journey rewards patience and consistent participation. Your early Pixals and ingredients will matter in future phases.
+- **Think Long-Term**: The journey since 2023 rewards patience and consistent participation. Your early Pixals and ingredients will matter in future phases.
 - **Learn as You Collect**: Every mechanic teaches transferable skills — use our guides to deepen your understanding.
 
 **Why It Matters**: In a space of fleeting projects, we deliver sustainable, educational collecting that grows with you and prepares you for the next era of Web3 tools.

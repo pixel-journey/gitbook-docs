@@ -24,7 +24,7 @@ PxSwap is a **key utility layer** that supports the main economic activities:
 - **PxWallet Integration**: All swaps and liquidity positions are visible and manageable from your secure PxWallet.
 - **Portfolio Rebalancing**: Quickly adjust holdings to optimize for current staking opportunities or market conditions.
 - **Ecosystem Health**: Providing liquidity on WAX DEXes directly supports the stability and growth of the $PXJ economy.
-- **Future Px Portals**: Will extend efficient swapping and liquidity tools across multiple chains.
+- **Future PxPortals**: Will extend efficient swapping and liquidity tools across multiple chains.
 
 **PxSwap is not available yet.** Use a live WAX DEX for swaps today.
 

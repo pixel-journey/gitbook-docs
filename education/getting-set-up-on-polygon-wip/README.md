@@ -6,7 +6,7 @@
 Polygon is a fast, low-cost EVM-compatible chain that gives you excellent access to the wider Ethereum ecosystem without the high fees. It’s a natural next step as we expand from our WAX roots.
 {% endhint %}
 
-As part of our long-term adventure that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**, and now over **1,050 days strong**, we’re building bridges to Polygon, BASE, Ethereum, and beyond. Polygon offers speed, affordability, and a mature NFT/gaming scene — perfect for Pixel Journey explorers who want to go multi-chain.
+As part of our long-term adventure that began on the **WAX Blockchain in 2023**, with **Pixal PFPs minted in Spring 2024**, and now over **building since the 2023 WAX launch**, we’re building bridges to Polygon, BASE, Ethereum, and beyond. Polygon offers speed, affordability, and a mature NFT/gaming scene — perfect for Pixel Journey explorers who want to go multi-chain.
 
 This section will help you get comfortable on Polygon safely and confidently.
 
@@ -58,4 +58,4 @@ Every new chain you explore makes you a stronger, more knowledgeable Pixel Pione
 The best pixels are still ahead — across chains! 🚀🟦
 {% endhint %}
 
-*Pixel Journey — WAX 2023 • Pixals Spring 2024 • 1,050+ days of on-chain building • Expanding to Polygon and beyond*
+*Pixel Journey — WAX 2023 • Pixals Spring 2024 • on-chain building since the WAX launch in 2023 • Expanding to Polygon and beyond*

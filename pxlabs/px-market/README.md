@@ -24,7 +24,7 @@ PxMarket is a **core economic hub** that connects directly to the main loops of 
 - **NFT Staking Synergy**: Buy or sell NFTs that you plan to stake in WAXDAO farms or other staking contracts.
 - **PxWallet Centralization**: All your listings, offers, inventory, and trading history are visible and manageable from PxWallet.
 - **PxStaking**: Profits from sales can be redeployed into NFT farms, LP positions, or ingredient development.
-- **Future Px Portals**: Will eventually support cross-chain listing and trading of assets.
+- **Future PxPortals**: Will eventually support cross-chain listing and trading of assets.
 
 **This is where much of the day-to-day economic activity happens** — buying, selling, and trading the NFTs, collectibles, and resources that power the Pixel Journey economy.
 
@@ -44,7 +44,7 @@ PxMarket plays a vital role in the overall health and liquidity of the ecosystem
 - Deeper analytics, historical price data, and market insights
 - Improved mobile trading experience
 - Tighter integration with PxWallet for seamless listing and management flows
-- Future support for cross-chain asset trading via Px Portals
+- Future support for cross-chain asset trading via PxPortals
 
 **We’re actively collecting feedback** on search quality, filter usefulness, mobile usability, and which marketplace features traders need most. Join the Discord to participate in testing.
 

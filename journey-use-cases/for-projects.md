@@ -20,15 +20,15 @@ We actively look for meaningful collaborations with other projects and builders.
 - **Feature your project through trait references in future PFPs or collectibles** — Pixelated tributes and integrations.
 - **Create cross-collection blends and NFT crafts** — Blend mechanics and utility.
 - **Distribute your tokens or NFTs through our reward pools** (and vice versa) — Mutual growth via staking, airdrops, and PXJ economy.
-- **Offer project advising, guidance, and community-backed feedback** — Tap into our 1050+ day experience and engaged community.
+- **Offer project advising, guidance, and community-backed feedback** — Tap into experience since the 2023 launch and engaged community.
 - **Help promote your project to new or targeted audiences** — Reach collectors and explorers through our channels.
 - **Connect you with new collectors and potential collaborators** — Leverage our network.
 
 **Why Partner with Pixel Journey?**
 
-In a fast-moving Web3 space, we offer a **stable, educational, and utility-focused** home. Our journey started on WAX in 2023, with Pixal PFPs in Spring 2024. We've grown through **1050+ days** of real building, flexible milestone-driven Seasons, and the development of **PxPackages** (Alpha miniDApps to robust shared modular rebuild in 2025-2026). 
+In a fast-moving Web3 space, we offer a **stable, educational, and utility-focused** home. Our journey started on WAX in 2023, with Pixal PFPs in Spring 2024. We've grown through building since the WAX launch in 2023, flexible milestone-driven Seasons, and the development of **PxPackages** (Alpha miniDApps to robust shared modular rebuild in 2025-2026). 
 
-Yearly New Year’s Eve PXJ mints (~10% remaining supply to **dao.pxj, team.pxj, dev.pxj, defi.pxj, craft.pxj** pools) support sustainable growth. The planned **PxLearn** portal is in development. These docs remain the public learning pages.
+Yearly New Year’s Eve PXJ mints (~10% remaining supply to **defi.pxj, collect.pxj, dev.pxj, team.pxj, dao.pxj** pools) support sustainable growth. The planned **PxLearn** portal is in development. These docs remain the public learning pages.
 
 If you're building something aligned with **exploration, education, collectibles, or community** in Web3, we’d love to explore a partnership. Reach out via Discord!
 

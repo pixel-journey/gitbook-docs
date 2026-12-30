@@ -11,7 +11,7 @@
 - **Onboarding.** Different paths for someone new to WAX and someone who already has an account.
 - **Quick actions.** Stake, swap, vote, claim, or bridge only when the button builds a transaction you can read. A button that is not wired yet should not look live.
 - **News.** Announcements the team has published.
-- **Installable.** The shell can open offline. Cached HTML is not a fresh account. See the offline note in Px Packages.
+- **Installable.** The shell can open offline. Cached HTML is not a fresh account. See the offline note in PxPackages.
 
 ## For builders
 

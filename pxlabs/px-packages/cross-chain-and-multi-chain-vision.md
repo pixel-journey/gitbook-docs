@@ -1,16 +1,16 @@
-# 🌐 Cross-Chain & Multi-Chain Vision — Px Portals
+# 🌐 Cross-Chain & Multi-Chain Vision — PxPortals
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> The cross-chain and multi-chain vision for Px Portals is in the early foundational planning stage. Core principles and high-level architecture direction are being defined. Concrete implementation work on specific chains beyond WAX is still ahead.  
+> The cross-chain and multi-chain vision for PxPortals is in the early foundational planning stage. Core principles and high-level architecture direction are being defined. Concrete implementation work on specific chains beyond WAX is still ahead.  
 > **We welcome high-level feedback** on desired cross-chain capabilities and priorities. Join our Discord to participate in early discussions.
 
-**Px Portals** is being designed from the ground up with a clear long-term goal: enabling Pixel Journey experiences to work seamlessly across multiple blockchains while maintaining a unified, user-friendly experience.
+**PxPortals** is being designed from the ground up with a clear long-term goal: enabling Pixel Journey experiences to work seamlessly across multiple blockchains while maintaining a unified, user-friendly experience.
 
-This page outlines the high-level vision for how Px Portals will support multi-chain and cross-chain journeys in the future.
+This page outlines the high-level vision for how PxPortals will support multi-chain and cross-chain journeys in the future.
 
 ## 🎯 Why Multi-Chain Matters for Pixel Journey
 
-While Pixel Journey is currently deeply rooted in the WAX ecosystem, the long-term vision includes thoughtful expansion to other chains. Px Portals is the key infrastructure that will make this expansion powerful rather than fragmented.
+While Pixel Journey is currently deeply rooted in the WAX ecosystem, the long-term vision includes thoughtful expansion to other chains. PxPortals is the key infrastructure that will make this expansion powerful rather than fragmented.
 
 Key reasons for a multi-chain approach:
 
@@ -21,7 +21,7 @@ Key reasons for a multi-chain approach:
 
 ## 🔗 High-Level Cross-Chain Capabilities (Vision)
 
-Px Portals aims to eventually support capabilities such as:
+PxPortals aims to eventually support capabilities such as:
 
 - **Unified Identity Across Chains** — Users can maintain a coherent identity and progression across different blockchains.
 - **Asset Portability** — Secure, user-controlled movement or representation of value (tokens, NFTs, resources) between supported chains.
@@ -31,9 +31,9 @@ Px Portals aims to eventually support capabilities such as:
 
 These capabilities will be introduced gradually and only where they add clear user value, while always prioritizing security and simplicity.
 
-## 🛠️ How Px Packages Support This Vision
+## 🛠️ How PxPackages Support This Vision
 
-The modular Px Packages approach is critical for multi-chain success:
+The modular PxPackages approach is critical for multi-chain success:
 
 - Shared packages can be adapted or extended for different chains without duplicating effort.
 - Core logic (wallets, notifications, state management, etc.) can be reused while chain-specific parts are cleanly isolated.
@@ -43,7 +43,7 @@ The modular Px Packages approach is critical for multi-chain success:
 ## 🚀 Current Status & Outlook
 
 - High-level architecture and principles for multi-chain support are being established.
-- Initial focus remains on strengthening the WAX-native experience and Px Portals within the current ecosystem.
+- Initial focus remains on strengthening the WAX-native experience and PxPortals within the current ecosystem.
 - Concrete work on additional chains will follow once the foundational layer is more mature.
 - The vision is intentionally flexible — we want to expand thoughtfully to chains that genuinely add value to Pixel Journey users.
 

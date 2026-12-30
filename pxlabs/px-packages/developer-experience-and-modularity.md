@@ -1,14 +1,14 @@
 # 🛠️ Developer Experience & Modularity
 
 > **⚠️ DEVELOPMENT STATUS (June 2026)**  
-> The developer experience and modularity aspects of Px Packages are actively being shaped. Core package boundaries, shared tooling, documentation standards, and contribution workflows are in early-to-mid development.  
-> **We welcome high-level feedback** from builders on what would make contributing to or building on Px Packages easier and more enjoyable. Join our Discord to share your thoughts.
+> The developer experience and modularity aspects of PxPackages are actively being shaped. Core package boundaries, shared tooling, documentation standards, and contribution workflows are in early-to-mid development.  
+> **We welcome high-level feedback** from builders on what would make contributing to or building on PxPackages easier and more enjoyable. Join our Discord to share your thoughts.
 
-One of the core goals of **Px Packages** is to dramatically improve the **developer experience** when building and maintaining experiences within the Pixel Journey ecosystem. By breaking functionality into well-designed, reusable modules, Px Packages enables faster development, higher consistency, and better long-term maintainability.
+One of the core goals of **PxPackages** is to dramatically improve the **developer experience** when building and maintaining experiences within the Pixel Journey ecosystem. By breaking functionality into well-designed, reusable modules, PxPackages enables faster development, higher consistency, and better long-term maintainability.
 
 ## 🎯 Why Modularity Matters
 
-Traditional Web3 projects often suffer from duplicated code, inconsistent implementations, and accumulating technical debt as more features and portals are added. Px Packages takes a deliberate modular approach:
+Traditional Web3 projects often suffer from duplicated code, inconsistent implementations, and accumulating technical debt as more features and portals are added. PxPackages takes a deliberate modular approach:
 
 - Common functionality (wallets, notifications, theming, state management, offline handling, etc.) lives in shared packages.
 - Individual portals and features can focus on their unique value instead of rebuilding foundational pieces.
@@ -24,7 +24,7 @@ This modularity is a key part of building a sustainable, long-term ecosystem rat
 - **Better Maintainability** — Centralized logic means fewer places to update and fewer chances for drift between experiences.
 - **Stronger Security Posture** — Security-critical code can be reviewed, audited, and hardened in one place rather than across many implementations.
 - **Easier Onboarding** — New developers (internal or community) can quickly understand and contribute by working within well-defined package boundaries.
-- **Future-Proofing** — The same modular foundation supports expansion to new chains and new types of experiences through Px Portals.
+- **Future-Proofing** — The same modular foundation supports expansion to new chains and new types of experiences through PxPortals.
 
 ## 🔗 Connection to the Broader Vision
 
@@ -37,7 +37,7 @@ Developer experience and modularity directly support several strategic goals:
 
 ## 🚀 Long-Term Vision
 
-As Px Packages matures, the developer experience is expected to include:
+As PxPackages matures, the developer experience is expected to include:
 
 - Rich documentation, examples, and starter templates for common use cases.
 - Clear contribution guidelines and review processes for shared packages.
@@ -51,7 +51,7 @@ Good developer experience is not just a nice-to-have — it is foundational to P
 
 We are actively shaping the developer experience and package boundaries. Input from builders (even if informal) is extremely valuable.
 
-**Join our Discord** to share ideas about modularity, tooling, documentation, or anything that would make building on Px Packages more enjoyable.
+**Join our Discord** to share ideas about modularity, tooling, documentation, or anything that would make building on PxPackages more enjoyable.
 
 *High-level strategic overview. Specific implementation details and tooling continue to evolve. DYOR.*
 

@@ -21,7 +21,7 @@ Here you will find clear, helpful, and inspiring guides covering:
 - PxLabs innovation in development (PxWallet, PxMarket, PxLearn, PxStaking, and related products). Check [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 - **Developer patterns, best practices, production code examples, and contribution paths** (including our growing PxDev Examples Vault)
 
-**Our philosophy**: Build together, learn together, explore together. Long-term thinking, self-custody, community power, and genuine enjoyment are at the heart of everything we do. We’ve been on this journey for **over 1,050 days** since our 2023 WAX genesis and the Spring 2024 Pixal PFP mint — and we’re just getting started.
+**Our philosophy**: Build together, learn together, explore together. Long-term thinking, self-custody, community power, and genuine enjoyment are at the heart of everything we do. We’ve been on this journey for **since the 2023 WAX launch and the Spring 2024 Pixal mint** since our 2023 WAX genesis and the Spring 2024 Pixal PFP mint — and we’re just getting started.
 
 Whether you are brand new to Web3 or a seasoned explorer or builder, these docs are designed to make your journey smooth, rewarding, and fun.
 
@@ -54,7 +54,7 @@ This hub is organized for both new explorers and power users:
 - **Introduction** — Vision, roadmap, team, Discord roles, ecosystem partners, WAX guides, and dedicated developer pathways.
 - **Season 1 (WAX)** — Pixal PFPs, PXJ economy, staking/LP rewards, crafting, airdrops, governance (Rock Council), bridging, future seasons.
 - **Education** — Deep WAX + multi-chain ecosystem guides (wallets, DEXes, marketplaces, DeFi, security, developer tools) across Antelope (WAX, XPR, Vaulta), Solana, EVM chains, and more.
-- **PxLabs** — Innovation lab for products still in development: PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, PxHot, **Px Packages & Portals**, and the **PxDev Examples Vault**. On 30 Dec 2026 the GitHub API reported 137 public repositories in the pixel-journey organization. Check [pixeljourney.xyz](https://pixeljourney.xyz) for product status.
+- **PxLabs** — Innovation lab for products still in development: PxLanding, PxLearn, PxWallet, PxMarket, PxStaking, PxSwap, PxHot, **PxPackages & Portals**, and the **PxDev Examples Vault**. On 30 Dec 2026 the GitHub API reported 137 public repositories in the pixel-journey organization. Check [pixeljourney.xyz](https://pixeljourney.xyz) for product status.
 - **Journey Use Cases** — Tailored guidance for collectors, artists, developers, projects, partners, and you.
 - **Important Links** — Official site, staking portal, leaderboards, Discord, X, blog, collection pages.
 

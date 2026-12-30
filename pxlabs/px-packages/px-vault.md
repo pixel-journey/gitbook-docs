@@ -13,7 +13,7 @@ PxVault exists to solve two critical needs:
 1. **Secure Key & Account Management** — Safe generation, storage, and management of private keys and WAX/Antelope accounts, with an ideal flow that minimizes friction for new users.
 2. **Automation Foundation** — Providing the secure backend necessary to enable powerful automated strategies (staking, compounding, claiming, resource management, etc.) without compromising user control or security.
 
-This makes PxVault a quintessential part of the Px Packages vision — the secure base layer that allows advanced, ownership-gated automation to exist safely across the ecosystem.
+This makes PxVault a quintessential part of the PxPackages vision — the secure base layer that allows advanced, ownership-gated automation to exist safely across the ecosystem.
 
 ## 🔑 Key Management & Onboarding
 
@@ -34,7 +34,7 @@ One of the most powerful aspects of PxVault is its role as the secure foundation
 - Smart resource management (CPU/NET optimization and power-ups).
 - Automated claiming and reinvestment of rewards.
 - Conditional automation rules based on market conditions or user-defined thresholds.
-- Future multi-chain automation as Px Portals expand.
+- Future multi-chain automation as PxPortals expand.
 
 These automations are not fully open by default. Instead, they are designed to be **unlocked through sufficient Pixel Journey ownership and engagement**. This creates a healthy progression system where deeper automation becomes available to users who have demonstrated meaningful commitment to the ecosystem.
 
@@ -56,7 +56,7 @@ PxVault does not exist in isolation:
 - It is the secure backend that powers advanced features in **PxStaking**, **PxMarket**, and future automation across portals.
 - It integrates deeply with **PxWallet** as its most secure and feature-rich mode.
 - Ownership unlocks tie directly into the **Achievements** and **Badges** systems.
-- Future Px Portals will extend vault and automation capabilities across multiple chains.
+- Future PxPortals will extend vault and automation capabilities across multiple chains.
 
 ## 🚀 Long-Term Vision
 
@@ -67,7 +67,7 @@ PxVault is envisioned as a cornerstone of a true multi-chain Web3 experience:
 - Strong integration with the overall progression, achievement, and badge systems.
 - A foundation that makes sophisticated strategies accessible without requiring users to manage complex technical details themselves.
 
-This positions PxVault as one of the most strategically important parts of the Px Packages infrastructure.
+This positions PxVault as one of the most strategically important parts of the PxPackages infrastructure.
 
 ## 🤝 Get Involved
 

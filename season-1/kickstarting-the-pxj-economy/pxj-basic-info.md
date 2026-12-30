@@ -6,13 +6,12 @@
 
 Token ticker: $PXJ
 
-* Max Supply: 10 billion (10 000 000 000)
-* Amount distributed per season: 10% of the remaining unallocated $PXJ supply
-* Amount allocated to distribution so far:\
-  \- Season 1: 1 billion (1 000 000 000 PXJ)\
-  \- Season 2: 900 million (900 000 000 PXJ)\
-  \- Season 3: 810 million \
-  \- .. etc.
+* Max supply: 10 billion (10,000,000,000 PXJ)
+* Issued supply on 30 Dec 2026: 2.71 billion (2,710,000,000 PXJ)
+* Remaining unissued supply: 7.29 billion
+* The 6 Jan 2026 issue of 810,000,000 PXJ went equally to `defi.pxj`, `collect.pxj`, `dev.pxj`, `team.pxj`, and `dao.pxj`
+* `craft.pxj` is not an annual vault. PxCraft is in development and that account was not on chain on 30 Dec 2026
+* Planned 1 Jan 2027 issue: 10% of the remaining 7.29 billion, or 729 million PXJ. This is planned, not issued
 
 By following this model each Season along the way will slowly have a lower allocation of PXJ tokens to be released into the circulation, leading to around a 6.9 Season/year token distribution halving mechanic.
 

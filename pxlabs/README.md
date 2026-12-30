@@ -13,7 +13,7 @@ PxLabs houses the next-generation dApps and foundational infrastructure that pow
 - **Player-first design**: Every interface is built for both hardcore degens and casual pixel collectors.
 - **Offline resilience**: Most experiences continue working gracefully when the chain is quiet.
 - **Composable economy**: Staking, swapping, battling, and learning all feed into the same $PXJ / $KING / NFT loops.
-- **Sustainable Foundations**: Long-term maintainability and modularity are core priorities (see Px Packages & Px Portals).
+- **Sustainable Foundations**: Long-term maintainability and modularity are core priorities (see PxPackages & PxPortals).
 
 ## 📊 Quick Reference: All PxLabs Platforms
 
@@ -28,9 +28,10 @@ These platforms are in development. They are not current tools. Check [pixeljour
 | **PxStaking**        | Yield Optimization (NFT/FT + DeFi) | In development                      | Planned staking tools             | PxHot, resources, economy       |
 | **PxSwap**           | Decentralized Trading            | In development                        | Planned swap tools                | Staking, portfolio rebalancing  |
 | **PxHot**            | Real-time Arena Battles          | In development                        | Planned arena                     | Staking multipliers, rewards    |
-| **Px Packages**      | Foundational Infrastructure      | In development                        | Planned shared packages           | All future Px Portals & ecosystem |
+| **PxPackages**      | Foundational Infrastructure      | In development                        | Planned shared packages           | All future PxPortals & ecosystem |
 | **PxTD**             | Tower Defense Mini-Game          | In development                        | Planned mini-game                 | Economy, progression            |
-| **PxSim**            | Simulation & Strategy (Ingredients) | In development                     | Planned simulation tools          | Staking, crafting, economy      |
+| **PxSim**            | Idle and roguelike 13-color tycoon | In development                     | Virtual PXT, entered with PXJ     | `sim.pxj`                       |
+| **PxHive**           | Idle and roguelike beehive simulator | In development                   | Flagship game                     | `hive.pxj`                      |
 | **PxDie**            | Dice & Chance Mini-Game          | In development                        | Planned mini-game                 | Economy, events                 |
 
 ## 📋 Recommended Exploration Order
@@ -46,7 +47,7 @@ These products are in development. Do not use this list as a current onboarding 
 5. **PxStaking** — planned staking tools
 6. **PxSwap** — planned swap tools
 7. **PxHot** — planned arena
-8. **Px Packages & Px Portals** — The strategic infrastructure for sustainable long-term growth and multi-chain expansion
+8. **PxPackages & PxPortals** — The strategic infrastructure for sustainable long-term growth and multi-chain expansion
 
 ## 🔗 Quick Navigation
 
@@ -59,8 +60,8 @@ These products are in development. Do not use this list as a current onboarding 
 - [PxSwap: Decentralized Exchange](px-swap/README.md)
 - [PxHot: Arena Battles](px-hot/README.md)
 
-### Foundational Infrastructure (Px Packages)
-- [Px Packages & Px Portals Overview](px-packages/README.md)
+### Foundational Infrastructure (PxPackages)
+- [PxPackages & PxPortals Overview](px-packages/README.md)
 - [Cross-Chain & Multi-Chain Vision](px-packages/cross-chain-and-multi-chain-vision.md)
 - [Px Achievements](px-packages/achievements.md)
 - [Px Badges](px-packages/badges.md)
@@ -83,7 +84,7 @@ Some repositories remain private, including the design system. Search the org be
 
 [Explore the full PxDev Examples Vault →](px-dev-examples/README.md)
 
-This addition, together with our existing Px Packages deep-dives and the comprehensive Education section, makes PxLabs the ultimate hub for both using and *building* the future of Pixel Journey.
+This addition, together with our existing PxPackages deep-dives and the comprehensive Education section, makes PxLabs the ultimate hub for both using and *building* the future of Pixel Journey.
 
 **Note for builders**: The individual platform deep-dives in this section focus on the user experience and economic role of each platform. For hands-on code patterns, standards, and production examples, head directly to the PxDev Examples Vault.
 
@@ -94,7 +95,7 @@ PxLabs is actively being shaped by the community. Your feedback on UX, mechanics
 **Join our Discord** to:
 - Participate in early testing and closed alphas/betas
 - Share ideas and feedback on current platforms
-- Influence the direction of upcoming mini-games, Px Packages, and the PxDev Examples Vault
+- Influence the direction of upcoming mini-games, PxPackages, and the PxDev Examples Vault
 - Stay up to date on development progress
 
 Together we are building something that can last and thrive for years to come.

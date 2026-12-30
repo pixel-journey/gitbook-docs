@@ -7,7 +7,7 @@ description: >-
 
 **Welcome to BNB Chain on the Pixel Journey!** 🚀
 
-BNB Chain (formerly Binance Smart Chain) is a fast, low-cost, EVM-compatible blockchain with a massive DeFi and NFT ecosystem. It offers excellent performance while staying connected to the broader Ethereum-compatible world. As we expand our multi-chain adventure (WAX roots in 2023, Pixals Spring 2024, 1050+ days strong), BNB Chain represents another powerful and accessible environment for collectors, creators, and learners.
+BNB Chain (formerly Binance Smart Chain) is a fast, low-cost, EVM-compatible blockchain with a massive DeFi and NFT ecosystem. It offers excellent performance while staying connected to the broader Ethereum-compatible world. As we expand our multi-chain adventure (WAX roots in 2023, Pixals Spring 2024, building since the WAX launch in 2023), BNB Chain represents another powerful and accessible environment for collectors, creators, and learners.
 
 Our journey is built on flexible milestone-driven Seasons and the growing power of **PxPackages** (modular multi-chain tools). BNB Chain fits beautifully into this vision, offering high-performance experiences with strong liquidity and community — all while we prepare for the standalone **PxLearn Portal**.
 

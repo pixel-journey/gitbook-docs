@@ -53,7 +53,7 @@ A unique digital asset on the blockchain. Your Pixal is an NFT. You own the asse
 → Learn more: [What Are NFTs?](../education/what-are-nfts.md)
 
 ### Wallet
-Your on-chain account and the tool that signs for it. It holds Pixals, PXJ, and other assets. Usual starting wallets on WAX are [My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md) and [Anchor](../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md). PxWallet is in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status.
+Your on-chain account and the tool that signs for it. It holds Pixals, PXJ, and other assets. The primary starting wallet on WAX is [Anchor](../education/getting-set-up-on-wax/creating-a-wallet/anchor-wallet-101.md). [My Cloud Wallet](../education/getting-set-up-on-wax/creating-a-wallet/cloudwallet-101.md) is the secondary browser wallet. PxWallet is in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status.
 
 → Learn more: [Getting set up on WAX](../education/getting-set-up-on-wax/README.md)
 

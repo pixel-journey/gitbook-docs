@@ -12,7 +12,7 @@ If you're new to WAX or NFTs, our community is happy to offer feedback and help 
 
 ### Why Artists Matter in Pixel Journey
 
-Art is the soul of our collectibles and economy. By contributing, artists don't just create beautiful pieces — they help build educational experiences, sustainable mechanics, and a vibrant community. Your work can reach new audiences across multiple chains, gain utility through crafting and staking, and become part of the long 1050+ day journey. This collaboration model also supports the broader Web3 education mission. The planned PxLearn portal is in development.
+Art is the soul of our collectibles and economy. By contributing, artists don't just create beautiful pieces — they help build educational experiences, sustainable mechanics, and a vibrant community. Your work can reach new audiences across multiple chains, gain utility through crafting and staking, and become part of the journey since 2023. This collaboration model also supports the broader Web3 education mission. The planned PxLearn portal is in development.
 
 ### Get Your Art Featured in Pixel Journey
 
