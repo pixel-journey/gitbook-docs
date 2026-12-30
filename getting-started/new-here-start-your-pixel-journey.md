@@ -21,7 +21,7 @@ Read the longer story on [What is Pixel Journey?](../introduction/the-pixel-jour
 2. **A little WAX** for CPU, NET, and RAM. WAX does not use an Ethereum-style gas fee. You still need those resources. PowerUp rents CPU and NET. It does not buy RAM. Details: [WAX 101](../education/getting-set-up-on-wax/wax-101.md). How to acquire WAX: [How to get WAX](../education/getting-set-up-on-wax/how-to-get-wax.md).
 3. **A private place to store the backup.** Paper, offline. Not a chat, not a screenshot in a cloud album, not a DM.
 
-PxWallet and PxMarket are Pixel Journey products still in development. Use a wallet and a marketplace that are live today.
+PxWallet and PxMarket are in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. Use a wallet and a marketplace that are live today.
 
 ## First steps
 

@@ -31,7 +31,7 @@ OKX offers a WAX wallet in its extension and apps. Confirm you are on the offici
 ## Not available
 
 - **Wombat.** Front ends did not serve the wallet on 30 Dec 2026. See [Wombat Wallet 101](../../../getting-set-up-on-wax/creating-a-wallet/wombat-wallet-101.md).
-- **PxWallet.** Unreleased Pixel Journey product. Do not treat it as a wallet you can install today.
+- **PxWallet.** In development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. Do not treat it as a wallet you can install today.
 
 ## Safety
 

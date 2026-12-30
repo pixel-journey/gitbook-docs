@@ -15,7 +15,7 @@ This is the starting hub for a WAX account used with Pixel Journey. If you are n
 - **Wombat:** front ends did not serve the wallet. See [Wombat Wallet 101](creating-a-wallet/wombat-wallet-101.md).
 - **NeftyBlocks:** front end down; contracts still active. Historical guides only.
 
-PxMarket and PxWallet are unreleased. They are not tools you can use today.
+PxMarket and PxWallet are in development; see [pixeljourney.xyz](https://pixeljourney.xyz) for status. They are not tools you can use today.
 
 ## Pages
 
