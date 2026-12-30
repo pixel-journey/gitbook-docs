@@ -36,7 +36,7 @@ Breeding, progression, and power/gem systems seen on PFPWizard are conceptually 
 
 **For Collection Owners**: When using platforms with advanced collection mechanics, you may encounter requests involving **notify authority** or other collection-level permissions. These are different from regular token approvals and carry specific considerations. See:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
 PFPWizard is a valuable resource for viewing PFP rankings, sales data, and understanding advanced NFT mechanics on WAX. Use it as a research and learning tool alongside our core Pixel Journey tools (PxWallet, PxMarket, PxStaking).

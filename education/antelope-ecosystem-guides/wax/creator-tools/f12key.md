@@ -31,7 +31,7 @@ F12Key-style quick access tools can be very useful when managing large numbers o
 
 **For Collection Owners**: When using advanced creator tools, you may encounter requests involving **notify authority** or other collection-level permissions. These are different from regular token approvals. See the dedicated guide:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
 F12Key is excellent for advanced users and creators who frequently set up drops, blends, or perform batch actions. For general trading, PxMarket (when fully available) or AtomicHub are usually better primary choices.

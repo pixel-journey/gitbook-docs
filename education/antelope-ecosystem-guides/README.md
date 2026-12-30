@@ -50,17 +50,17 @@ Use this table to quickly compare mechanics, economics, and fit for your Pixel J
 Detailed per-chain guides live under this hub. We have standardized the structure so getting-started content is integrated directly under each chain for easy navigation and consistent experience:
 
 - **WAX (Core Home)**: 
-  - [Getting Started on WAX](education/antelope-ecosystem-guides/wax/getting-started/README.md) (wallets, 101, security, resources — fully integrated)
-  - Standardized subfolders for quick reference: [Wallets](education/antelope-ecosystem-guides/wax/wallets/README.md), [DEXes and Swapping](education/antelope-ecosystem-guides/wax/dexes-and-swapping/README.md), [NFT Marketplaces](education/antelope-ecosystem-guides/wax/nft-marketplaces/README.md), [DeFi and Yield](education/antelope-ecosystem-guides/wax/defi-and-yield/README.md), [Security Tips](education/antelope-ecosystem-guides/wax/security-tips/README.md), [Bridges](education/antelope-ecosystem-guides/wax/bridges/README.md), [Explorers and Analytics](education/antelope-ecosystem-guides/wax/explorers-and-analytics/README.md)
-  - Full advanced ecosystem deep dives: [WAX Ecosystem Guides](education/wax-ecosystem-guides/README.md). Anchor is the primary recommended wallet. AtomicHub is the priority marketplace for NFTs.
+  - [Getting Started on WAX](wax/getting-started/README.md) (wallets, 101, security, resources — fully integrated)
+  - Standardized subfolders for quick reference: [Wallets](wax/wallets/anchor.md), [DEXes and Swapping](wax/dexes-and-swapping/README.md), [NFT Marketplaces](wax/nft-marketplaces/README.md), [DeFi and Yield](wax/defi-and-yield/README.md), [Security Tips](wax/security-tips/README.md), [Bridges](wax/bridges/README.md), [Explorers and Analytics](wax/explorers-and-analytics/README.md)
+  - Full advanced ecosystem deep dives: [WAX Ecosystem Guides](../wax-ecosystem-guides/README.md). Anchor is the primary recommended wallet. AtomicHub is the priority marketplace for NFTs.
 - **XPR Network**: 
-  - [Getting Started on XPR Network](education/antelope-ecosystem-guides/xpr/getting-started/README.md) (101, wallets, security — integrated)
+  - [Getting Started on XPR Network](xpr/getting-started/README.md) (101, wallets, security — integrated)
   - Additional deep dives expanding.
 - **Vaulta (previously EOS)**: 
-  - [Getting Started on Vaulta](education/antelope-ecosystem-guides/eos/getting-started/README.md) (101, security, wallets, REX guide — fleshed out and integrated)
+  - [Getting Started on Vaulta](eos/getting-started/README.md) (101, security, wallets, REX guide — fleshed out and integrated)
   - Explore via official docs + explorers (eosauthority.com, bloks.io). More deep dives on governance, dApps, and NFT/DeFi coming as the ecosystem evolves.
 - **Emerging Antelope Chains** (new projects beyond core WAX/XPR/EOS family): 
-  - [Overview & Future Guides](education/antelope-ecosystem-guides/emerging-antelope-chains/README.md) (placeholder for truly new/emerging Antelope chains such as Wire Network and others as they mature and become relevant for safe experimentation)
+  - [Overview & Future Guides](emerging-antelope-chains/README.md) (placeholder for truly new/emerging Antelope chains such as Wire Network and others as they mature and become relevant for safe experimentation)
 
 **Workflow Tip**: Use the comparison table above to decide where to experiment next. E.g., test a new liquidity strategy on XPR first (cheaper/feeless), governance or REX on Vaulta, then apply lessons on WAX. All Antelope chains share similar resource and account models — skills transfer directly!
 
@@ -68,12 +68,12 @@ Detailed per-chain guides live under this hub. We have standardized the structur
 
 ## 🔗 Next Steps & Navigation
 
-- Dive deep into **WAX** (your Pixel Journey home): [education/wax-ecosystem-guides/README.md](education/wax-ecosystem-guides/README.md)
-- Explore **XPR Network** safely: [education/antelope-ecosystem-guides/xpr/getting-started/README.md](education/antelope-ecosystem-guides/xpr/getting-started/README.md)
-- Explore **Vaulta (previously EOS)**: [education/antelope-ecosystem-guides/eos/getting-started/README.md](education/antelope-ecosystem-guides/eos/getting-started/README.md)
-- Emerging Antelope Chains: [education/antelope-ecosystem-guides/emerging-antelope-chains/README.md](education/antelope-ecosystem-guides/emerging-antelope-chains/README.md)
+- Dive deep into **WAX** (your Pixel Journey home): [education/wax-ecosystem-guides/README.md](../wax-ecosystem-guides/README.md)
+- Explore **XPR Network** safely: [education/antelope-ecosystem-guides/xpr/getting-started/README.md](xpr/getting-started/README.md)
+- Explore **Vaulta (previously EOS)**: [education/antelope-ecosystem-guides/eos/getting-started/README.md](eos/getting-started/README.md)
+- Emerging Antelope Chains: [education/antelope-ecosystem-guides/emerging-antelope-chains/README.md](emerging-antelope-chains/README.md)
 - EVM & Solana guides for even broader multi-chain skills: See Education section in SUMMARY.
-- Common Pitfalls & Security: [getting-started/common-pixel-pitfalls.md](getting-started/common-pixel-pitfalls.md)
+- Common Pitfalls & Security: [getting-started/common-pixel-pitfalls.md](../../getting-started/common-pixel-pitfalls.md)
 - Back to main Education hub or Introduction for onboarding.
 
 **Remember**: Multi-chain exploration **supports and enhances** your core WAX/Pixal/PXJ activities — it does not replace them. Stay safe, stay curious, and keep building your Pixel Journey! 🚀

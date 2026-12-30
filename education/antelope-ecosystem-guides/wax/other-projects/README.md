@@ -1,5 +1,9 @@
 # 📦 Other Projects on WAX
 
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** [https://uncut.network](https://uncut.network) and [https://f12key.com](https://f12key.com) did not complete a connection. The older Uncut and F12Key guides are not in the current navigation. The WaxLabs guide is also unpublished until its current URL is rechecked.
+{% endhint %}
+
 > **⚠️ Important Safety Note**  
 > This section contains various WAX ecosystem projects and tools that don't fit neatly into the main categories. Always DYOR thoroughly before interacting with any project, especially smaller or newer ones. Some tools may have limited support or changing ownership.
 
@@ -15,12 +19,12 @@ Wax.fun offers token bonding curves and DeFi-style features directly within its 
 ### Uncut NFT Platform
 Uncut provides special NFT experiences and unique mechanics on WAX.
 
-[Read the full Uncut guide →](uncut.md)
+The Uncut site could not be loaded on 30 Dec 2026.
 
 ### WaxLabs
 A development and testing lab useful for builders and advanced users experimenting with WAX smart contracts and tools.
 
-[Read the full WaxLabs guide →](waxlabs.md)
+The WaxLabs guide stays unpublished until its current URL is rechecked.
 
 ### WAX Governance
 Understanding Block Producers, OIG, and the RFP system on WAX.
@@ -30,7 +34,7 @@ Understanding Block Producers, OIG, and the RFP system on WAX.
 ### F12Key (Advanced Use)
 While F12Key has marketplace aspects, it is also heavily used as a creator tool for quick access to drops, blends, and setup actions.
 
-[Read the full F12Key guide →](../creator-tools/f12key.md)
+The F12Key site could not be loaded on 30 Dec 2026.
 
 ### PXJ Writers Program
 Our own content creation program for the Pixel Journey community. A great way to contribute and learn.

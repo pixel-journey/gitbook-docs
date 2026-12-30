@@ -4,6 +4,11 @@ description: >-
   hour per Pixal PFP)
 ---
 
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** [https://waxdao.io](https://waxdao.io) returned HTTP 403. The farm embed on this page may not load. Check the contract on an explorer before staking.
+{% endhint %}
+
+
 # Pixal WAXDAO Staking
 
 {% embed url="https://waxdao.io/v2/farm/pixeljourney" %}

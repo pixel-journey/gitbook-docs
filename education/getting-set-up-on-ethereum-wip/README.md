@@ -34,7 +34,7 @@ We see Ethereum as a key destination in our multi-chain vision. While we started
 
 ## How This Fits Your Pixel Journey
 
-If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. Ethereum is often the final boss (or ultimate destination) in many multi-chain journeys.
+If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. Ethereum is often the final boss (or ultimate destination) in many multi-chain journeys.
 
 Everything you learn here builds on the skills from WAX, Polygon, and Base — turning you into a truly versatile Pixel Pioneer who can navigate the entire Web3 multiverse.
 

@@ -22,7 +22,7 @@ From the Alcor Farms list you can find our Farms for the $PXJ pair which will in
 
 For our initial Alcor Farms we've added in 10 million TOC over a year to show off the concept here, and there'll also soon be added PXJ rewards:
 
-<figure><img src="../../../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 * Manage Alcor LP position from [https://alcor.exchange/positions](https://alcor.exchange/positions)

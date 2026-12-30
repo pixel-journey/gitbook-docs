@@ -10,7 +10,7 @@ Unlike WAX where there are a handful of dominant markets, EVM has several major 
 |---|---|---|---|
 | [OpenSea](opensea.md) | General NFTs, widest selection | ETH, Base, Polygon, Arbitrum, Optimism + more | 0% creator fee (optional), 0.5% protocol |
 | [Blur](blur.md) | Pro traders, ETH/Base blue chips | Ethereum, Base | 0% marketplace fee, creator fee optional |
-| [Zora](zora.md) | Creator minting, open editions, Base/Optimism | ETH, Base, Optimism, Zora Network | 0.000777 ETH flat per mint |
+| [Zora](https://zora.co) | Creator minting, open editions, Base/Optimism | ETH, Base, Optimism, Zora Network | 0.000777 ETH flat per mint |
 | [Rarible](https://rarible.com) | Multi-chain, creator focused | ETH, Polygon, Tezos + more | 1% buyer + 1% seller |
 | [Atomichub (Polygon)](https://polygon.atomichub.io) | WAX users familiar with AH | Polygon | Familiar AH interface |
 

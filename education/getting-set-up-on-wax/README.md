@@ -1,3 +1,7 @@
+{% hint style="info" %}
+**Status (checked 30 Dec 2026):** [My Cloud Wallet create-a-wallet guide](https://docs.mycloudwallet.com/guides/create-a-wallet) still lists Google or Apple sign-in, email and password, a passkey, and a 12-word recovery phrase. [Wallet security](https://docs.mycloudwallet.com/guides/wallet-security) describes exporting or backing up keys separately from sign-in. Treat older "custodial" or "social login scrapped" wording as needing review against those docs.
+{% endhint %}
+
 # 🛠️ Getting Set Up on WAX — Pixel-Perfect Onboarding Hub
 
 **Welcome, fellow Pixel Pioneer!** This is your official starting point for safely and confidently joining the **WAX blockchain** — the home of Season 1 and the rock-solid foundation of the entire Pixel Journey.
@@ -25,4 +29,4 @@ Everything is designed for **progressive disclosure** — start simple, go deep 
 
 Our Discord is always there if you hit a snag. Let's get you pixel-perfect on WAX! 🚀
 
-**Next**: Dive into [WAX 101](education/getting-set-up-on-wax/wax-101.md) or jump to a specific wallet guide below.
+**Next**: Dive into [WAX 101](wax-101.md) or jump to a specific wallet guide below.

@@ -4,7 +4,7 @@ description: Stake PXJ -> Earn PXJ!
 
 # Pepperstake $PXJ Staking Farms
 
-<figure><img src="../../../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
 
 On Pepperstake we have our PXJ single token staking farm here, where you can stake your tokens and take part in daily token rewards. You don't need to pair your PXJ staked here with any other tokens, however there's a catch: here there's a unstaking period which means that 72 hrs go by from when you decide to unstake till you can withdraw your PXJ position from Pepperstake again once you decide to take it out again 😉👀
 

@@ -34,7 +34,7 @@ We see Base as an important part of our multi-chain vision because it lowers the
 
 ## How This Fits Your Pixel Journey
 
-If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. Base is one of the friendliest and most promising places to continue that adventure.
+If you’re following the **[Your Pixel Journey — The 12-Step Progression Path](../../getting-started/your-pixel-journey-12-step-progression.md)**, Step 11 is all about going cross-chain. Base is one of the friendliest and most promising places to continue that adventure.
 
 Everything you learn here (wallets, bridging, gas, security) builds directly on the skills from WAX and Polygon — making you a more versatile Pixel Pioneer.
 

@@ -11,7 +11,7 @@ PXJ is a token used inside the project. What anyone will pay for it is not decid
 ## First steps
 
 1. Create a WAX wallet (Cloud Wallet or Anchor are the usual starting points). Write the backup down offline. Do not put it in a chat.
-2. Read [WAX 101](education/getting-set-up-on-wax/wax-101.md). WAX does not use an Ethereum-style gas fee. You still need CPU, NET, and RAM. PowerUp rents CPU and NET. It does not buy RAM.
+2. Read [WAX 101](../education/getting-set-up-on-wax/wax-101.md). WAX does not use an Ethereum-style gas fee. You still need CPU, NET, and RAM. PowerUp rents CPU and NET. It does not buy RAM.
 3. Join Discord if you want people to ask. Do not trust a DM that asks you to sign.
 4. If you want a Pixal, use a marketplace you checked yourself, or a drop the project announced on its own channels. This page is not that announcement.
 

@@ -17,7 +17,7 @@ We have already bridged to:
 - **Base** (view on OpenSea)
 - **BNB Chain** (view on Monbase)
 
-All via the [MyCloudWallet Bridge](../introduction/wax-ecosystem-guides/cloud-wallet-bridge/).
+All via the [WAX bridges guide](../education/antelope-ecosystem-guides/wax/bridges/README.md).
 
 Future phases will continue expanding bridging options as new opportunities arise. Mechanics from previous chains (like recycling on WAX) generally remain available even as we explore new ecosystems.
 

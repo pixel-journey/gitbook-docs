@@ -1,3 +1,7 @@
+{% hint style="warning" %}
+**Status (checked 30 Dec 2026):** [https://waxdao.io](https://waxdao.io) returned HTTP 403. Do not assume the farm or staking screens are available. Check the site and the contract on an explorer before staking.
+{% endhint %}
+
 # 🏛️ WaxDAO on WAX
 
 > **⚠️ Important Safety Note**  
@@ -30,7 +34,7 @@ While not a primary marketplace, it offers useful yield and creation tools that 
 
 **For Collection Owners & Token Creators**: When using platforms that involve collection or token permissions, be aware of **notify authority** and other collection-level permissions. These differ from regular token approvals. See:
 
-→ [Atomic Assets Permissions & Notify Authority](education/common-guides/atomic-assets-permissions-and-notify-authority.md)
+→ [Atomic Assets Permissions & Notify Authority](../../../common-guides/atomic-assets-permissions-and-notify-authority.md)
 
 ## Recommendation
 WaxDAO can be useful for specific staking and token creation needs. Combine it thoughtfully with PxWallet, PxStaking, and PxMarket for the best Pixel Journey experience. Always prioritize security and understanding over chasing high yields.
